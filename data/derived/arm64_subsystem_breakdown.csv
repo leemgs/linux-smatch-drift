@@ -1,0 +1,6 @@
+run_id,subsystem,distinct,share_pct
+linux74_arm64_defconfig_embedded_scope,drivers,327,55.7
+linux74_arm64_defconfig_embedded_scope,kernel,186,31.7
+linux74_arm64_defconfig_embedded_scope,mm,39,6.6
+linux74_arm64_defconfig_embedded_scope,include,19,3.2
+linux74_arm64_defconfig_embedded_scope,arch,16,2.7

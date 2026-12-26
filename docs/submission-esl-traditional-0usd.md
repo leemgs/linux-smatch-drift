@@ -1,4 +1,12 @@
-# IEEE Embedded Systems Letters (ESL) — submission checklist (R4, Traditional $0)
+# IEEE Embedded Systems Letters (ESL) — submission checklist (R5, Traditional $0)
+
+> **R5 (ARM64 + novelty)**: title is now *“Bounding Static-Analysis Drift Across Linux
+> Kernel Releases: An Empirical Study of Smatch on x86_64 and ARM64”*; the paper adds the
+> Linux 7.4 **ARM64** embedded-scope run (1,884 files; 587 sites) and the x86_64-vs-ARM64
+> shared-file comparison (303 files; 222/255 identical sites). Run records:
+> `data/raw/linux74-arm64/`. Suggested short repository name for the rename:
+> **`linux-smatch-drift`**. The abstract text below was pasted from R4 — **re-copy it from
+> `paper/main.tex`** before pasting into the portal.
 
 > ## ⚠️ First item — do this in the GitHub web UI **before** pressing Submit
 >
@@ -7,24 +15,24 @@
 >    The app token got HTTP 403 on `gh repo rename`, so this has to be done in the
 >    browser. GitHub redirects the old URL (`.../smatch-linux33-warnings`) to the new
 >    one, so the URL printed in the manuscript keeps resolving; the annotated tag
->    `esl-r4` moves with the repository.
+>    `esl-r5` moves with the repository.
 > 3. Optionally, after the rename, replace the URL/name in `paper/main.tex`
 >    (Acknowledgement → *Data and Code Availability*) with `smatch-linux-drift`,
->    rebuild, and re-tag `esl-r4` — the text currently says the repository is
+>    rebuild, and re-tag `esl-r5` — the text currently says the repository is
 >    "available to reviewers during review and public no later than acceptance", which
 >    is accurate in both states.
 >
 > This revision did **not** change repository visibility or the repository name.
 
-* **Manuscript**: “Fourteen Years of Smatch Warnings on Linux: A Reproducible
-  Longitudinal Study from v3.3 to v7.4”
+* **Manuscript**: “Bounding Static-Analysis Drift Across Linux Kernel Releases: An Empirical
+  Study of Smatch on x86_64 and ARM64”
 * **Author**: Geunsik Lim (Samsung Electronics, Suwon, Republic of Korea; leemgs@gmail.com)
 * **Repository**: `leemgs/smatch-linux33-warnings` (→ `smatch-linux-drift`),
-  release tag **`esl-r4`**, MIT License
+  release tag **`esl-r5`**, MIT License
 * **Status**: **prepared, NOT submitted.** Nothing was submitted to the IEEE Author
   Portal from this workspace.
 * **PDF to upload**: `paper/main.pdf` (4 pages), exported copy:
-  `/workspace/downloads/2026-12-26-ESL/smatch-r4-bestpaper.pdf`
+  `/workspace/downloads/2026-12-26-ESL/smatch-r5-x86-arm64.pdf`
   (SHA-256 in `paper/SHA256` of the same folder, see §7)
 
 ## 1. Venue and cost terms (Traditional route — ₩0)
@@ -55,7 +63,7 @@
 
 | Field | Value |
 |---|---|
-| Title | Fourteen Years of Smatch Warnings on Linux: A Reproducible Longitudinal Study from v3.3 to v7.4 |
+| Title | Bounding Static-Analysis Drift Across Linux Kernel Releases: An Empirical Study of Smatch on x86_64 and ARM64 |
 | Author | Geunsik Lim |
 | Affiliation | Samsung Electronics, Suwon, Republic of Korea |
 | E-mail | leemgs@gmail.com |
@@ -107,15 +115,15 @@ files (3.6%; 91 sites, 7.8%) reproduced all 91 sites exactly.
 
 *Data and Code Availability:* Archive, 2026 run records (`data/raw/linux74/`),
 scripts, upstream-link register, tables, figures, source:
-`https://github.com/leemgs/smatch-linux33-warnings` (tag `esl-r4`), MIT License;
+`https://github.com/leemgs/smatch-linux33-warnings` (tag `esl-r5`), MIT License;
 available to reviewers during review and public no later than acceptance.
 
 ## 6. Cover letter (draft — ready to paste)
 
 > Dear Editor-in-Chief, IEEE Embedded Systems Letters,
 >
-> Please consider the enclosed 4-page letter, **“Fourteen Years of Smatch Warnings on
-> Linux: A Reproducible Longitudinal Study from v3.3 to v7.4,”** by Geunsik Lim
+> Please consider the enclosed 4-page letter, **“Bounding Static-Analysis Drift
+> Across Linux Kernel Releases: An Empirical Study of Smatch on x86_64 and ARM64,”** by Geunsik Lim
 > (Samsung Electronics), for publication in IEEE Embedded Systems Letters.
 >
 > Smatch is a widely used static-analysis tool for the Linux kernel, yet the raw
@@ -158,7 +166,7 @@ available to reviewers during review and public no later than acceptance.
 >
 > **Data and code availability.** The raw archived logs, the 2026 run records, the
 > parser, the derived tables, the figures, and the manuscript source are in
-> `https://github.com/leemgs/smatch-linux33-warnings` (tag `esl-r4`, MIT License).
+> `https://github.com/leemgs/smatch-linux33-warnings` (tag `esl-r5`, MIT License).
 > The repository is available to the editors and reviewers during review and will
 > be public no later than acceptance.
 >
@@ -172,7 +180,7 @@ available to reviewers during review and public no later than acceptance.
 | File | Purpose |
 |---|---|
 | `paper/main.pdf` | 4-page manuscript to upload (SHA-256 recorded in `paper/SHA256`) |
-| `/workspace/downloads/2026-12-26-ESL/smatch-r4-bestpaper.pdf` | exported copy of the same PDF for the user |
+| `/workspace/downloads/2026-12-26-ESL/smatch-r5-x86-arm64.pdf` | exported copy of the same PDF for the user |
 | `/workspace/downloads/2026-12-26-ESL/smatch-r4-response-matrix.md` | P0/P1 → edit/number matrix |
 | `notes/r4-bestpaper-update.md` | R4 change log (repository side) |
 
@@ -212,7 +220,7 @@ overlay image) at the Minor Revision stage. Outline (not produced yet):
   > in both years (19/46 for “ignoring unreachable code.” vs 2/31 for “we
   > previously assumed ‘X’ could be null”). A C=2 determinism re-check reproduced
   > 91 of 91 sites (108 files, 3.6%; 91 sites, 7.8%). Every number is regenerated
-  > from archived logs and run records (tag esl-r4, MIT License).
+  > from archived logs and run records (tag esl-r5, MIT License).
 * **Tools**: the same figure pipeline (`scripts/make_figures.py`, Fig. 1 assets) can
   be exported as PNG frames for the video; no new measurement is required.
 
@@ -222,4 +230,4 @@ overlay image) at the Minor Revision stage. Outline (not produced yet):
   sampled false-positive rate (review BP-10).
 * Catch-all 2026 scope beyond the six 2012 core directories to raise the re-testable
   share above 17%.
-* A DOI archive (Zenodo) of tag `esl-r4` once the repository is public.
+* A DOI archive (Zenodo) of tag `esl-r5` once the repository is public.

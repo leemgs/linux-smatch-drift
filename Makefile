@@ -3,7 +3,7 @@ PYTHON ?= python3
 # for the function-symbol presence check (e.g. make analyze LINUX74_TREE=../linux-7.4).
 LINUX74_TREE ?=
 
-.PHONY: all analyze analyze2012 analyze74 analyze_r4 test figures pdf clean
+.PHONY: all analyze analyze2012 analyze74 analyze_r4 analyze_arm64 test figures pdf clean
 
 all: analyze test figures pdf
 
@@ -22,6 +22,9 @@ analyze74:
 
 analyze_r4:
 	$(PYTHON) scripts/analyze_r4_additions.py
+
+analyze_arm64:
+	$(PYTHON) scripts/analyze_arm64.py
 
 test:
 	$(PYTHON) scripts/test_parser.py

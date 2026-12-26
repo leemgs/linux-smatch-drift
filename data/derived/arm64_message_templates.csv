@@ -1,0 +1,173 @@
+run_id,template,distinct,error,warn,info
+linux74_arm64_defconfig_embedded_scope,ignoring unreachable code.,237,0,237,0
+linux74_arm64_defconfig_embedded_scope,buffer overflow 'X' N <= s32max,44,44,0,0
+linux74_arm64_defconfig_embedded_scope,we previously assumed 'X' could be null (see line N),15,15,0,0
+linux74_arm64_defconfig_embedded_scope,inconsistent indenting,14,0,14,0
+linux74_arm64_defconfig_embedded_scope,bitwise AND condition is false here,14,0,14,0
+linux74_arm64_defconfig_embedded_scope,buffer overflow 'X' N <= N,13,13,0,0
+linux74_arm64_defconfig_embedded_scope,unused return: clk = tegra_clk_register_divider(),11,0,11,0
+linux74_arm64_defconfig_embedded_scope,unused return: clk_name = clk_hw_get_name(),10,0,10,0
+linux74_arm64_defconfig_embedded_scope,unused return: ___stack = bpf_stack_slot(),10,0,10,0
+linux74_arm64_defconfig_embedded_scope,sizeof(void),7,0,7,0
+linux74_arm64_defconfig_embedded_scope,buffer overflow 'X' N <= u32max,6,6,0,0
+linux74_arm64_defconfig_embedded_scope,unused return: ovf = reloc_insn_movw(),5,0,5,0
+linux74_arm64_defconfig_embedded_scope,unused return: ovf = reloc_insn_imm(),5,0,5,0
+linux74_arm64_defconfig_embedded_scope,signed overflow undefined. 'X',4,0,4,0
+linux74_arm64_defconfig_embedded_scope,format string overflow. buf_size: N length: N,4,4,0,0
+linux74_arm64_defconfig_embedded_scope,unused return: val = readl(),4,0,4,0
+linux74_arm64_defconfig_embedded_scope,replace while loop with if statement?,3,0,3,0
+linux74_arm64_defconfig_embedded_scope,'X' is not actually initialized (unreached code).,3,0,0,3
+linux74_arm64_defconfig_embedded_scope,variable dereferenced before check 'X' (see line N),3,0,3,0
+linux74_arm64_defconfig_embedded_scope,unused return: name = function_name_or_default(),3,0,3,0
+linux74_arm64_defconfig_embedded_scope,we never enter this loop,2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: ovf = reloc_data(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,always true condition 'X',2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = __dl_server_attach_bw_locked(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,missing error code? 'X',2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = page_counter_set_max(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: llnode = llist_del_all(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: hw = __clk_hw_register_fixed_rate(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: bit = pca953x_get_bit_mask(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = regmap_read(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,signedness bug returning 'X',2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: rx_st = readl_relaxed(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: tx_st = readl_relaxed(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: status = mmc_spi_command_send(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: rate = alpha_pll_round_rate(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: parent_rate = clk_hw_get_rate(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = regmap_write(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: echoed = __process_echoes(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,buffer overflow 'X' N <= N (assuming for loop doesn't break),2,2,0,0
+linux74_arm64_defconfig_embedded_scope,unused return: clk = clk_register_divider_table(),2,0,2,0
+linux74_arm64_defconfig_embedded_scope,unused return: flags = user_access_save(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__164 = find_first_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__167 = find_next_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: access_ret = arch_make_folio_accessible(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,potential memory corrupting cast N vs N bytes,1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__176 = find_first_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__179 = find_next_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__180 = find_first_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__183 = find_next_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__179 = find_first_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__182 = find_next_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__51 = find_first_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__54 = find_next_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: order = pfn_to_section_compound_order(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: node = ns_tree_node_add(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: calltime = ktime_get(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: starttime = ktime_get(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: rq = rq_of_rt_rq(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: p = dl_task_of(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: rq = rq_of_dl_rq(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: time_slice = (struct sched_class)->get_rr_interval(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,was 'X' instead of 'X',1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: owner = rt_mutex_owner(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: sd_id = cpumask_first(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = __percpu_counter_init_many(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__191 = find_first_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: retval = irq_nmi_setup(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: pteval = huge_ptep_get(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: of_node = irq_domain_get_of_node(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: sync = suspend_device_irq(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __kcsan_scoped_1091_dummy_p = kcsan_begin_scoped_access(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __kcsan_scoped_1094_dummy_p = kcsan_begin_scoped_access(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __kcsan_scoped_1107_dummy_p = kcsan_begin_scoped_access(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__63 = find_first_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__66 = find_next_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: prev = vma_prev(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: page_order = get_order(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = __timekeeping_inject_offset(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: firstexp = __tmigr_cpu_deactivate(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: old_tb = __swap_table_get(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = folio_ref_freeze(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = cgroup_attach_permissions(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__194 = find_next_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: migrating = test_and_set_bit_lock(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: order = max_order_from_offset(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: objcg_free = xa_erase(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__203 = find_first_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_y__206 = find_next_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: _pmu = __must_check_fn(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: pmu = idr_find(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: last = refcount_dec_and_test(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: gpio = gpiod_hwgpio(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = gpiod_request(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: c = to_k3_chan(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = raw_notifier_chain_register(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: err = imx_sc_misc_get_control(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: err = imx_sc_misc_set_control(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = pca953x_read_regs(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = pca953x_irq_pending(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: value = readl(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: dev = vchan_chan_dev(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = idr_alloc(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = gpio_aggregator_activate(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: occ_rx = k3_ringacc_ring_get_occ(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: pll_div_ctl1 = readl_relaxed(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: countval_lo = readl_relaxed(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: countval_hi = readl_relaxed(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: unk1 = readl_relaxed(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: flags = readl_relaxed(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ptr = __must_check_fn(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: hw_ver = readl(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: t_low_ns = div_u64(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: t_high_ns = div_u64(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: status_iic_intrp = ioread32(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: m_cmd = readl_relaxed(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: m_stat = readl_relaxed(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: geni_s = readl_relaxed(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: geni_ios = readl_relaxed(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: fifo_space = xiic_tx_fifo_space(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: mask = (struct pcs_device)->read(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: status = readl(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ipctl = pinctrl_dev_get_drvdata(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: err = intel_dsm(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: status = spi_setup(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: rate = alpha_huayra_pll_round_rate(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: freq_hz = alpha_pll_round_rate(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = gdsc_update_collapse_bit(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: info = pinctrl_dev_get_drvdata(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: val = sdhci_readl(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,testing array offset 'X' after use.,1,1,0,0
+linux74_arm64_defconfig_embedded_scope,unused return: host_version = readw_relaxed(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: reg = sdhci_readb(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = spmi_vreg_update_bits(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: pctl = dev_get_drvdata(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: version = readl_relaxed(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = pwrap_write(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: reg = ocmem_read(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = kernel_connect(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = of_address_to_resource(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: session = get_pid(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: num_errors = tegra_qspi_start_dma_based_transfer(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: num_errors = tegra_qspi_start_cpu_based_transfer(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: err = tegra_spi_start_dma_based_transfer(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: err = tegra_spi_start_cpu_based_transfer(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: num = (struct tty_operations)->write(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: num = inq_canon(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: num = read_cnt(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: sid = pid_vnr(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: index = devpts_new_index(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: vc = vc_deallocate(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: size = vcs_size(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: val = readl_relaxed(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: clk = clk_register_fixed_factor(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: data = mouse_reporting(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: bind = con_is_bound(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = (struct uart_port)->rs485_config(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = uart_get_lsr_info(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = uart_get_rs485_config(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = uart_set_rs485_config(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = uart_set_iso7816_config(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = uart_get_iso7816_config(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: ret = (struct uart_ops)->ioctl(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: status = (struct uart_ops)->get_mctrl(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: console = uart_console_registered(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: fifotaken = pl011_fifo_to_tty(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: save_ICP = inb_p(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: save_mcr = serial8250_in_MCR(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: save_ier = serial_in(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: status = serial8250_modem_status(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_guard_548 = class_serial8250_rpm_constructor(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: __UNIQUE_ID_guard_551 = class_serial8250_rpm_constructor(),1,0,1,0
+linux74_arm64_defconfig_embedded_scope,unused return: stack = bpf_stack_slot(),1,0,1,0

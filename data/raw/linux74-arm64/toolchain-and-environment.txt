@@ -1,0 +1,85 @@
+Linux 7.4 x Smatch 2026-12-26 ARM64 run — environment record
+============================================================
+
+Date of run : 2026-12-26 (Asia/Seoul); primary pass 18:06:01--18:26:58 KST,
+              per-file retries 18:27:21--18:29:40 KST, determinism re-check 18:30:31 KST
+Host        : Linux workspace 6.12.123-guest-1.2 x86_64 (4 vCPU, 4.0 GiB RAM, 235 GiB disk)
+              minimal container; conda-forge packages installed into
+              /workspace/.tools/envs/kbuild (micromamba 2.10.0, conda-forge channel)
+
+Kernel
+------
+Source      : https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.4.tar.xz
+              mainline release 2026-12-20 (the same tarball as the x86_64 anchor)
+Tarball size: 164,871,804 bytes
+Tarball SHA-256: 59e4a4492710120c2bbbb4308a230137d40e5c3addfda656ef443153f02c5db6
+Makefile    : VERSION=7 PATCHLEVEL=4 SUBLEVEL=0 EXTRAVERSION= (7.4.0)
+Config      : config-7.4.0-arm64-defconfig  (make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- defconfig)
+              3,310 CONFIG_...=y, 1,592 CONFIG_...=m, 5,039 "is not set"
+              CONFIG_ARM64=y, CONFIG_64BIT=y, CONFIG_SMP=y, CONFIG_COMPAT=y,
+              CONFIG_MODULES=y, little-endian (CONFIG_CPU_BIG_ENDIAN not set)
+
+Compiler
+--------
+cross gcc   : aarch64-conda-linux-gnu-gcc (conda-forge gcc 16.2.0-10) 16.2.0
+              (wrapper symlink aarch64-linux-gnu-gcc -> aarch64-conda-linux-gnu-gcc)
+host gcc    : x86_64-conda-linux-gnu-gcc (conda-forge gcc 16.2.0-10) 16.2.0 (HOSTCC / scripts)
+binutils    : GNU ld (GNU Binutils) 2.46.1 (aarch64-conda-linux-gnu-ld)
+Kbuild      : CONFIG_CC_VERSION_TEXT="aarch64-linux-gnu-gcc (conda-forge gcc 16.2.0-10) 16.2.0"
+Other host tools: bison, flex, bc, perl, python 3.12, openssl, sqlite 3.55.0,
+              elfutils (libelf), pkg-config, make (all from the same conda-forge env)
+
+Smatch
+------
+Same pinned checker as the x86_64 anchor (see ../linux74/smatch-version.txt and
+smatch-version.txt here): error27/smatch commit
+b8652e7d47daef1ff8e24ad23f2684d3ac284eab (2026-11-12), `smatch --version`
+v0.5.0-10106-gb8652e7d, Makefile 0.6.4, smatch_data/kernel submodule
+64507562f8cc88e410b4d29aded8463cee372bde.
+
+Exact run commands
+------------------
+kbuild CHECK wrapper (/workspace/.tools/smatch_arm64_check.sh):
+  #!/bin/sh
+  "$SMATCH" "$@"            # CHECKFLAGS + c_flags + <file>.c
+  rc=$?
+  [ "$rc" -ne 0 ] && echo "SMATCH_ABORT rc=$rc args=$*"
+  exit 0                    # abort-tolerant: kbuild continues, the parser marks the file
+
+0) Configure and prepare:
+   make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- defconfig
+   make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j4 prepare
+
+1) Primary ARM64 scope — built-in objects under arm64 defconfig, C=1:
+   make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -k -j3 C=1 \
+        CHECK=/workspace/.tools/smatch_arm64_check.sh \
+        mm/ kernel/ arch/arm64/kernel/ arch/arm64/mm/ \
+        drivers/gpio/ drivers/i2c/ drivers/spi/ drivers/watchdog/ drivers/dma/ \
+        drivers/mmc/ drivers/regulator/ drivers/clk/ drivers/pinctrl/ drivers/soc/ drivers/tty/
+   (run as resumable make blocks of <=270 s wall-clock; ===CHUNK_START/END=== markers
+    in the log; 5 blocks, 18:06:01--18:26:58 KST, final rc=0)
+   Result: 1,887 distinct C files attempted, 1,884 completed, 3 aborted inside
+   Smatch's own guards (kernel/bpf/fixups.c state-count OOM; kernel/bpf/syscall.c
+   state-count OOM; kernel/bpf/verifier.c xalloc "out of memory" plus the state
+   guard after a -j1 retry).
+
+2) Per-file retries (C=2, -j1) of the three aborted files:
+   make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j1 C=2 CHECK=... kernel/bpf/fixups.o
+   (same for kernel/bpf/syscall.o, kernel/bpf/verifier.o) -> linux74-arm64-defconfig-retry.log.gz
+   All three still abort at Smatch's own state/implication guards; partial
+   diagnostics printed before the abort are kept.
+
+3) Determinism re-check (C=2) on three directories:
+   make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- -j3 C=2 CHECK=... \
+        arch/arm64/mm/ drivers/gpio/ drivers/watchdog/
+   -> linux74-arm64-defconfig-recheck.log.gz (110 files, 66 distinct sites,
+      66/66 identical to the first pass, 0 aborted)
+
+Notes
+-----
+* `make <dir>/` under kbuild builds all built-in (obj-y) objects in the directory
+  and below; loadable-module (=m) objects of these directories are NOT part of
+  this scope. The x86_64 anchor (../linux74) is a full `x86_64_defconfig` build
+  (2,994 files); the ARM64 run is a 15-directory embedded scope of `arm64 defconfig`.
+* The `whoami: cannot find name for user ID 1000` line in the logs comes from the
+  container and is not a diagnostic.

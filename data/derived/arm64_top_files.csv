@@ -1,0 +1,16 @@
+rank,file,distinct,share_pct,group,dominant_class,aborted_file
+1,drivers/tty/serial/serial_core.c,20,3.4,drivers/tty,dead_code,0
+2,kernel/bpf/verifier.c,20,3.4,kernel,logic_other,1
+3,drivers/gpio/gpiolib.c,19,3.2,drivers/gpio,dead_code,0
+4,kernel/irq/manage.c,17,2.9,kernel,dead_code,0
+5,include/linux/nodemask.h,16,2.7,other,logic_other,0
+6,kernel/events/core.c,16,2.7,kernel,dead_code,0
+7,drivers/dma/ti/k3-udma.c,13,2.2,drivers/dma,bounds,0
+8,arch/arm64/kernel/module.c,12,2.0,arch/arm64/kernel,logic_other,0
+9,drivers/tty/n_tty.c,12,2.0,drivers/tty,dead_code,0
+10,drivers/tty/serial/8250/8250_port.c,11,1.9,drivers/tty,dead_code,0
+11,drivers/gpio/gpio-pca953x.c,10,1.7,drivers/gpio,logic_other,0
+12,drivers/gpio/gpio-aggregator.c,10,1.7,drivers/gpio,dead_code,0
+13,kernel/bpf/liveness.c,9,1.5,kernel,bounds,0
+14,drivers/gpio/gpiolib-cdev.c,9,1.5,drivers/gpio,dead_code,0
+15,drivers/tty/vt/vt.c,9,1.5,drivers/tty,dead_code,0

@@ -1,0 +1,8 @@
+run_id,warning_class,label,total,error,warn,info,share_pct
+linux74_arm64_defconfig_embedded_scope,null_deref,Null-pointer dereference,18,15,3,0,3.1
+linux74_arm64_defconfig_embedded_scope,dead_code,Dead-code information,239,0,239,0,40.7
+linux74_arm64_defconfig_embedded_scope,bounds,Buffer / array bounds,70,70,0,0,11.9
+linux74_arm64_defconfig_embedded_scope,uninitialized,Uninitialized variable,3,0,0,3,0.5
+linux74_arm64_defconfig_embedded_scope,logic_other,Logic / other,257,0,257,0,43.8
+linux74_arm64_defconfig_embedded_scope,memory_leak,Memory leak,0,0,0,0,0.0
+linux74_arm64_defconfig_embedded_scope,lock_imbalance,Lock imbalance,0,0,0,0,0.0

@@ -1,0 +1,2 @@
+run_id,files_rechecked,files_pct_of_completed,aborted_in_recheck,raw_diagnostics,distinct_sites,distinct_sites_pct_of_first_pass,distinct_sites_identical_in_first_pass,distinct_sites_missing_in_first_pass,c_file_sites_first_pass_in_rechecked_files,c_file_sites_first_pass_missing_in_recheck,persist_pct
+linux74_arm64_defconfig_recheck,110,5.8,0,66,66,11.2,66,0,64,0,100.0

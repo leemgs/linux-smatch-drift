@@ -1,0 +1,4 @@
+run_id,severity,count,total,pct,ci95_low_pct,ci95_high_pct
+linux74_arm64_defconfig_embedded_scope,error,85,587,14.5,11.9,17.6
+linux74_arm64_defconfig_embedded_scope,warn,499,587,85.0,81.9,87.7
+linux74_arm64_defconfig_embedded_scope,info,3,587,0.5,0.2,1.5

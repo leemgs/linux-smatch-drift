@@ -175,6 +175,54 @@ def test_r4_additions():
     assert ch["five_timed_steps_sum_real_s"] == "1425.1" and ch["five_timed_steps_outer_total_real_s"] == "1425.2"
 
 
+def test_r5_arm64():
+    """R5: Linux 7.4 ARM64 embedded-scope run and x86_64-vs-ARM64 comparison."""
+    der = ROOT / "data" / "derived"
+
+    def rows(name):
+        return list(csv.DictReader(open(der / name, encoding="utf-8")))
+
+    s = rows("arm64_summary.csv")[0]
+    assert s["arch"] == "arm64" and s["kernel"] == "7.4.0"
+    assert s["checked_c_files_attempted"] == "1887"
+    assert s["checked_c_files_completed"] == "1884"
+    assert s["files_smatch_aborted"] == "3"
+    assert (s["raw_diagnostics"], s["distinct_sites"]) == ("670", "587")
+    assert (s["distinct_error"], s["distinct_warn"], s["distinct_info"]) == ("85", "499", "3")
+    assert s["files_with_diagnostics"] == "202"
+    assert s["distinct_per_1000_checked"] == "311.6"
+
+    cls = {r["warning_class"]: int(r["total"]) for r in rows("arm64_class_breakdown.csv")}
+    assert cls == {"null_deref": 18, "dead_code": 239, "bounds": 70, "uninitialized": 3,
+                   "logic_other": 257, "memory_leak": 0, "lock_imbalance": 0}
+    assert sum(cls.values()) == 587
+
+    ab = sorted(r["file"] for r in rows("arm64_aborted_files.csv"))
+    assert ab == ["kernel/bpf/fixups.c", "kernel/bpf/syscall.c", "kernel/bpf/verifier.c"]
+
+    rc = rows("arm64_recheck_determinism.csv")[0]
+    assert rc["files_rechecked"] == "110" and rc["distinct_sites"] == "66"
+    assert rc["distinct_sites_identical_in_first_pass"] == "66" and rc["persist_pct"] == "100.0"
+    assert rc["c_file_sites_first_pass_missing_in_recheck"] == "0"
+
+    vs = {r["metric"]: r["value"] for r in rows("arm64_vs_x86_summary.csv")}
+    assert vs["shared_completed_files"] == "303"
+    assert vs["arm64_only_completed_files"] == "1581"
+    assert (vs["shared_file_sites_x86_64"], vs["shared_file_sites_arm64"]) == ("239", "238")
+    assert (vs["shared_file_identical_sites"], vs["shared_file_identical_pct_of_union"]) == ("222", "87.1")
+    assert (vs["shared_file_x86_64_only_sites"], vs["shared_file_arm64_only_sites"]) == ("17", "16")
+    assert vs["embedded_driver_dirs_files_completed"] == "1453"
+    assert vs["embedded_driver_dirs_sites"] == "327"
+    assert vs["embedded_driver_dirs_rate_per_1k"] == "225.1"
+    assert vs["arch64_files_completed"] == "82" and vs["arch64_sites"] == "14"
+
+    cfg = (ROOT / "data" / "raw" / "linux74-arm64" / "config-7.4.0-arm64-defconfig").read_text(
+        encoding="utf-8", errors="replace").splitlines()
+    assert sum(1 for ln in cfg if re.match(r"^CONFIG_[A-Za-z0-9_]+=y$", ln)) == 3310
+    assert sum(1 for ln in cfg if re.match(r"^CONFIG_[A-Za-z0-9_]+=m$", ln)) == 1592
+    assert sum(1 for ln in cfg if ln.endswith(" is not set")) == 5039
+
+
 if __name__ == "__main__":
     test_regex_and_normalize()
     test_classify()
@@ -182,4 +230,5 @@ if __name__ == "__main__":
     test_r2_statistics()
     test_r3_linux74_numbers()
     test_r4_additions()
+    test_r5_arm64()
     print("all parser tests passed")

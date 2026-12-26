@@ -1,0 +1,25 @@
+Smatch revision used for the Linux 7.4 ARM64 run (R5)
+====================================================
+
+The checker is byte-for-byte the same pinned revision as the x86_64 anchor
+(see ../linux74/smatch-version.txt):
+Repository : https://github.com/error27/smatch.git  (Dan Carpenter's official mirror)
+Branch     : origin/devel
+Commit     : b8652e7d47daef1ff8e24ad23f2684d3ac284eab (2026-11-12)
+`./smatch --version` output: v0.5.0-10106-gb8652e7d
+Makefile VERSION: 0.6.4
+smatch_data/kernel submodule: 64507562f8cc88e410b4d29aded8463cee372bde
+
+Build command (host tool, conda-forge x86_64 gcc 16.2.0, sqlite 3.55.0 via pkg-config):
+  make -j4 smatch CFLAGS="-g -O2 -I<env>/include" LDFLAGS="-L<env>/lib -Wl,-rpath,<env>/lib"
+The smatch binary lives next to smatch_data/, so its data directory resolves to
+<repo>/smatch_data/ (smatch.c: bin_dir/smatch_data/).
+
+Checker invocation inside kbuild for ARCH=arm64 (kbuild CHECKFLAGS, verbatim from the
+raw log's SMATCH_ABORT args lines):
+  -D__linux__ -Dlinux -D__STDC__ -Dunix -D__unix__ -Wbitwise -Wno-return-void
+  -Wno-unknown-attribute -D__AARCH64EL__ -D__aarch64__ --arch=arm64
+  -mlittle-endian -m64
+followed by the full kbuild c_flags and <file>.c. Smatch (sparse) maps
+`--arch=arm64` to target-arm64.c (MACH_ARM64), so the warnings on shared files
+use the 64-bit little-endian target definitions exactly as on x86_64.

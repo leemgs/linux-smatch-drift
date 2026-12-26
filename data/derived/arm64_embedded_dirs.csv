@@ -1,0 +1,17 @@
+group,is_embedded_driver_dir,is_arch64_specific,files_attempted,files_completed,files_aborted,distinct_sites,error,warn,info,error_share_pct,sites_per_1000_completed,files_with_diag,files_with_diag_pct,share_of_scope_sites_pct,dominant_class,top_template,top_template_n
+arch/arm64/kernel,0,1,62,62,0,14,0,14,0,0.0,225.8,3,4.8,2.4,logic_other,unused return: ovf = reloc_insn_movw(),5
+arch/arm64/mm,0,1,20,20,0,0,0,0,0,0.0,0.0,0,0.0,0.0,,,0
+mm,0,0,91,91,0,39,5,34,0,12.8,428.6,25,27.5,6.6,logic_other,ignoring unreachable code.,10
+kernel,0,0,258,255,3,186,29,155,2,15.6,729.4,57,22.4,31.7,dead_code,ignoring unreachable code.,88
+drivers/clk,1,0,702,702,0,41,0,41,0,0.0,58.4,21,3.0,7.0,logic_other,unused return: clk = tegra_clk_register_divider(),11
+drivers/gpio,1,0,56,56,0,62,0,62,0,0.0,1107.1,12,21.4,10.6,dead_code,ignoring unreachable code.,45
+drivers/i2c,1,0,49,49,0,20,3,17,0,15.0,408.2,9,18.4,3.4,logic_other,buffer overflow 'X' N <= s32max,3
+drivers/spi,1,0,45,45,0,6,2,4,0,33.3,133.3,3,6.7,1.0,logic_other,buffer overflow 'X' N <= N,1
+drivers/mmc,1,0,63,63,0,11,2,9,0,18.2,174.6,8,12.7,1.9,logic_other,unused return: status = mmc_spi_command_send(),2
+drivers/pinctrl,1,0,216,216,0,15,3,12,0,20.0,69.4,11,5.1,2.6,dead_code,ignoring unreachable code.,6
+drivers/regulator,1,0,52,52,0,2,0,2,0,0.0,38.5,2,3.8,0.3,logic_other,unused return: ret = spmi_vreg_update_bits(),1
+drivers/soc,1,0,114,114,0,17,7,10,0,41.2,149.1,10,8.8,2.9,bounds,buffer overflow 'X' N <= N,5
+drivers/tty,1,0,74,74,0,103,8,94,1,7.8,1391.9,18,24.3,17.5,dead_code,ignoring unreachable code.,63
+drivers/watchdog,1,0,31,31,0,2,2,0,0,100.0,64.5,1,3.2,0.3,bounds,buffer overflow 'X' N <= N (assuming for loop doesn't break),2
+drivers/dma,1,0,51,51,0,48,23,25,0,47.9,941.2,17,33.3,8.2,bounds,ignoring unreachable code.,15
+other,0,0,3,3,0,21,1,20,0,4.8,,5,166.7,3.6,logic_other,always true condition 'X',2

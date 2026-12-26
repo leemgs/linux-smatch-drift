@@ -195,7 +195,7 @@ def fig3():
     summ = json.loads((ROOT / "data" / "derived" / "analysis_summary_linux74.json").read_text())
     mc = summ["matched_core"]
 
-    fig = plt.figure(figsize=(5.5, 1.62))
+    fig = plt.figure(figsize=(5.5, 1.35))
     gs = gridspec.GridSpec(1, 3, width_ratios=[1.30, 1.02, 0.72], wspace=0.80,
                            left=0.105, right=0.995, bottom=0.215, top=0.955)
 

@@ -1,0 +1,256 @@
+file,line,func,severity,message,warning_class,in_x86_64,in_arm64,identical_both,group
+drivers/dma/dmaengine.c,1402,__get_unmap_pool,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/dma
+drivers/tty/n_tty.c,330,n_tty_packet_mode_flush,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/n_tty.c,750,commit_echoes,warn,unused return: echoed = __process_echoes(),logic_other,1,1,1,drivers/tty
+drivers/tty/n_tty.c,753,commit_echoes,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/n_tty.c,767,process_echoes,warn,unused return: echoed = __process_echoes(),logic_other,1,1,1,drivers/tty
+drivers/tty/n_tty.c,770,process_echoes,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/n_tty.c,1089,isig,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/n_tty.c,2243,n_tty_read,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/n_tty.c,2388,n_tty_write,warn,unused return: num = (struct tty_operations)->write(),logic_other,1,1,1,drivers/tty
+drivers/tty/n_tty.c,2389,n_tty_write,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/n_tty.c,2491,n_tty_ioctl,warn,unused return: num = inq_canon(),logic_other,1,1,1,drivers/tty
+drivers/tty/n_tty.c,2493,n_tty_ioctl,warn,unused return: num = read_cnt(),logic_other,1,1,1,drivers/tty
+drivers/tty/n_tty.c,2494,n_tty_ioctl,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/pty.c,63,pty_close,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/pty.c,262,pty_set_termios,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/pty.c,326,pty_start,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/pty.c,338,pty_stop,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/pty.c,789,ptmx_open,warn,unused return: index = devpts_new_index(),logic_other,1,1,1,drivers/tty
+drivers/tty/pty.c,791,ptmx_open,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/8250/8250_core.c,175,serial_link_irq_chain,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/8250/8250_core.c,615,serial8250_suspend_port,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/8250/8250_port.c,1257,autoconfig_irq,warn,unused return: save_ICP = inb_p(),logic_other,1,1,1,drivers/tty
+drivers/tty/serial/8250/8250_port.c,1264,autoconfig_irq,warn,unused return: save_mcr = serial8250_in_MCR(),logic_other,1,1,1,drivers/tty
+drivers/tty/serial/8250/8250_port.c,1267,autoconfig_irq,warn,unused return: save_ier = serial_in(),logic_other,1,1,1,drivers/tty
+drivers/tty/serial/8250/8250_port.c,1268,autoconfig_irq,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/8250/8250_port.c,1957,serial8250_do_get_mctrl,warn,unused return: status = serial8250_modem_status(),logic_other,1,1,1,drivers/tty
+drivers/tty/serial/8250/8250_port.c,1959,serial8250_do_get_mctrl,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/8250/8250_port.c,2174,serial8250_startup_special,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/8250/8250_port.c,2261,serial8250_THRE_test,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/8250/8250_port.c,2453,serial8250_do_shutdown,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/8250/8250_port.c,2666,serial8250_update_uartclk,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/8250/8250_port.c,2875,serial8250_do_set_termios,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1456,uart_rs485_config,warn,unused return: ret = (struct uart_port)->rs485_config(),logic_other,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1457,uart_rs485_config,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1475,uart_get_rs485_config,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1510,uart_set_rs485_config,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1536,uart_get_iso7816_config,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1568,uart_set_iso7816_config,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1618,uart_ioctl,warn,unused return: ret = uart_get_lsr_info(),logic_other,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1622,uart_ioctl,warn,unused return: ret = uart_get_rs485_config(),logic_other,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1626,uart_ioctl,warn,unused return: ret = uart_set_rs485_config(),logic_other,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1630,uart_ioctl,warn,unused return: ret = uart_set_iso7816_config(),logic_other,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1634,uart_ioctl,warn,unused return: ret = uart_get_iso7816_config(),logic_other,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1638,uart_ioctl,warn,unused return: ret = (struct uart_ops)->ioctl(),logic_other,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1759,uart_tty_port_shutdown,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,1866,uart_hangup,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,2059,uart_line_info,warn,unused return: status = (struct uart_ops)->get_mctrl(),logic_other,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,2060,uart_line_info,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,2493,uart_resume_port,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,2635,uart_configure_port,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,3038,console_show,warn,unused return: console = uart_console_registered(),logic_other,1,1,1,drivers/tty
+drivers/tty/serial/serial_core.c,3243,serial_core_remove_one_port,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/tty_io.c,283,check_tty_count,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/tty_io.c,3012,__do_SAK,warn,unused return: session = get_pid(),logic_other,1,1,1,drivers/tty
+drivers/tty/tty_io.c,3014,__do_SAK,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/tty_io.c,3024,__do_SAK,warn,inconsistent indenting,logic_other,1,1,1,drivers/tty
+drivers/tty/tty_io.c,3466,tty_register_driver,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/tty_io.c,3509,tty_unregister_driver,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/tty_jobctrl.c,181,session_clear_tty,warn,inconsistent indenting,logic_other,1,1,1,drivers/tty
+drivers/tty/tty_jobctrl.c,228,tty_signal_session_leader,warn,inconsistent indenting,logic_other,1,1,1,drivers/tty
+drivers/tty/tty_jobctrl.c,551,tiocgsid,warn,unused return: sid = pid_vnr(),logic_other,1,1,1,drivers/tty
+drivers/tty/tty_jobctrl.c,554,tiocgsid,info,'__pu_err' is not actually initialized (unreached code).,uninitialized,0,1,0,drivers/tty
+drivers/tty/tty_jobctrl.c,554,tiocgsid,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/tty_port.c,404,tty_port_hangup,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/tty_port.c,665,tty_port_close_start,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/tty_port.c,785,tty_port_open,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/keyboard.c,1303,kbd_bh,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/keyboard.c,1601,kbd_event,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/keyboard.c,1756,vt_do_kdgkbdiacr,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/keyboard.c,1779,vt_do_kdgkbdiacruc,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/keyboard.c,2105,vt_do_kdgkb_ioctl,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/keyboard.c,2142,vt_do_kdskled,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/keyboard.c,2154,vt_do_kdskled,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/selection.c,409,paste_selection,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/vc_screen.c,238,vcs_lseek,warn,unused return: size = vcs_size(),logic_other,1,1,1,drivers/tty
+drivers/tty/vt/vc_screen.c,240,vcs_lseek,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/vt.c,1819,vc_t416_color,error,buffer overflow 'vc->vc_par' 16 <= s32max,bounds,1,1,1,drivers/tty
+drivers/tty/vt/vt.c,1820,vc_t416_color,error,buffer overflow 'vc->vc_par' 16 <= s32max,bounds,1,1,1,drivers/tty
+drivers/tty/vt/vt.c,1821,vc_t416_color,error,buffer overflow 'vc->vc_par' 16 <= s32max,bounds,1,1,1,drivers/tty
+drivers/tty/vt/vt.c,3721,tioclinux,warn,unused return: data = mouse_reporting(),logic_other,1,1,1,drivers/tty
+drivers/tty/vt/vt.c,3722,tioclinux,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/vt.c,4415,show_bind,warn,unused return: bind = con_is_bound(),logic_other,1,1,1,drivers/tty
+drivers/tty/vt/vt.c,4995,con_get_cmap,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/vt.c,5058,con_font_get,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/vt.c,5142,con_font_default,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/vt_ioctl.c,624,vt_setactivate,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/vt_ioctl.c,638,vt_disallocate,warn,unused return: vc = vc_deallocate(),logic_other,1,1,1,drivers/tty
+drivers/tty/vt/vt_ioctl.c,641,vt_disallocate,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/vt_ioctl.c,788,vt_ioctl,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/vt_ioctl.c,812,vt_ioctl,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/vt_ioctl.c,823,vt_ioctl,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/vt_ioctl.c,844,vt_ioctl,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+drivers/tty/vt/vt_ioctl.c,1300,vt_move_to_console,warn,ignoring unreachable code.,dead_code,1,1,1,drivers/tty
+kernel/async.c,127,async_run_entry_fn,warn,unused return: calltime = ktime_get(),logic_other,1,1,1,kernel
+kernel/async.c,315,async_synchronize_cookie_domain,warn,unused return: starttime = ktime_get(),logic_other,1,1,1,kernel
+kernel/cgroup/cgroup.c,5557,__cgroup_procs_write,warn,unused return: ret = cgroup_attach_permissions(),logic_other,1,1,1,kernel
+kernel/cgroup/cgroup.c,5560,__cgroup_procs_write,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/cgroup/cgroup.c,7389,cgroup_disable,warn,we never enter this loop,dead_code,1,1,1,kernel
+kernel/cpu.c,3299,mitigations_parse_cmdline,warn,replace while loop with if statement?,logic_other,0,1,0,kernel
+kernel/crash_core.c,310,crash_exclude_core_ranges,warn,we never enter this loop,dead_code,1,0,0,kernel
+kernel/dma/direct.c,382,dma_direct_free,warn,unused return: page_order = get_order(),logic_other,1,1,1,kernel
+kernel/dma/swiotlb.c,1501,mem_used,warn,inconsistent indenting,logic_other,1,1,1,kernel
+kernel/events/core.c,357,event_function_call,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/events/core.c,4126,visit_groups_merge,error,we previously assumed '*evt' could be null (see line 4127),null_deref,1,1,1,kernel
+kernel/events/core.c,5573,attach_global_ctx_data,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/events/core.c,6042,perf_event_release_kernel,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/events/core.c,7612,perf_mmap,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/events/core.c,8082,perf_sample_ustack_size,warn,signed overflow undefined. 'header_size + stack_size < header_size',logic_other,1,1,1,kernel
+kernel/events/core.c,9328,perf_event_exec,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/events/core.c,9530,perf_event_alloc_task_data,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/events/core.c,13158,perf_pmu_register,warn,unused return: _pmu = __must_check_fn(),logic_other,1,1,1,kernel
+kernel/events/core.c,13184,__pmu_detach_event,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/events/core.c,13273,perf_pmu_unregister,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/events/core.c,13427,perf_init_event,warn,unused return: pmu = idr_find(),logic_other,1,1,1,kernel
+kernel/events/core.c,13428,perf_init_event,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/events/core.c,13807,perf_event_alloc,info,'__ptr' is not actually initialized (unreached code).,uninitialized,1,1,1,kernel
+kernel/events/core.c,13807,perf_event_alloc,info,'__val' is not actually initialized (unreached code).,uninitialized,1,1,1,kernel
+kernel/events/core.c,13807,perf_event_alloc,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/events/hw_breakpoint.c,246,bp_slots_histogram_add,error,buffer overflow 'hist->count' 4 <= s32max,bounds,1,0,0,kernel
+kernel/exit.c,368,will_become_orphaned_pgrp,warn,inconsistent indenting,logic_other,1,1,1,kernel
+kernel/exit.c,391,has_stopped_jobs,warn,inconsistent indenting,logic_other,1,1,1,kernel
+kernel/exit.c,2007,abort,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/futex/core.c,262,futex_private_hash,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/futex/core.c,278,futex_hash,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/futex/core.c,1549,futex_cleanup_end,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/futex/core.c,1870,futex_hash_allocate,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/futex/core.c,2010,futex_hash_allocate_default,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/futex/syscalls.c,66,futex_get_robust_list_common,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/futex/waitwake.c,203,futex_wake,warn,missing error code? 'ret',logic_other,1,1,1,kernel
+kernel/irq/chip.c,67,irq_set_irq_type,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/chip.c,82,irq_set_handler_data,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/chip.c,100,irq_set_msi_desc_off,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/chip.c,130,irq_set_chip_data,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/chip.c,592,handle_nested_irq,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/chip.c,655,handle_untracked_irq,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/cpuhotplug.c,185,irq_migrate_all_off_this_cpu,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/irqdesc.c,340,actions_show,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/irqdomain.c,732,irq_domain_associate_many,warn,unused return: of_node = irq_domain_get_of_node(),logic_other,1,1,1,kernel
+kernel/irq/manage.c,430,irq_update_affinity_desc,warn,ignoring unreachable code.,dead_code,0,1,0,kernel
+kernel/irq/manage.c,537,irq_affinity_notify,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,578,irq_set_affinity_notifier,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,655,irq_set_vcpu_affinity,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,685,__disable_irq_nosync,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,872,irq_set_irq_wake,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,985,irq_set_parent,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,1049,irq_thread_check_affinity,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,1993,__free_irq,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,2066,__cleanup_nmi,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,2342,request_nmi,warn,unused return: retval = irq_nmi_setup(),logic_other,1,1,1,kernel
+kernel/irq/manage.c,2345,request_nmi,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,2397,irq_percpu_is_enabled,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,2460,__free_percpu_irq,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,2647,request_percpu_nmi,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,2742,irq_get_irqchip_state,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/manage.c,2787,irq_set_irqchip_state,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/pm.c,137,suspend_device_irqs,warn,unused return: sync = suspend_device_irq(),logic_other,1,1,1,kernel
+kernel/irq/pm.c,139,suspend_device_irqs,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/proc.c,98,irq_affinity_hint_proc_show,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/irq/resend.c,81,irq_sw_resend,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/jump_label.c,653,__jump_label_mod_text_reserved,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/jump_label.c,741,jump_label_add_module,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/kexec_core.c,1279,crash_cma_ranges_show,warn,we never enter this loop,dead_code,1,0,0,kernel
+kernel/locking/mutex.c,53,__mutex_init_generic,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/locking/qspinlock.c,347,queued_spin_lock_slowpath,warn,was '== 0' instead of '=',logic_other,1,1,1,kernel
+kernel/locking/rwsem.c,328,__init_rwsem,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/module/kallsyms.c,60,elf_type,warn,bitwise AND condition is false here,logic_other,1,1,1,kernel
+kernel/module/kallsyms.c,66,elf_type,warn,bitwise AND condition is false here,logic_other,1,1,1,kernel
+kernel/nstree.c,207,__ns_tree_add,warn,unused return: node = ns_tree_node_add(),logic_other,1,1,1,kernel
+kernel/panic.c,1204,__stack_chk_fail,warn,unused return: flags = smap_save(),logic_other,1,0,0,kernel
+kernel/panic.c,1204,__stack_chk_fail,warn,unused return: flags = user_access_save(),logic_other,0,1,0,kernel
+kernel/panic.c,1209,__stack_chk_fail,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/printk/nbcon.c,1575,__nbcon_atomic_flush_pending_con,warn,replace while loop with if statement?,logic_other,1,1,1,kernel
+kernel/printk/nbcon.c,1598,__nbcon_atomic_flush_pending_con,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/rcu/srcutree.c,210,init_srcu_struct_nodes,error,buffer overflow 'ssp->srcu_sup->level' 3 <= s32max,bounds,1,1,1,kernel
+kernel/rcu/tree.c,2240,rcu_gp_cleanup,error,buffer overflow '__per_cpu_offset' 512 <= s32max,bounds,0,1,0,kernel
+kernel/rcu/tree.c,2240,rcu_gp_cleanup,error,buffer overflow '__per_cpu_offset' 64 <= s32max,bounds,1,0,0,kernel
+kernel/rcu/tree.c,2798,force_qs_rnp,error,buffer overflow '__per_cpu_offset' 512 <= s32max,bounds,0,1,0,kernel
+kernel/rcu/tree.c,2798,force_qs_rnp,error,buffer overflow '__per_cpu_offset' 64 <= s32max,bounds,1,0,0,kernel
+kernel/rseq.c,298,rseq_slowpath_update_usr,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/sched/fair.c,1884,account_mm_sched,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/sched/fair.c,2100,task_cache_work,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/sched/fair.c,3879,task_numa_placement,warn,ignoring unreachable code.,dead_code,0,1,0,kernel
+kernel/sched/fair.c,4427,task_numa_work,warn,inconsistent indenting,logic_other,0,1,0,kernel
+kernel/sched/fair.c,13981,sched_balance_rq,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/seccomp.c,1379,__seccomp_filter,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/seccomp.c,1415,__seccomp_permit_syscall,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/signal.c,207,next_signal,warn,we never enter this loop,dead_code,1,1,1,kernel
+kernel/signal.c,1489,__kill_pgrp_info,warn,inconsistent indenting,logic_other,1,1,1,kernel
+kernel/signal.c,1581,kill_pid_usb_asyncio,warn,potential memory corrupting cast 8 vs 4 bytes,logic_other,1,1,1,kernel
+kernel/signal.c,3229,exit_signals,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/sys.c,296,__do_sys_setpriority,warn,inconsistent indenting,logic_other,1,1,1,kernel
+kernel/sys.c,364,__do_sys_getpriority,warn,inconsistent indenting,logic_other,1,1,1,kernel
+kernel/time/alarmtimer.c,112,alarmtimer_rtc_add_device,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/alarmtimer.c,194,alarmtimer_fired,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/alarmtimer.c,232,alarmtimer_suspend,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/alarmtimer.c,385,alarm_try_to_cancel,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/clocksource.c,467,watchdog_check_freq,warn,unused return: wd_ts0 = (struct clocksource)->read(),logic_other,1,0,0,kernel
+kernel/time/clocksource.c,468,watchdog_check_freq,warn,unused return: cs_ts = (struct clocksource)->read(),logic_other,1,0,0,kernel
+kernel/time/clocksource.c,469,watchdog_check_freq,warn,unused return: wd_ts1 = (struct clocksource)->read(),logic_other,1,0,0,kernel
+kernel/time/clocksource.c,472,watchdog_check_freq,warn,ignoring unreachable code.,dead_code,1,0,0,kernel
+kernel/time/hrtimer.c,372,ktime_add_safe,warn,signed overflow undefined. 'lhs + rhs < lhs',logic_other,1,1,1,kernel
+kernel/time/hrtimer.c,372,ktime_add_safe,warn,signed overflow undefined. 'lhs + rhs < rhs',logic_other,1,1,1,kernel
+kernel/time/hrtimer.c,992,clock_was_set,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/posix-timers.c,456,posix_timer_unhash_and_free,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/posix-timers.c,511,do_timer_create,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/posix-timers.c,568,do_timer_create,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/posix-timers.c,794,__do_sys_timer_getoverrun,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/tick-broadcast.c,191,tick_install_broadcast_device,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/timekeeping.c,1736,do_settimeofday64,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/timekeeping.c,1804,timekeeping_inject_offset,warn,unused return: ret = __timekeeping_inject_offset(),logic_other,1,1,1,kernel
+kernel/time/timekeeping.c,1807,timekeeping_inject_offset,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/timekeeping.c,1887,change_clocksource,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/timekeeping.c,2191,timekeeping_inject_sleeptime64,warn,ignoring unreachable code.,dead_code,0,1,0,kernel
+kernel/time/timer_migration.c,1518,tmigr_clear_cpu_available,warn,unused return: firstexp = __tmigr_cpu_deactivate(),logic_other,1,1,1,kernel
+kernel/time/timer_migration.c,1522,tmigr_clear_cpu_available,warn,ignoring unreachable code.,dead_code,1,1,1,kernel
+kernel/time/timer_migration.c,1930,tmigr_setup_groups,error,we previously assumed 'start' could be null (see line 1814),null_deref,1,1,1,kernel
+mm/fadvise.c,73,generic_fadvise,warn,signed overflow undefined. 'offset + len < len',logic_other,1,1,1,mm
+mm/gup.c,1241,check_vma_flags,warn,bitwise AND condition is false here,logic_other,1,0,0,mm
+mm/gup.c,1611,fixup_user_fault,error,we previously assumed 'unlocked' could be null (see line 1587),null_deref,1,1,1,mm
+mm/hugetlb.c,1630,bulk_vmemmap_restore_error,warn,ignoring unreachable code.,dead_code,0,1,0,mm
+mm/hugetlb.c,3279,hugetlb_folio_init_vmemmap,warn,unused return: ret = folio_ref_freeze(),logic_other,1,1,1,mm
+mm/hugetlb.c,4337,hugetlb_add_param,error,buffer overflow 'hstate_cmdline_buf' 2048 <= s32max,bounds,1,1,1,mm
+mm/hugetlb_cgroup.c,122,hugetlb_cgroup_init,warn,unused return: ret = page_counter_set_max(),logic_other,1,1,1,mm
+mm/hugetlb_cgroup.c,124,hugetlb_cgroup_init,warn,unused return: ret = page_counter_set_max(),logic_other,1,1,1,mm
+mm/memory.c,3076,__vm_insert_mixed,warn,ignoring unreachable code.,dead_code,1,1,1,mm
+mm/memory.c,3713,__apply_to_page_range,warn,bitwise AND condition is false here,logic_other,0,1,0,mm
+mm/mempolicy.c,2913,__mpol_equal,warn,ignoring unreachable code.,dead_code,1,1,1,mm
+mm/mempool.c,399,mempool_resize,warn,sizeof(void),logic_other,1,1,1,mm
+mm/migrate.c,842,folio_migrate_flags,warn,bitwise AND condition is false here,logic_other,1,0,0,mm
+mm/migrate.c,993,__buffer_migrate_folio,warn,unused return: migrating = test_and_set_bit_lock(),logic_other,1,1,1,mm
+mm/migrate.c,2616,do_pages_stat,warn,sizeof(void),logic_other,1,1,1,mm
+mm/mm_init.c,598,vmemmap_optimization_verify_zone,warn,unused return: order = pfn_to_section_compound_order(),logic_other,1,1,1,mm
+mm/mmap.c,1548,mmap_init,warn,unused return: ret = __percpu_counter_init_many(),logic_other,1,1,1,mm
+mm/mmu_notifier.c,719,__mmu_notifier_register,error,we previously assumed 'mm->notifier_subscriptions' could be null (see line 671),null_deref,0,1,0,mm
+mm/numa_memblks.c,109,numa_set_distance,error,we previously assumed 'numa_distance' could be null (see line 92),null_deref,1,1,1,mm
+mm/numa_memblks.c,164,numa_remove_memblk_from,error,buffer overflow 'mi->blk' 128 <= s32max,bounds,1,0,0,mm
+mm/numa_memblks.c,164,numa_remove_memblk_from,error,buffer overflow 'mi->blk' 32 <= s32max,bounds,0,1,0,mm
+mm/page-writeback.c,3039,__folio_start_writeback,warn,unused return: access_ret = arch_make_folio_accessible(),logic_other,1,1,1,mm
+mm/rmap.c,2023,try_to_unmap_poisoned_hugetlb_one,warn,unused return: pteval = huge_ptep_get(),logic_other,1,1,1,mm
+mm/rmap.c,2302,try_to_unmap_one,error,we previously assumed 'pvmw.pte' could be null (see line 2284),null_deref,1,0,0,mm
+mm/rmap.c,2555,try_to_migrate_one,error,we previously assumed 'pvmw.pte' could be null (see line 2510),null_deref,1,0,0,mm
+mm/slub.c,2710,slab_free_hook,warn,bitwise AND condition is false here,logic_other,1,1,1,mm
+mm/slub.c,6780,slab_ksize,warn,bitwise AND condition is false here,logic_other,1,1,1,mm
+mm/slub.c,9827,create_unique_id,warn,bitwise AND condition is false here,logic_other,1,0,0,mm
+mm/swapfile.c,2009,__swap_cluster_free_entries,warn,unused return: old_tb = __swap_table_get(),logic_other,1,1,1,mm
+mm/vma.c,2216,find_mergeable_anon_vma,warn,unused return: prev = vma_prev(),logic_other,1,1,1,mm
+mm/vmalloc.c,173,vmap_try_huge_pmd,warn,ignoring unreachable code.,dead_code,1,1,1,mm
+mm/vmalloc.c,230,vmap_try_huge_pud,warn,ignoring unreachable code.,dead_code,1,1,1,mm
+mm/vmalloc.c,349,vmap_range_noflush,warn,bitwise AND condition is false here,logic_other,0,1,0,mm
+mm/vmalloc.c,522,__vunmap_range_noflush,warn,bitwise AND condition is false here,logic_other,0,1,0,mm
+mm/vmalloc.c,667,vmap_small_pages_range_noflush,warn,bitwise AND condition is false here,logic_other,0,1,0,mm
+mm/vmalloc.c,4174,__vmalloc_node_range_noprof,warn,bitwise AND condition is false here,logic_other,1,1,1,mm
+mm/vmalloc.c,4187,__vmalloc_node_range_noprof,warn,bitwise AND condition is false here,logic_other,1,1,1,mm
+mm/vmscan.c,7141,pgdat_balanced,warn,bitwise AND condition is false here,logic_other,1,0,0,mm
+mm/vmstat.c,2171,vmstat_shepherd,warn,ignoring unreachable code.,dead_code,1,1,1,mm

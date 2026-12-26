@@ -1,0 +1,17 @@
+group,arm64_files_completed,also_in_x86_64_defconfig,arm64_only_files,arm64_sites_attributed,arm64_sites_on_shared_files,x86_64_sites_on_shared_files,arm64_sites_on_arm64_only_files,arm64_rate_shared_per_1k,arm64_rate_arm64_only_per_1k
+arch/arm64/kernel,62,0,62,14,0,0,14,,225.8
+arch/arm64/mm,20,0,20,0,0,0,0,,0.0
+mm,91,75,16,39,32,32,6,426.7,375.0
+kernel,255,177,78,186,113,115,27,638.4,346.2
+drivers/clk,702,0,702,41,0,0,41,,58.4
+drivers/gpio,56,0,56,62,0,0,62,,1107.1
+drivers/i2c,49,6,43,20,0,0,20,0.0,465.1
+drivers/spi,45,0,45,6,0,0,6,,133.3
+drivers/mmc,63,0,63,11,0,0,11,,174.6
+drivers/pinctrl,216,0,216,15,0,0,15,,69.4
+drivers/regulator,52,0,52,2,0,0,2,,38.5
+drivers/soc,114,0,114,17,0,0,17,,149.1
+drivers/tty,74,41,33,103,92,91,11,2243.9,333.3
+drivers/watchdog,31,0,31,2,0,0,2,,64.5
+drivers/dma,51,3,48,48,1,1,47,333.3,979.2
+other,3,1,2,21,0,0,0,0.0,

@@ -1,0 +1,4 @@
+run_id,file,rc,abort_function,abort_category,abort_reason
+linux74_arm64_defconfig_embedded_scope,kernel/bpf/fixups.c,1,bpf_do_misc_fixups,state_guard_oom,OOM: sm_state_counter = 1562506
+linux74_arm64_defconfig_embedded_scope,kernel/bpf/syscall.c,1,__sys_bpf,state_guard_oom,OOM: sm_state_counter = 1568458
+linux74_arm64_defconfig_embedded_scope,kernel/bpf/verifier.c,1,,xalloc_oom,out of memory (Smatch xalloc)
