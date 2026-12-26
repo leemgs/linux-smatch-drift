@@ -133,15 +133,19 @@ def fig2():
     ax.bar(x, info, width=0.55, bottom=[a + b for a, b in zip(err, warn)],
            color=C_INFO, label="info")
     for i, r in enumerate(snap):
+        e, w, inf = err[i], warn[i], info[i]
+        ax.text(i, e / 2.0, str(e), ha="center", va="center", fontsize=7.0, color="white")
+        ax.text(i, e + w / 2.0, str(w), ha="center", va="center", fontsize=7.0, color="black")
+        ax.text(i, e + w + inf / 2.0, str(inf), ha="center", va="center", fontsize=7.0, color="black")
         ax.text(i, int(r["distinct_sites"]) + 18, r["distinct_sites"], ha="center",
-                va="bottom", fontsize=7.0)
+                va="bottom", fontsize=7.2)
     ax.set_xticks(list(x))
     ax.set_xticklabels([names[r["snapshot_id"]] for r in snap])
     ax.set_ylim(0, 1560)
     ax.set_ylabel("Distinct sites")
     ax.set_title("(a) Distinct diagnostics per snapshot", loc="left")
     ax.legend(loc="upper right", frameon=False, ncol=3, handlelength=0.9,
-              columnspacing=0.8, borderaxespad=0.05, fontsize=6.8)
+              columnspacing=0.8, borderaxespad=0.05, fontsize=7.0)
     for sp in ("top", "right"):
         ax.spines[sp].set_visible(False)
     ax.tick_params(length=2)
@@ -163,14 +167,14 @@ def fig2():
         for r in bars:
             h = r.get_height()
             ax2.text(r.get_x() + r.get_width() / 2, h + 0.25, f"{int(h)}",
-                     ha="center", va="bottom", fontsize=6.8)
+                     ha="center", va="bottom", fontsize=7.0)
     ax2.set_xticks(list(xx))
     ax2.set_xticklabels(lab)
     ax2.set_ylim(0, 22)
     ax2.set_ylabel("Diagnostics")
     ax2.set_title("(b) Turnover (function-level match)", loc="left")
     ax2.legend(loc="upper right", frameon=False, ncol=2, handlelength=0.9,
-               columnspacing=0.8, borderaxespad=0.05, fontsize=6.8)
+               columnspacing=0.8, borderaxespad=0.05, fontsize=7.0)
     for sp in ("top", "right"):
         ax2.spines[sp].set_visible(False)
     ax2.tick_params(length=2)

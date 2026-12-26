@@ -578,6 +578,12 @@
       "persist_pct_of_first": 97.7
     }
   },
+  "upstream_link_summary": {
+    "disappeared_total": 13,
+    "verified_upstream_fix": 2,
+    "no_source_change": 11,
+    "unverified": 0
+  },
   "config": {
     "file": "config-3.3.rc2-smatch-20120203",
     "kernel_config_header": "# Linux/i386 3.3.0-rc2 Kernel Configuration",

@@ -18,12 +18,16 @@ Manuscript: **“Smatch Warnings in Linux 3.3 Release Candidates: A Static-Analy
 |---|---|
 | `data/raw/` | 11 archived files, byte-identical to the source archive, plus `SHA256SUMS` |
 | `data/derived/` | CSV/JSON statistics produced by `scripts/analyze_smatch.py` |
-| `scripts/analyze_smatch.py` | parser + statistics (snapshots, classes, subsystems, turnover, baselines, triage ledger) |
+| `scripts/analyze_smatch.py` | parser + statistics (snapshots, classes, subsystems, turnover, baselines, triage ledger, Wilson CIs, Gini concentration, per-class persistence, upstream-link join) |
 | `scripts/make_figures.py` | both publication figures (PDF + PNG) |
 | `scripts/test_parser.py` | regression tests on the parser, classifier, and published counts |
+| `scripts/verify_upstream_links.py` | optional online re-check of `data/upstream_links.json` against `torvalds/linux` (GitHub API + raw file SHA-256) |
+| `data/upstream_links.json` | curated, verified upstream-commit links for the 13 disappeared diagnostics (2 fixes, 11 no-source-change) |
 | `figures/` | `fig1_classes_subsystems.pdf|png`, `fig2_stability.pdf|png` |
 | `paper/` | `main.tex`, `references.bib`, bundled `IEEEtran.cls`, compiled `main.pdf` |
+| `notes/r2-sentence-by-sentence-response.md` | R2 response matrix answering the IEEE ESL review sentence by sentence |
 | `notes/esl-submission-checklist.md` | ESL checklist, AI-disclosure text, cover-letter draft |
+| `LICENSE` | MIT License |
 
 ## Archived source files (`data/raw/`)
 
@@ -38,6 +42,25 @@ Manuscript: **“Smatch Warnings in Linux 3.3 Release Candidates: A Static-Analy
 | `smatch-kernel-patch-note-20120208.txt` | manual triage / patch note, 2012-02-08 |
 | `smatch-kernel-patch-note-20120221.txt` | manual triage / patch note, 2012-02-21 |
 | `*~` (3 files) | editor backups / earlier drafts, kept for provenance only |
+
+## R2 revision (IEEE ESL Major Revision response, release tag `esl-r2`)
+
+* Manuscript: `https://github.com/leemgs/smatch-linux33-warnings`, release tag **`esl-r2`**, MIT License.
+* Numerical fixes (all from `scripts/analyze_smatch.py`): severity shares 62.1/18.1/19.8 % (was
+  62.4/18.0/19.6), deeper subsystem shares ÷971 = 16.2/13.6/9.6 % (media count 101 → 93),
+  archive = 11 files enumerated (3 logs + 2 baselines + 1 config + 5 triage-note files),
+  3 patch proposals ↔ 1 Smatch + 2 GCC diagnostics, 4 of 982 inspected Smatch diagnostics (0.4 %).
+* New derived tables: `severity_ci.csv`, `persistence_ci.csv`, `concentration.csv`,
+  `class_persistence.csv`, `disappearance_links.csv` (all regenerated from `data/raw/`).
+* Statistics added: Wilson 95 % CIs, Gini/Lorenz concentration (files 0.374, subsystems 0.758),
+  per-class three-way persistence (null 97.5 %, dead code 99.4 %, bounds 98.4 %, uninit 97.9 %,
+  leak 93.8 %).
+* Upstream linkage for the 13 disappeared diagnostics (v3.3-rc2 → v3.3-rc4): 2 verified upstream
+  fixes — `3f61cd879c2f` (`bnx2x_tpa_stop`, Jesper Juhl, 2012-02-06/07) and `803ab977618e`
+  (`cifs_construct_tcon`, Dan Carpenter, 2012-01-24, merged before 02-21); 11 sites in files that
+  are byte-identical at v3.3-rc2 and v3.3-rc4 (incl. all four `sound/core/seq/seq_prioq.c`
+  null-deref errors) are recorded as unexplained (run/checker-level variation).
+* Table I gains a normalized "Per-1k rate" column (this study 173.8–176.4; prior work `N/R`).
 
 ## Reproduce
 
@@ -123,6 +146,10 @@ bundled; the bibliography style ships with TeX Live's `ieeetran` package).
 A stronger follow-up before any journal resubmission would re-run a pinned Smatch revision
 on a modern kernel under several configurations, label a random sample of warnings, and
 link transitions to commit-history fixes.
+
+## License
+
+MIT License (see `LICENSE`).
 
 ## Repository name
 

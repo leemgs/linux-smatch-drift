@@ -16,6 +16,7 @@ import argparse
 import csv
 import hashlib
 import json
+import math
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -73,7 +74,7 @@ CLASS_RULES = [
 ]
 CLASS_LABELS = {
     "null_deref": "Null-pointer dereference",
-    "dead_code": "Unreachable / dead code",
+    "dead_code": "Dead-code information",
     "bounds": "Buffer / array bounds",
     "uninitialized": "Uninitialized variable",
     "logic_other": "Logic / other",
@@ -359,6 +360,129 @@ def main():
             "persist_pct_of_first": round(100.0 * len(X & Y & Z) / len(X), 1),
         }
 
+    # ---------------- statistical rigor: Wilson CIs, concentration, per-class persistence -------------
+    def wilson(k, n, z=1.959963984540054):
+        """Wilson score 95% confidence interval for k successes in n trials."""
+        if n == 0:
+            return (0.0, 0.0)
+        p = k / n
+        den = 1.0 + z * z / n
+        centre = (p + z * z / (2 * n)) / den
+        half = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / den
+        return (max(0.0, centre - half), min(1.0, centre + half))
+
+    def gini(values):
+        """Gini coefficient of a positive count distribution (0 = equal, 1 = concentrated)."""
+        a = sorted(float(v) for v in values if v > 0)
+        n = len(a)
+        s = sum(a)
+        if n == 0 or s == 0:
+            return 0.0
+        cum = sum((2 * i - n - 1) * v for i, v in enumerate(a, 1))
+        return cum / (n * s)
+
+    sev_ci_rows = []
+    conc_rows = []
+    for sid, fname, label, date in SNAPSHOTS:
+        dis = snap[sid]["distinct"]
+        tot = len(dis)
+        for sev in ("error", "warn", "info"):
+            k = sum(1 for r in dis if r["sev"] == sev)
+            lo, hi = wilson(k, tot)
+            sev_ci_rows.append({"snapshot_id": sid, "severity": sev, "count": k, "total": tot,
+                                "pct": round(100.0 * k / tot, 1),
+                                "ci95_low_pct": round(100.0 * lo, 1),
+                                "ci95_high_pct": round(100.0 * hi, 1)})
+        fc = Counter(r["file"] for r in dis)
+        fvals = list(fc.values())
+        sc = Counter(subsystem(r["file"]) for r in dis)
+        svals = list(sc.values())
+        conc_rows.append({"snapshot_id": sid, "level": "file", "units": len(fvals), "total": tot,
+                          "gini": round(gini(fvals), 3),
+                          "top1_share_pct": round(100.0 * max(fvals) / tot, 1),
+                          "topk": 10,
+                          "topk_share_pct": round(100.0 * sum(n for _, n in fc.most_common(10)) / tot, 1)})
+        conc_rows.append({"snapshot_id": sid, "level": "subsystem", "units": len(svals), "total": tot,
+                          "gini": round(gini(svals), 3),
+                          "top1_share_pct": round(100.0 * max(svals) / tot, 1),
+                          "topk": 3,
+                          "topk_share_pct": round(100.0 * sum(n for _, n in sc.most_common(3)) / tot, 1)})
+
+    # per-class persistence (function-level, three-way and first-to-last)
+    Xr, Yr, Zr = sets(ids[0], "relaxed"), sets(ids[1], "relaxed"), sets(ids[2], "relaxed")
+    cls_first = defaultdict(lambda: [0, 0, 0])
+    for k in Xr:
+        c = classify(k[3])
+        cls_first[c][0] += 1
+        if k in Yr and k in Zr:
+            cls_first[c][1] += 1
+        if k in Zr:
+            cls_first[c][2] += 1
+    class_persist_rows = []
+    for cls in CLASS_ORDER:
+        n, all3, two = cls_first.get(cls, [0, 0, 0])
+        lo, hi = wilson(all3, n) if n else (0.0, 0.0)
+        class_persist_rows.append({
+            "warning_class": cls, "label": CLASS_LABELS[cls], "n_first": n, "all_three": all3,
+            "all_three_pct": round(100.0 * all3 / n, 1) if n else None,
+            "ci95_low_pct": round(100.0 * lo, 1) if n else None,
+            "ci95_high_pct": round(100.0 * hi, 1) if n else None,
+            "present_last": two, "present_last_pct": round(100.0 * two / n, 1) if n else None})
+
+    # Wilson CIs on every persistence proportion (pairwise and three-way)
+    persist_ci_rows = []
+    for row in comp_rows:
+        k, n = row["common"], row["from_n"]
+        lo, hi = wilson(k, n)
+        persist_ci_rows.append({"comparison": row["pair"], "matching": row["matching"],
+                                 "common": k, "denominator": n,
+                                 "pct": round(100.0 * k / n, 1),
+                                 "ci95_low_pct": round(100.0 * lo, 1),
+                                 "ci95_high_pct": round(100.0 * hi, 1)})
+    for kind in ("exact", "relaxed"):
+        tw = summary["comparisons"][f"three_way:{kind}"]
+        k, n = tw["all_three"], tw["n_first"]
+        lo, hi = wilson(k, n)
+        persist_ci_rows.append({"comparison": "three_way", "matching": kind,
+                                 "common": k, "denominator": n,
+                                 "pct": round(100.0 * k / n, 1),
+                                 "ci95_low_pct": round(100.0 * lo, 1),
+                                 "ci95_high_pct": round(100.0 * hi, 1)})
+
+    # upstream commit linkage for the disappeared diagnostics (curated metadata,
+    # verified against torvalds/linux via GitHub API; see data/upstream_links.json)
+    link_path = Path(__file__).resolve().parent.parent / "data" / "upstream_links.json"
+    link_rows = []
+    if link_path.exists():
+        links = json.loads(link_path.read_text(encoding="utf-8"))
+
+        def norm_msg(m):
+            return re.sub(r"\(see line \d+\)", "(see line N)", m)
+
+        lmap = {}
+        for e in links.get("disappeared_0201_to_0221", []):
+            lmap[(e["file"], e["func"], e["severity"], norm_msg(e["message"]))] = e
+        gone_items = summary["comparisons"]["rc1_0201->rc4_0221:relaxed"]["disappeared_items"]
+        for it in gone_items:
+            fpart, func, sev, msg = [x.strip() for x in it.split("|", 3)]
+            e = lmap.get((fpart, func, sev, msg))
+            if e is None:
+                link_rows.append({"file": fpart, "func": func, "severity": sev, "message": msg,
+                                  "status": "unverified", "commit": "", "subject": "", "author": "",
+                                  "commit_date": "", "evidence": "not checked"})
+            else:
+                link_rows.append({"file": fpart, "func": func, "severity": sev, "message": msg,
+                                  "status": e["status"], "commit": e.get("commit", ""),
+                                  "subject": e.get("subject", ""), "author": e.get("author", ""),
+                                  "commit_date": e.get("commit_date", ""),
+                                  "evidence": e.get("evidence", "")})
+        n_ver = sum(1 for r in link_rows if r["status"] == "verified_upstream_fix")
+        n_nosrc = sum(1 for r in link_rows if r["status"] == "no_source_change")
+        summary["upstream_link_summary"] = {"disappeared_total": len(link_rows),
+                                            "verified_upstream_fix": n_ver,
+                                            "no_source_change": n_nosrc,
+                                            "unverified": len(link_rows) - n_ver - n_nosrc}
+
     # ---------------- baselines (Smatch disabled) ----------------
     base_rows = []
     gcc_rows = []
@@ -480,6 +604,11 @@ def main():
     write_csv("gcc_warnings_baseline.csv", gcc_rows)
     write_csv("message_templates.csv", tmpl_rows)
     write_csv("triage_items.csv", summary["triage_items"])
+    write_csv("severity_ci.csv", sev_ci_rows)
+    write_csv("concentration.csv", conc_rows)
+    write_csv("class_persistence.csv", class_persist_rows)
+    write_csv("persistence_ci.csv", persist_ci_rows)
+    write_csv("disappearance_links.csv", link_rows)
 
     with open(out / "analysis_summary.json", "w", encoding="utf-8") as fh:
         json.dump(summary, fh, indent=2, ensure_ascii=False)
@@ -503,6 +632,21 @@ def main():
     for t in summary["triage_items"]:
         if t["kind"] == "smatch":
             print(f"  {t['item_id']} {t['site']}: present={ {k: t['present_'+k] for k in ids} }")
+    print("== Wilson 95% CIs (rc4 severity) ==")
+    for r in sev_ci_rows:
+        if r["snapshot_id"] == "rc4_0221":
+            print(f"  {r['severity']}: {r['count']}/{r['total']} = {r['pct']}% [{r['ci95_low_pct']}, {r['ci95_high_pct']}]")
+    print("== Concentration (rc4) ==")
+    for r in conc_rows:
+        if r["snapshot_id"] == "rc4_0221":
+            print(f"  {r['level']}: units={r['units']} gini={r['gini']} top1={r['top1_share_pct']}% "
+                  f"top{r['topk']}={r['topk_share_pct']}%")
+    print("== Per-class persistence (three-way, function level) ==")
+    for r in class_persist_rows:
+        print(f"  {r['warning_class']}: {r['all_three']}/{r['n_first']} = {r['all_three_pct']}% "
+              f"[{r['ci95_low_pct']}, {r['ci95_high_pct']}]")
+    if link_rows:
+        print("== Upstream linkage (disappeared 02-01 -> 02-21) ==", summary["upstream_link_summary"])
     print("Outputs written to", out)
 
 

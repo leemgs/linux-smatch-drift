@@ -1,0 +1,189 @@
+{
+  "verified_on": "2026-12-26",
+  "method": "GitHub REST API on torvalds/linux (commit history per path in 2012-01-19..2012-02-21, commit metadata) and raw file SHA-256 at tags v3.3-rc1/v3.3-rc2/v3.3-rc4. Re-check online with scripts/verify_upstream_links.py.",
+  "tags": {
+    "v3.3-rc1": "2012-01-19",
+    "v3.3-rc2": "2012-02-01",
+    "v3.3-rc3": "2012-02-09",
+    "v3.3-rc4": "2012-02-19"
+  },
+  "disappeared_0201_to_0221": [
+    {
+      "file": "drivers/net/ethernet/broadcom/bnx2x/bnx2x_cmn.c",
+      "func": "bnx2x_tpa_stop",
+      "severity": "warn",
+      "message": "possible memory leak of 'new_data'",
+      "status": "verified_upstream_fix",
+      "commit": "3f61cd879c2f112c468e8849949b6fc88c739679",
+      "subject": "bnx2x: Fix mem leak in bnx2x_tpa_stop() if build_skb() fails.",
+      "author": "Jesper Juhl",
+      "author_date": "2012-02-06",
+      "commit_date": "2012-02-07",
+      "first_tag": "v3.3-rc4",
+      "evidence": "Commit kfrees new_data in bnx2x_tpa_stop() when build_skb() fails; file sha256 differs between v3.3-rc2 and v3.3-rc4.",
+      "file_sha256_rc2": "98509437687f1a992bbabde9f96a58cff09a6b6179f2468f6755b98eb6b65d0b",
+      "file_sha256_rc4": "3c427b1110ecb106a9618960e72ce002e9c6fc7a1db76f0f9f9d9a2f15ad146d"
+    },
+    {
+      "file": "fs/cifs/connect.c",
+      "func": "cifs_construct_tcon",
+      "severity": "error",
+      "message": "we previously assumed 'vol_info' could be null (see line N)",
+      "status": "verified_upstream_fix",
+      "commit": "803ab977618eae2b292cda0a97eed75f42250ddf",
+      "subject": "cifs: NULL dereference on allocation failure",
+      "author": "Dan Carpenter",
+      "author_date": "2012-01-24",
+      "commit_date": "2012-01-24",
+      "first_tag": "v3.3-rc3",
+      "evidence": "Commit replaces the 'if (vol_info == NULL) { ... goto out; }' branch in cifs_construct_tcon() with a direct return, removing the null-dereference path that Smatch reported at line 3901 (cf. line 3860); merged into mainline by 2012-02-08 (ancestor of v3.3-rc3 and v3.3-rc4).",
+      "file_sha256_rc2": "2329cf8fbab3a5d064d348feb2c2e375b46aa20d33e31f50c46c377488ba99a5",
+      "file_sha256_rc4": "2ef8cc14ec0ac0cd728d96dd3b8338b248334edfab8d79557f1634fbd2e710b6"
+    },
+    {
+      "file": "drivers/base/bus.c",
+      "func": "subsys_interface_unregister",
+      "severity": "warn",
+      "message": "variable dereferenced before check 'sif' (see line N)",
+      "status": "no_source_change",
+      "evidence": "drivers/base/bus.c is byte-identical at v3.3-rc2 and v3.3-rc4; the only commit in the window (78d79559f2af, kernel-doc comments) predates the 02-01 snapshot.",
+      "file_sha256_rc2": "da0e2254c00ca470c38f5532c5405b8322f1e1a5ad5f43d3e2851d3ac1dc902f",
+      "file_sha256_rc4": "da0e2254c00ca470c38f5532c5405b8322f1e1a5ad5f43d3e2851d3ac1dc902f"
+    },
+    {
+      "file": "drivers/isdn/hisax/l3dss1.c",
+      "func": "l3dss1_cmd_global",
+      "severity": "error",
+      "message": "potential null derefence 'pc'.",
+      "status": "no_source_change",
+      "evidence": "File byte-identical at v3.3-rc2 and v3.3-rc4; no commit touched it in 2012-01-19..2012-02-21.",
+      "file_sha256_rc2": "ba25af590b01b2088e5e5723c9dfb5828bc2558a566ceb6a5c53066e5e4562e8",
+      "file_sha256_rc4": "ba25af590b01b2088e5e5723c9dfb5828bc2558a566ceb6a5c53066e5e4562e8"
+    },
+    {
+      "file": "drivers/isdn/hisax/l3dss1.c",
+      "func": "l3dss1_cmd_global",
+      "severity": "warn",
+      "message": "variable dereferenced before check 'pc' (see line N)",
+      "status": "no_source_change",
+      "evidence": "File byte-identical at v3.3-rc2 and v3.3-rc4; no commit touched it in 2012-01-19..2012-02-21.",
+      "file_sha256_rc2": "ba25af590b01b2088e5e5723c9dfb5828bc2558a566ceb6a5c53066e5e4562e8",
+      "file_sha256_rc4": "ba25af590b01b2088e5e5723c9dfb5828bc2558a566ceb6a5c53066e5e4562e8"
+    },
+    {
+      "file": "drivers/message/fusion/mptbase.c",
+      "func": "mptbase_reply",
+      "severity": "warn",
+      "message": "variable dereferenced before check 'reply' (see line N)",
+      "status": "no_source_change",
+      "evidence": "File byte-identical at v3.3-rc2 and v3.3-rc4; no commit touched it in 2012-01-19..2012-02-21.",
+      "file_sha256_rc2": "f19a7b096c7ebb81d9b4d2c103bfbe4508b3fd85548605e7ad3b83fec363b070",
+      "file_sha256_rc4": "f19a7b096c7ebb81d9b4d2c103bfbe4508b3fd85548605e7ad3b83fec363b070"
+    },
+    {
+      "file": "drivers/net/wireless/b43legacy/dma.c",
+      "func": "priority_to_txring",
+      "severity": "info",
+      "message": "ignoring unreachable code.",
+      "status": "no_source_change",
+      "evidence": "File byte-identical at v3.3-rc2 and v3.3-rc4; no commit touched it in 2012-01-19..2012-02-21.",
+      "file_sha256_rc2": "68457ddbf7b0d23c4ee9758dce8b9b768f18bc3e824e95d5559a8671880b27de",
+      "file_sha256_rc4": "68457ddbf7b0d23c4ee9758dce8b9b768f18bc3e824e95d5559a8671880b27de"
+    },
+    {
+      "file": "fs/exofs/ore.c",
+      "func": "_ore_get_io_state",
+      "severity": "warn",
+      "message": "possible memory leak of 'extra_part'",
+      "status": "no_source_change",
+      "evidence": "File byte-identical at v3.3-rc2 and v3.3-rc4; no commit touched it in 2012-01-19..2012-02-21.",
+      "file_sha256_rc2": "4119c9a2b24c1596ca1e07c0e9137ecebba78a7c6f99a0fe20de4c049e7ede33",
+      "file_sha256_rc4": "4119c9a2b24c1596ca1e07c0e9137ecebba78a7c6f99a0fe20de4c049e7ede33"
+    },
+    {
+      "file": "mm/memblock.c",
+      "func": "__next_mem_pfn_range",
+      "severity": "error",
+      "message": "potentially derefencing uninitialized 'r'.",
+      "status": "no_source_change",
+      "evidence": "T1. mm/memblock.c is byte-identical at v3.3-rc2 and v3.3-rc4; the last upstream change in the window (5d53cb27d849, merged before v3.3-rc2) only shifted the function to line 690. The diagnostic is absent from the 02-03 log although the code is the same, and the note reproduces it on 02-08; it is therefore recorded as a patch target, not an upstream fix.",
+      "file_sha256_rc2": "0fa21e1c7a0b51ea00f446de26fafb8c1c60c1de9dff0b6ff3eb9d8a4c2cfcfa",
+      "file_sha256_rc4": "0fa21e1c7a0b51ea00f446de26fafb8c1c60c1de9dff0b6ff3eb9d8a4c2cfcfa"
+    },
+    {
+      "file": "sound/core/seq/seq_prioq.c",
+      "func": "snd_seq_prioq_leave",
+      "severity": "error",
+      "message": "potential null derefence 'freeprev'.",
+      "status": "no_source_change",
+      "evidence": "File byte-identical at v3.3-rc1, v3.3-rc2 and v3.3-rc4 (last change 2009); no commit touched it in the window.",
+      "file_sha256_rc2": "f31fe7362922a6d078459a4fd6924eba7e7b1b612af6e8fd9554b9ac4012a469",
+      "file_sha256_rc4": "f31fe7362922a6d078459a4fd6924eba7e7b1b612af6e8fd9554b9ac4012a469"
+    },
+    {
+      "file": "sound/core/seq/seq_prioq.c",
+      "func": "snd_seq_prioq_leave",
+      "severity": "error",
+      "message": "potential null derefence 'prev'.",
+      "status": "no_source_change",
+      "evidence": "File byte-identical at v3.3-rc1, v3.3-rc2 and v3.3-rc4; no commit touched it in the window.",
+      "file_sha256_rc2": "f31fe7362922a6d078459a4fd6924eba7e7b1b612af6e8fd9554b9ac4012a469",
+      "file_sha256_rc4": "f31fe7362922a6d078459a4fd6924eba7e7b1b612af6e8fd9554b9ac4012a469"
+    },
+    {
+      "file": "sound/core/seq/seq_prioq.c",
+      "func": "snd_seq_prioq_remove_events",
+      "severity": "error",
+      "message": "potential null derefence 'freeprev'.",
+      "status": "no_source_change",
+      "evidence": "File byte-identical at v3.3-rc1, v3.3-rc2 and v3.3-rc4; no commit touched it in the window.",
+      "file_sha256_rc2": "f31fe7362922a6d078459a4fd6924eba7e7b1b612af6e8fd9554b9ac4012a469",
+      "file_sha256_rc4": "f31fe7362922a6d078459a4fd6924eba7e7b1b612af6e8fd9554b9ac4012a469"
+    },
+    {
+      "file": "sound/core/seq/seq_prioq.c",
+      "func": "snd_seq_prioq_remove_events",
+      "severity": "error",
+      "message": "potential null derefence 'prev'.",
+      "status": "no_source_change",
+      "evidence": "File byte-identical at v3.3-rc1, v3.3-rc2 and v3.3-rc4; no commit touched it in the window.",
+      "file_sha256_rc2": "f31fe7362922a6d078459a4fd6924eba7e7b1b612af6e8fd9554b9ac4012a469",
+      "file_sha256_rc4": "f31fe7362922a6d078459a4fd6924eba7e7b1b612af6e8fd9554b9ac4012a469"
+    }
+  ],
+  "new_0203": [
+    {
+      "file": "include/net/dst.h",
+      "func": "dst_metric",
+      "status": "no_source_change",
+      "evidence": "File byte-identical at v3.3-rc1 and v3.3-rc2 (header inline; may be triggered by any including translation unit).",
+      "file_sha256_rc1": "c97de79ea1d01596ba0a8016c3b6dac4d352df66a5443ed5287c00e1d9d3365f",
+      "file_sha256_rc2": "c97de79ea1d01596ba0a8016c3b6dac4d352df66a5443ed5287c00e1d9d3365f"
+    },
+    {
+      "file": "kernel/tracepoint.c",
+      "func": "allocate_probes",
+      "status": "no_source_change",
+      "evidence": "File byte-identical at v3.3-rc1 and v3.3-rc2.",
+      "file_sha256_rc1": "b96a32b26d54d12e273a4d3cea1e116b0ce54fcafd560c3fcc4d45c1aed7ae4e",
+      "file_sha256_rc2": "b96a32b26d54d12e273a4d3cea1e116b0ce54fcafd560c3fcc4d45c1aed7ae4e"
+    },
+    {
+      "file": "net/bridge/netfilter/ebtables.c",
+      "func": "ebt_do_table",
+      "status": "no_source_change",
+      "evidence": "File byte-identical at v3.3-rc1 and v3.3-rc2.",
+      "file_sha256_rc1": "c10a7b6ca8973ae0e20aa5b1018fd8dc491926ebf6ab54a3517f9b9a4017ae01",
+      "file_sha256_rc2": "c10a7b6ca8973ae0e20aa5b1018fd8dc491926ebf6ab54a3517f9b9a4017ae01"
+    }
+  ],
+  "run_variation_evidence": [
+    {
+      "file": "kernel/irq/manage.c",
+      "func": "irq_thread",
+      "severity": "warn",
+      "message": "maybe use && instead of &",
+      "note": "T2: present on 02-01, absent on 02-03, present again on 02-21; file byte-identical at v3.3-rc1/v3.3-rc2/v3.3-rc4 (sha256 571966942224d96c36d54a12ab7e8e94cba691e721f293d12caaea4ad4baf3c6)."
+    }
+  ]
+}

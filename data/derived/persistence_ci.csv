@@ -1,0 +1,9 @@
+comparison,matching,common,denominator,pct,ci95_low_pct,ci95_high_pct
+rc1_0201->rc1_0203,exact,967,982,98.5,97.5,99.1
+rc1_0201->rc1_0203,relaxed,888,897,99.0,98.1,99.5
+rc1_0203->rc4_0221,exact,932,975,95.6,94.1,96.7
+rc1_0203->rc4_0221,relaxed,879,891,98.7,97.7,99.2
+rc1_0201->rc4_0221,exact,938,982,95.5,94.0,96.6
+rc1_0201->rc4_0221,relaxed,884,897,98.6,97.5,99.2
+three_way,exact,929,982,94.6,93.0,95.9
+three_way,relaxed,876,897,97.7,96.4,98.5

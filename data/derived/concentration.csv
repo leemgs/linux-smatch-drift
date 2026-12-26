@@ -1,0 +1,7 @@
+snapshot_id,level,units,total,gini,top1_share_pct,topk,topk_share_pct
+rc1_0201,file,512,982,0.374,2.5,10,13.5
+rc1_0201,subsystem,14,982,0.759,63.0,3,82.9
+rc1_0203,file,509,975,0.375,2.6,10,13.6
+rc1_0203,subsystem,14,975,0.758,63.0,3,83.0
+rc4_0221,file,508,971,0.374,2.6,10,13.7
+rc4_0221,subsystem,14,971,0.758,63.0,3,83.0

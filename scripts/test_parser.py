@@ -52,8 +52,31 @@ def test_snapshot_numbers():
     assert {r["warning_class"]: int(r["total"]) for r in cls}["null_deref"] == 482
 
 
+def test_r2_statistics():
+    """Wilson CIs, concentration, per-class persistence and upstream linkage (R2)."""
+    sev = [r for r in csv.DictReader(open(ROOT / "data" / "derived" / "severity_ci.csv", encoding="utf-8"))
+           if r["snapshot_id"] == "rc4_0221"]
+    d = {r["severity"]: r for r in sev}
+    assert (d["error"]["pct"], d["warn"]["pct"], d["info"]["pct"]) == ("62.1", "18.1", "19.8")
+    assert (d["error"]["ci95_low_pct"], d["error"]["ci95_high_pct"]) == ("59.0", "65.1")
+    conc = {r["level"]: r for r in csv.DictReader(open(ROOT / "data" / "derived" / "concentration.csv", encoding="utf-8"))
+            if r["snapshot_id"] == "rc4_0221"}
+    assert conc["file"]["gini"] == "0.374" and conc["subsystem"]["gini"] == "0.758"
+    cp = {r["warning_class"]: r for r in csv.DictReader(open(ROOT / "data" / "derived" / "class_persistence.csv", encoding="utf-8"))}
+    assert cp["null_deref"]["all_three_pct"] == "97.5" and cp["dead_code"]["all_three_pct"] == "99.4"
+    pci = [r for r in csv.DictReader(open(ROOT / "data" / "derived" / "persistence_ci.csv", encoding="utf-8"))
+           if r["comparison"] == "three_way" and r["matching"] == "relaxed"][0]
+    assert (pci["pct"], pci["ci95_low_pct"], pci["ci95_high_pct"]) == ("97.7", "96.4", "98.5")
+    links = list(csv.DictReader(open(ROOT / "data" / "derived" / "disappearance_links.csv", encoding="utf-8")))
+    assert len(links) == 13
+    assert sum(1 for r in links if r["status"] == "verified_upstream_fix") == 2
+    assert {r["commit"] for r in links if r["commit"]} == {
+        "3f61cd879c2f112c468e8849949b6fc88c739679", "803ab977618eae2b292cda0a97eed75f42250ddf"}
+
+
 if __name__ == "__main__":
     test_regex_and_normalize()
     test_classify()
     test_snapshot_numbers()
+    test_r2_statistics()
     print("all parser tests passed")

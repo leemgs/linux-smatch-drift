@@ -1,20 +1,20 @@
 snapshot_id,warning_class,label,total,error,warn,info,share_pct
 rc1_0201,null_deref,Null-pointer dereference,491,429,62,0,50.0
-rc1_0201,dead_code,Unreachable / dead code,201,0,8,193,20.5
+rc1_0201,dead_code,Dead-code information,201,0,8,193,20.5
 rc1_0201,bounds,Buffer / array bounds,156,129,27,0,15.9
 rc1_0201,uninitialized,Uninitialized variable,49,49,0,0,5.0
 rc1_0201,logic_other,Logic / other,48,1,47,0,4.9
 rc1_0201,memory_leak,Memory leak,34,0,34,0,3.5
 rc1_0201,lock_imbalance,Lock imbalance,3,0,3,0,0.3
 rc1_0203,null_deref,Null-pointer dereference,489,427,62,0,50.2
-rc1_0203,dead_code,Unreachable / dead code,201,0,8,193,20.6
+rc1_0203,dead_code,Dead-code information,201,0,8,193,20.6
 rc1_0203,bounds,Buffer / array bounds,154,128,26,0,15.8
 rc1_0203,uninitialized,Uninitialized variable,49,49,0,0,5.0
 rc1_0203,logic_other,Logic / other,44,1,43,0,4.5
 rc1_0203,memory_leak,Memory leak,35,0,35,0,3.6
 rc1_0203,lock_imbalance,Lock imbalance,3,0,3,0,0.3
 rc4_0221,null_deref,Null-pointer dereference,482,424,58,0,49.6
-rc4_0221,dead_code,Unreachable / dead code,200,0,8,192,20.6
+rc4_0221,dead_code,Dead-code information,200,0,8,192,20.6
 rc4_0221,bounds,Buffer / array bounds,156,129,27,0,16.1
 rc4_0221,uninitialized,Uninitialized variable,49,49,0,0,5.0
 rc4_0221,logic_other,Logic / other,48,1,47,0,4.9
