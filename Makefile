@@ -3,7 +3,7 @@ PYTHON ?= python3
 # for the function-symbol presence check (e.g. make analyze LINUX74_TREE=../linux-7.4).
 LINUX74_TREE ?=
 
-.PHONY: all analyze analyze2012 analyze74 test figures pdf clean
+.PHONY: all analyze analyze2012 analyze74 analyze_r4 test figures pdf clean
 
 all: analyze test figures pdf
 
@@ -11,12 +11,17 @@ analyze: analyze2012
 ifneq ($(LINUX74_TREE),)
 	$(PYTHON) scripts/analyze_linux74.py --tree $(LINUX74_TREE)
 endif
+	$(PYTHON) scripts/analyze_r4_additions.py
 
 analyze2012:
 	$(PYTHON) scripts/analyze_smatch.py
 
 analyze74:
 	$(PYTHON) scripts/analyze_linux74.py --tree $(LINUX74_TREE)
+	$(PYTHON) scripts/analyze_r4_additions.py
+
+analyze_r4:
+	$(PYTHON) scripts/analyze_r4_additions.py
 
 test:
 	$(PYTHON) scripts/test_parser.py

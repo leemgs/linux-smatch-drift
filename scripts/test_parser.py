@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import csv
 import importlib.util
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -132,10 +133,53 @@ def test_r3_linux74_numbers():
     assert sum(1 for r in ab if r["run_id"] == "linux74_allmod_matched") == 3
 
 
+def test_r4_additions():
+    """R4: completed-only fate (162), template-restricted persistence, config =m = 15, denominators."""
+    der = ROOT / "data" / "derived"
+
+    def rows(name):
+        return list(csv.DictReader(open(der / name, encoding="utf-8")))
+
+    fc = {r["warning_class"]: r for r in rows("r4_fate_completed.csv")}
+    assert (fc["ALL"]["candidates_165"], fc["ALL"]["partial_3"], fc["ALL"]["completed_162"]) == ("165", "3", "162")
+    assert fc["ALL"]["persists_completed"] == "27" and fc["ALL"]["persists_pct_completed"] == "16.7"
+    assert fc["ALL"]["no_longer_reported_completed"] == "135" and fc["ALL"]["no_longer_pct_completed"] == "83.3"
+    assert (fc["dead_code"]["persists_completed"], fc["dead_code"]["completed_162"]) == ("24", "54")
+    assert (fc["null_deref"]["persists_completed"], fc["null_deref"]["completed_162"]) == ("3", "60")
+    assert (fc["null_deref"]["partial_3"], fc["memory_leak"]["partial_3"]) == ("2", "1")
+
+    tr = {r["template"]: r for r in rows("r4_template_restricted_persistence.csv")}
+    assert sum(1 for r in tr.values() if r["recurred_2026_defconfig"] == "1") == 9  # 9 of 28 templates recur
+    assert (tr["ignoring unreachable code."]["persists_completed"],
+            tr["ignoring unreachable code."]["completed_162"]) == ("19", "46")
+    assert (tr["we previously assumed 'X' could be null (see line N)"]["persists_completed"],
+            tr["we previously assumed 'X' could be null (see line N)"]["completed_162"]) == ("2", "31")
+    assert (tr["buffer overflow 'X' N <= N"]["persists_completed"],
+            tr["buffer overflow 'X' N <= N"]["completed_162"]) == ("0", "10")
+    assert (tr["variable dereferenced before check 'X' (see line N)"]["persists_completed"],
+            tr["variable dereferenced before check 'X' (see line N)"]["completed_162"]) == ("0", "5")
+
+    cfg = (ROOT / "data" / "raw" / "linux74" / "config-7.4.0-x86_64-defconfig").read_text(
+        encoding="utf-8", errors="replace").splitlines()
+    assert sum(1 for ln in cfg if re.match(r"^CONFIG_[A-Za-z0-9_]+=y$", ln)) == 1648
+    assert sum(1 for ln in cfg if re.match(r"^CONFIG_[A-Za-z0-9_]+=m$", ln)) == 15   # modules, not 16
+    assert sum(1 for ln in cfg if "=m" in ln) == 16   # loose grep counts a string option
+
+    ch = {r["metric"]: r["value"] for r in rows("r4_checks.csv")}
+    assert ch["matched_rate_2012_per_1k"] == "129.6" and ch["matched_rate_2026_per_1k"] == "465.1"
+    assert ch["matched_rate_2026_common216_per_1k"] == "463.0"
+    assert ch["matched_ratio_215"] == "3.59" and ch["matched_ratio_common216"] == "3.57"
+    assert ch["determinism_files_pct_of_2977"] == "3.6" and ch["determinism_sites_pct_of_1169"] == "7.8"
+    assert ch["templates_2012_recurring_2026"] == "9"
+    assert ch["potential_null_derefence_2012_sites"] == "261" and ch["potential_null_derefence_2026_sites"] == "0"
+    assert ch["five_timed_steps_sum_real_s"] == "1425.1" and ch["five_timed_steps_outer_total_real_s"] == "1425.2"
+
+
 if __name__ == "__main__":
     test_regex_and_normalize()
     test_classify()
     test_snapshot_numbers()
     test_r2_statistics()
     test_r3_linux74_numbers()
+    test_r4_additions()
     print("all parser tests passed")

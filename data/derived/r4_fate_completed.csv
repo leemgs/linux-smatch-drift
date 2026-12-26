@@ -1,0 +1,9 @@
+warning_class,label,candidates_165,partial_3,completed_162,persists_completed,persists_pct_completed,no_longer_reported_completed,no_longer_pct_completed
+null_deref,Null-pointer dereference,62,2,60,3,5.0,57,95.0
+dead_code,Dead-code information,54,0,54,24,44.4,30,55.6
+bounds,Buffer / array bounds,12,0,12,0,0.0,12,100.0
+uninitialized,Uninitialized variable,16,0,16,0,0.0,16,100.0
+logic_other,Logic / other,11,0,11,0,0.0,11,100.0
+memory_leak,Memory leak,9,1,8,0,0.0,8,100.0
+lock_imbalance,Lock imbalance,1,0,1,0,0.0,1,100.0
+ALL,All classes,165,3,162,27,16.7,135,83.3

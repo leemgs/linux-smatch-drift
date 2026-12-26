@@ -1,0 +1,38 @@
+metric,value,note
+config_74_defconfig_eq_y,1648,anchored ^CONFIG_[A-Za-z0-9_]+=y$
+config_74_defconfig_eq_m,15,anchored ^CONFIG_[A-Za-z0-9_]+=m$ (modules)
+config_74_defconfig_loose_eq_m,16,substring '=m' (includes non-module string option lines 52)
+matched_files_common_both_years,216,matched_core_files.csv
+matched_files_completed_2026,215,status_2026 == completed
+matched_sites_2012,28,matched_core_files.csv
+matched_sites_2026,100,matched_core_files.csv
+matched_rate_2012_per_1k,129.6,28/216
+matched_rate_2026_per_1k,465.1,100/215 completed
+matched_rate_2026_common216_per_1k,463.0,100/216
+matched_ratio_215,3.59,465.1/129.6
+matched_ratio_common216,3.57,463.0/129.6
+determinism_files_rechecked,108,recheck_determinism.csv
+determinism_files_pct_of_2977,3.6,"108/2,977"
+determinism_sites_rechecked,91,recheck_determinism.csv
+determinism_sites_pct_of_1169,7.8,"91/1,169"
+templates_2012_rc4,28,message_templates.csv rc4_0221
+templates_2026_defconfig,277,linux74_message_templates.csv
+templates_2012_recurring_2026,9,verbatim template intersection
+potential_null_derefence_2012_sites,261,rc4_0221
+potential_null_derefence_2026_sites,0,defconfig 7.4 (0 occurrences)
+retestable_candidates,165,"file exists, symbol present, checked 2026"
+retestable_candidates_pct_of_971,17.0,165/971
+retestable_partial_file_sites,3,"nl80211.c x2 (null), bnx2x_main.c x1 (leak)"
+retestable_completed,162,162 fully checked files
+retestable_completed_pct_of_971,16.7,162/971
+persists_completed,27,27 (21 same template + 6 same class)
+persists_pct_of_completed,16.7,27/162
+persists_pct_of_candidates,16.4,27/165 (includes 3 partial)
+no_longer_reported_completed,135,135
+no_longer_pct_of_completed,83.3,135/162
+template_restricted_completed,94,completed re-testable sites in recurring templates
+template_restricted_persists,21,persists in recurring templates (6 templates)
+five_timed_steps_sum_real_s,1425.1,baseline_summary.csv
+five_timed_steps_outer_total_real_s,1425.2,outer time
+v33_rc4_checked_files,5586,snapshot_summary.csv
+v74_checked_files,2977,linux74_defconfig_summary.csv

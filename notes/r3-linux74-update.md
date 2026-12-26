@@ -32,7 +32,7 @@ token returned HTTP 403 on `gh repo rename`).
 * **Compiler**: conda-forge `x86_64-conda-linux-gnu-gcc 16.2.0`, GNU ld 2.46.1;
   kbuild CHECKFLAGS and full `c_flags` are recorded in the raw logs and
   `data/raw/linux74/toolchain-and-environment.txt`.
-* **Primary run**: `x86_64_defconfig` (1,648 y / 16 m), `make ARCH=x86_64 -j4 C=1
+* **Primary run**: `x86_64_defconfig` (1,648 y / 15 m; corrected in R4 from 16), `make ARCH=x86_64 -j4 C=1
   CHECK=<smatch>`; 2,994 distinct C files attempted, 2,977 completed, 17 aborted inside
   Smatch guards (11 state-count OOM, 4 60-s implication timeout, 2 allocation OOM);
   1,460 raw lines → 1,169 distinct sites (228/936/5); 461 files with a site (15.5 %);
@@ -45,13 +45,15 @@ token returned HTTP 403 on `gh repo rename`).
   + the 103 `drivers/media/rc/*.o` targets that exist at the same path in 7.4 →
   365 files checked (362 completed, 3 aborted), 130 sites; the 216 files that also exist
   in 2012 (incl. 22 `fs/cifs/`→`fs/smb/client/` mapped files) form the matched set
-  (215 completed, 1 aborted; 28 sites in 2012, 100 in 2026).
+  (215 completed, 1 aborted; 28 sites in 2012, 100 in 2026; common-216 rate 463.0, ×3.57 — R4).
 * **Fate of the 971 rc4 sites** (`fate_summary.csv`): file removed/moved 256 (26.4 %),
   function symbol absent 110 (11.3 %), file exists out of 2026 scope 440 (45.3 %),
   re-testable 165 (17.0 %): persists same template 21, same class 6, other class 0,
   no longer reported 138. By class (persist / re-testable): dead code 24/54 (44.4 %),
   null-pointer 3/62 (4.8 %), bounds 0/12, uninitialized 0/16, logic/other 0/11,
-  leak 0/9, lock 0/1.
+  leak 0/9, lock 0/1. *(R4: 3 of the 165 are in a partially checked file; completed
+  basis 27/162 = 16.7 %, 135/162 no longer reported; template-restricted 19/46 vs
+  2/31 vs 0/10 vs 0/5 — see `r4-bestpaper-update.md`.)*
 * **Key items in 7.4** (`triage_fate_74.csv`): T1 `mm/memblock.c`
   `__next_mem_pfn_range` exists, checked, 0 diagnostics; T2 `kernel/irq/manage.c`
   `irq_thread` gone from the 2026 stream (file has 16 defconfig sites, other functions);
@@ -64,14 +66,14 @@ All R2 numbers are unchanged (2012 snapshots 5,567/5,573/5,586 files; 1,078/1,06
 raw; 982/975/971 distinct; severity 62.1/18.1/19.8 %; classes; subsystems; Wilson CIs;
 Gini 0.374/0.758; per-class three-way persistence; 13 disappearance links with
 `3f61cd87` and `803ab977`, 11 in files byte-identical at v3.3-rc2 and v3.3-rc4;
-baselines 54 GCC lines, 1,425.2 s; triage 4/982 = 0.4 %, 3 patch proposals; no
+baselines 54 GCC lines, 1,425.1 s (1,425.2 s outer timer); triage 4/982 = 0.4 %, 3 patch proposals; no
 false-positive rate claimed). The unified R3 classifier reproduces the R2 2012 class
 counts exactly (asserted in `scripts/analyze_linux74.py` and `scripts/test_parser.py`).
 
 ## Honest limits for R3 (also in Sec. V of the paper)
 
-* Different configurations (2012 i386, 1,757 modules vs 2026 x86_64 defconfig, 16
-  modules): compare rates/shares/matched set, not totals.
+* Different configurations (2012 i386, 1,757 modules vs 2026 x86_64 defconfig, 15
+  modules; corrected in R4 from 16): compare rates/shares/matched set, not totals.
 * Checker evolution (28 → 277 templates; severity labels shifted) can make a diagnostic
   “disappear” without a source change.
 * 20 files across both 2026 scopes aborted mid-file inside Smatch's own guards.

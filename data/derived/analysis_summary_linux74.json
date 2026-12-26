@@ -50,12 +50,12 @@
   },
   "files": {
     "README.md": {
-      "bytes": 3496,
-      "sha256": "3407a84fafb7044ddf60b1b8340d64f934f26e9c26e56c38b60a006937173a12"
+      "bytes": 3714,
+      "sha256": "afeed5dfefc41b9ba29ffc06c20404c0af3eaa60b219972e965533cbcd32918c"
     },
     "SHA256SUMS": {
       "bytes": 930,
-      "sha256": "392a3ed01bde7a72d93859db786ca8e980ec63754eab0e2d15c800e80ab9bd17"
+      "sha256": "28da7f9839927ed32a67b56f7c523b0981bc9fb463e70150b641269501d92e61"
     },
     "config-7.4.0-x86_64-allmod": {
       "bytes": 445084,

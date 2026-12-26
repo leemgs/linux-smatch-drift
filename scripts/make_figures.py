@@ -224,9 +224,13 @@ def fig3():
         ax.spines[sp].set_visible(False)
 
     # ---- (b) 14-year fate of the 971 v3.3-rc4 distinct sites
+    # R4: the 3 re-testable sites in a partially checked (xalloc-OOM-aborted)
+    # file are shown separately; 'Not reported' is the 162-site completed basis.
+    r4 = {r["warning_class"]: r for r in read_csv("r4_fate_completed.csv")}
     cats = [
-        ("Persists", fate["persists_same_message"] + fate["persists_same_class"], C_GONE),
-        ("Not reported", fate["no_longer_reported"], "#5f80ad"),
+        ("Persists", int(r4["ALL"]["persists_completed"]), C_GONE),
+        ("Not reported", int(r4["ALL"]["no_longer_reported_completed"]), "#5f80ad"),
+        ("Partial file", int(r4["ALL"]["partial_3"]), "#c4c4c4"),
         ("Out of scope", fate["file_exists_out_of_scope"], C_INFO),
         ("Func absent", fate["function_symbol_absent"], C_WARN),
         ("File removed", fate["file_removed_or_moved"], "#8f8f8f"),
@@ -236,7 +240,7 @@ def fig3():
     cat_col = [c[2] for c in cats][::-1]
     axb = fig.add_subplot(gs[0, 1])
     yb = list(range(len(cat_lab)))
-    axb.barh(yb, cat_val, color=cat_col, height=0.66)
+    axb.barh(yb, cat_val, color=cat_col, height=0.60)
     axb.set_yticks(yb)
     axb.set_yticklabels(cat_lab, fontsize=7.2)
     axb.set_xlim(0, 700)

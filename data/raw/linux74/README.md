@@ -1,7 +1,7 @@
 # Linux 7.4 (2026-12-20) × Smatch 2026-11 — raw run records (R3 anchor)
 
 Executed 2026-12-26 on a 4-vCPU / 4 GiB x86_64 container. Nothing in this directory
-was edited after capture; `SHA256SUMS` pins every file. Environment, exact commands,
+was edited after capture (the only later edit is this README's module count, corrected in the R4 revision; the raw logs, configs, and version/toolchain records are untouched); `SHA256SUMS` pins every file. Environment, exact commands,
 and the Smatch revision are recorded in `toolchain-and-environment.txt` and
 `smatch-version.txt`.
 
@@ -12,7 +12,7 @@ and the Smatch revision are recorded in `toolchain-and-environment.txt` and
 | `linux74-defconfig-recheck.log.gz` | Determinism re-check: `make ARCH=x86_64 -j4 C=2 CHECK=<smatch wrapper> mm/ kernel/irq/ sound/core/seq/` on the already-built tree (108 files). |
 | `linux74-allmod-matched.log.gz` | Matched-subsystem scope: `make ARCH=x86_64 -k -j4 C=1 CHECK=<smatch wrapper> mm/ kernel/irq/ sound/core/seq/ drivers/net/ethernet/broadcom/bnx2x/ fs/smb/client/ <103 drivers/media/rc/*.o targets that exist at the same path in 7.4>` on `allmodconfig` (GCC plugins, WERROR and BTF disabled — see `toolchain-and-environment.txt`). |
 | `linux74-allmod-retry.log.gz` | Single-file `C=2 -j1` retries of the four Smatch-aborted files of that scope (`bnx2x_main.c`, `bnx2x_cmn.c`, `smb2inode.c`, `fs_context.c`). |
-| `config-7.4.0-x86_64-defconfig` | Exact `.config` of the primary run (`make ARCH=x86_64 x86_64_defconfig`, 1,648 `=y`, 16 `=m`). |
+| `config-7.4.0-x86_64-defconfig` | Exact `.config` of the primary run (`make ARCH=x86_64 x86_64_defconfig`, 1,648 `=y`, 15 `=m`; `grep -c '=m'` gives 16 because a string option line contains `=m`). |
 | `config-7.4.0-x86_64-allmod` | Exact `.config` of the matched-subsystem run (`allmodconfig` minus GCC plugins / WERROR / BTF). |
 | `smatch-version.txt` | Smatch commit `b8652e7d…` (branch `origin/devel`, 2026-11-12), `--version` output, submodule SHAs, checker flags. |
 | `toolchain-and-environment.txt` | Compiler (conda-forge gcc 16.2.0), binutils 2.46.1, kernel tarball hash, exact commands, Smatch guards. |

@@ -1,11 +1,16 @@
 # IEEE Embedded Systems Letters (ESL) — submission checklist
 
+> **Superseded by R4 (`esl-r4`).** The current submission checklist, cover letter,
+> metadata and Video Graphical Abstract outline are in
+> `docs/submission-esl-traditional-0usd.md`. This R3 note is kept for reference; the
+> two numeric lines corrected in R4 are marked below.
+
 Manuscript: **“Fourteen Years of Smatch Warnings on Linux: A Reproducible Longitudinal
 Study from v3.3 to v7.4”** (R3; title changed from *Smatch Warnings in Linux 3.3 Release
 Candidates: A Static-Analysis Study*)
 Author: Geunsik Lim (Samsung Electronics, Suwon, Republic of Korea; leemgs@gmail.com)
 Repository: `leemgs/smatch-linux33-warnings` (private until submission/acceptance; recommended new name **`smatch-linux-drift`**, rename pending in GitHub web UI)
-Release tag: **`esl-r3`**
+Release tag: **`esl-r3`** (R4: `esl-r4`)
 Status: **prepared, NOT submitted** (the IEEE Author Portal submission is left to the
 author; nothing was submitted from this workspace).
 
@@ -56,7 +61,7 @@ author; nothing was submitted from this workspace).
 | Turnover function-level 02-01→02-21 | 884 / 13 / 3 (98.6%) | same |
 | Three-way persistence (function-level) | 876 / 897 (97.7%) | `analysis_summary.json` |
 | Triage coverage | 4 of 982 distinct sites (0.4%); 3 patch proposals | `triage_items.csv` |
-| Baseline GCC warning lines | 54 (53 distinct sites); 1,425.2 s total (23 min 45 s) | `baseline_summary.csv` |
+| Baseline GCC warning lines | 54 (53 distinct sites); five timed steps sum 1,425.1 s (1,425.2 s outer timer; 23 min 45 s) — corrected in R4 | `baseline_summary.csv` |
 
 ## 4. Before pressing “Submit” on the IEEE Author Portal (author)
 

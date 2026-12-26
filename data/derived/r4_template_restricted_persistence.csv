@@ -1,0 +1,29 @@
+template,recurred_2026_defconfig,recurred_2026_any_scope,candidates_165,completed_162,persists_completed,persists_pct_completed
+ignoring unreachable code.,1,1,46,46,19,41.3
+we previously assumed 'X' could be null (see line N),1,1,33,31,2,6.5
+potential null derefence 'X'.,0,0,24,24,1,4.2
+potentially derefencing uninitialized 'X'.,0,0,16,16,0,0.0
+buffer overflow 'X' N <= N,1,1,10,10,0,0.0
+assigning -N to unsigned variable 'X',0,0,8,8,0,0.0
+possible memory leak of 'X',0,0,8,7,0,0.0
+loop could be replaced with if statement.,0,0,7,7,5,71.4
+variable dereferenced before check 'X' (see line N),1,1,5,5,0,0.0
+add some parenthesis here?,0,0,1,1,0,0.0
+if();,0,0,1,1,0,0.0
+maybe use && instead of &,1,1,1,1,0,0.0
+overwrite may leak 'X',0,0,1,1,0,0.0
+returning with unbalanced local_bh_disable,0,0,1,1,0,0.0
+snprintf() chops off the last chars of 'X': N vs N,0,0,1,1,0,0.0
+value N can'X'len',0,0,1,1,0,0.0
+we never enter this loop,1,1,1,1,0,0.0
+(tw_dev->error_index + N) is never equal to N (wrong type N - N).,0,0,0,0,0,0.0
+N is more than N (max 'X' can be) so this is always false.,0,0,0,0,0,0.0
+N is more than N (max 'X' can be) so this is always true.,0,0,0,0,0,0.0
+strcpy() 'X' too large for 'X' (N vs N),0,0,0,0,0,0.0
+testing array offset 'X' after use.,1,1,0,0,0,0.0
+the 'X' macro might need parens,1,1,0,0,0,0.0
+unsigned 'X' is never less than zero.,1,1,0,0,0,0.0
+value N can'X'c->ed_tov',0,0,0,0,0,0.0
+value N can'X'c->ra_tov',0,0,0,0,0,0.0
+value N can'X'data->temp11[nr]',0,0,0,0,0,0.0
+value N can'X'data->temp_add[nr][index]',0,0,0,0,0,0.0
