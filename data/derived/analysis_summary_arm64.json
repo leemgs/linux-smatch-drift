@@ -32,7 +32,7 @@
     },
     "SHA256SUMS": {
       "bytes": 664,
-      "sha256": "75d913df8bd9d5f4dcef874207b9a2e709cd19d40b14d5e0fe50cc5278410eaf"
+      "sha256": "994e83948c2def333538d916ad80002e8d57e0a6b903ab91f05db0e2f936c23d"
     },
     "config-7.4.0-arm64-defconfig": {
       "bytes": 330324,
@@ -55,8 +55,8 @@
       "sha256": "7d7159c882059f0c0711d719e354e5a425106e86e520bd556bba64f822017909"
     },
     "toolchain-and-environment.txt": {
-      "bytes": 4631,
-      "sha256": "2a42ac360fe945eba67e48d83c465d16f86f13adb10e237e38277e16a72b65f1"
+      "bytes": 4637,
+      "sha256": "cd039a7fb34b8f35eef155c2905c06eb542c0130c73d43d99929a2a290d93eaf"
     }
   },
   "recheck": {

@@ -230,7 +230,7 @@ def fig3():
     cats = [
         ("Persists", int(r4["ALL"]["persists_completed"]), C_GONE),
         ("Not reported", int(r4["ALL"]["no_longer_reported_completed"]), "#5f80ad"),
-        ("Partial file", int(r4["ALL"]["partial_3"]), "#c4c4c4"),
+        ("Partial files", int(r4["ALL"]["partial_3"]), "#c4c4c4"),
         ("Out of scope", fate["file_exists_out_of_scope"], C_INFO),
         ("Func absent", fate["function_symbol_absent"], C_WARN),
         ("File removed", fate["file_removed_or_moved"], "#8f8f8f"),
@@ -268,7 +268,7 @@ def fig3():
                      ha="center", va="bottom", fontsize=7.0)
     axc.set_xticks(x)
     axc.set_xticklabels(groups, fontsize=7.0)
-    axc.set_ylim(0, 600)
+    axc.set_ylim(0, 700)
     axc.set_ylabel("Sites / 1,000 files", fontsize=7.2)
     axc.set_title("(c) Site density", loc="left", fontsize=7.5)
     axc.legend(loc="upper left", frameon=False, handlelength=0.9, borderaxespad=0.05, fontsize=7.0)

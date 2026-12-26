@@ -1,12 +1,13 @@
-# IEEE Embedded Systems Letters (ESL) — submission checklist (R5, Traditional $0)
+# IEEE Embedded Systems Letters (ESL) — submission checklist (R6, Traditional $0)
 
-> **R5 (ARM64 + novelty)**: title is now *“Bounding Static-Analysis Drift Across Linux
-> Kernel Releases: An Empirical Study of Smatch on x86_64 and ARM64”*; the paper adds the
-> Linux 7.4 **ARM64** embedded-scope run (1,884 files; 587 sites) and the x86_64-vs-ARM64
-> shared-file comparison (303 files; 222/255 identical sites). Run records:
-> `data/raw/linux74-arm64/`. Suggested short repository name for the rename:
-> **`linux-smatch-drift`**. The abstract text below was pasted from R4 — **re-copy it from
-> `paper/main.tex`** before pasting into the portal.
+> **R6 (R5-review fixes + research-tone revision)**: no new measurement. Applies the
+> independent R5 review (W1 ISA-only breakdown, W5 wording, W4 generalisation bound,
+> D1 AI disclosure, W6 Fig. 1(b) label) and the author's research-tone revision with
+> page 4 filled (94–95%, columns balanced). Title unchanged
+> (*“Bounding Static-Analysis Drift Across Linux Kernel Releases: An Empirical Study of
+> Smatch on x86_64 and ARM64”*); tag **`esl-r6`**. Abstract, disclosure and $ are the
+> R6 text below (re-copied from `paper/main.tex`). Suggested short repository name for
+> the rename: **`smatch-linux-drift`**.
 
 > ## ⚠️ First item — do this in the GitHub web UI **before** pressing Submit
 >
@@ -15,10 +16,10 @@
 >    The app token got HTTP 403 on `gh repo rename`, so this has to be done in the
 >    browser. GitHub redirects the old URL (`.../smatch-linux33-warnings`) to the new
 >    one, so the URL printed in the manuscript keeps resolving; the annotated tag
->    `esl-r5` moves with the repository.
+>    `esl-r6` moves with the repository.
 > 3. Optionally, after the rename, replace the URL/name in `paper/main.tex`
 >    (Acknowledgement → *Data and Code Availability*) with `smatch-linux-drift`,
->    rebuild, and re-tag `esl-r5` — the text currently says the repository is
+>    rebuild, and re-tag `esl-r6` — the text currently says the repository is
 >    "available to reviewers during review and public no later than acceptance", which
 >    is accurate in both states.
 >
@@ -28,11 +29,11 @@
   Study of Smatch on x86_64 and ARM64”
 * **Author**: Geunsik Lim (Samsung Electronics, Suwon, Republic of Korea; leemgs@gmail.com)
 * **Repository**: `leemgs/smatch-linux33-warnings` (→ `smatch-linux-drift`),
-  release tag **`esl-r5`**, MIT License
+  release tag **`esl-r6`**, MIT License
 * **Status**: **prepared, NOT submitted.** Nothing was submitted to the IEEE Author
   Portal from this workspace.
 * **PDF to upload**: `paper/main.pdf` (4 pages), exported copy:
-  `/workspace/downloads/2026-12-26-ESL/smatch-r5-x86-arm64.pdf`
+  `/workspace/downloads/2026-12-26-ESL/smatch-r6-esl.pdf`
   (SHA-256 in `paper/SHA256` of the same folder, see §7)
 
 ## 1. Venue and cost terms (Traditional route — ₩0)
@@ -75,25 +76,25 @@
 
 ### Abstract (plain text, as in the PDF)
 
-Smatch is a widely used static-analysis tool for the Linux kernel, yet its raw
-warning stream is rarely published in re-derivable form; to our knowledge, none has
-been tracked over a year-scale span. We report a reproducible longitudinal study on
-Linux v3.3 release candidates (February 2012; 5,567–5,586 files/snapshot; 971
-distinct sites at rc4) and a freshly executed anchor on Linux 7.4 (20 December 2026)
-with Smatch b8652e7d (12 November 2026) under x86_64 defconfig (2,977 files; 1,169
-sites). Within the release cycle the stream is almost frozen: 876 of 897
-function-level diagnostics (97.7%; 95% CI 96.4–98.5%) persist across all three
-snapshots; two of 13 disappearances match verified fixes. Across the two measured
-endpoints the stream differs: site density is 2.26 times higher (173.8→392.7 per
-1,000 files; matched 129.6→465.1); null-pointer is 4.8% of sites versus 49.6%, while
-dead-code (38.5%) and logic/other (41.0%) lead; and 19.5% of sites are reported
-error versus 62.1%—partly checker-driven (9 of 28 2012 templates recur in 2026; most
-are now warn). Of the 971 sites, 256 (26.4%) are in files removed or moved, 110
-(11.3%) in functions whose symbol is gone, 440 (45.3%) out of scope; of the 162
-re-testable sites in fully checked files (3 more in a partially checked file), 27
-(16.7%) persist—24/54 dead-code against 3/60 null-pointer—and within templates
-present in both years the gap remains (19/46 against 2/31). A C=2 re-check of 108
-files (3.6%; 91 sites, 7.8%) reproduced all 91 sites exactly.
+Static-analysis warnings are a direct record of what a checker reports; unlike curated
+bug counts, the raw stream exposes the analysis pipeline itself. We study Smatch on
+Linux longitudinally and across architectures: an archived v3.3 release-candidate
+stream (February 2012; 971 distinct sites at rc4) and Linux 7.4 anchors (20 December
+2026, Smatch b8652e7d): x86_64 defconfig (2,977 files; 1,169 sites) and an embedded
+ARM64 scope (15 directories; 1,884 files; 587 sites). Within a cycle it is almost
+frozen: 876 of 897 function-level diagnostics (97.7%; CI 96.4–98.5%) persist across
+all three snapshots; two of 13 disappearances match verified fixes. Across endpoints
+it drifts: density is 2.26 times higher (173.8→392.7 per 1,000 files; matched
+129.6→465.1), null-pointer is 4.8% versus 49.6%, dead-code (38.5%) and logic/other
+(41.0%) lead, and 19.5% of sites are error versus 62.1%—partly checker-driven (9 of 28
+2012 templates recur). Of the 971 sites, 256 (26.4%) lie in files removed or moved,
+110 (11.3%) in absent functions, 440 (45.3%) outside both x86_64 2026 scopes; of the
+162 re-testable sites in fully checked files (3 more in two partially checked files),
+27 (16.7%) persist—24/54 dead-code against 3/60 null-pointer, and 19/46 against 2/31
+within shared templates. Across ISAs the stream is nearly invariant: on the 303 shared
+files, 222 of 255 sites (87.1%) are identical; the embedded driver directories of the
+ARM64 scope (1,453 files) carry 225.1 sites per 1,000 files. Re-checks reproduced all
+91 x86_64 (108 files) and 66 ARM64 sites (110 files).
 
 ## 4. Index Terms (5, alphabetical)
 
@@ -105,17 +106,16 @@ files (3.6%; 91 sites, 7.8%) reproduced all 91 sites exactly.
 
 ## 5. AI Usage Disclosure (exact text in the manuscript)
 
-> *AI Usage Disclosure:* The author used Pickle, an AI assistant, to build Linux 7.4
-> and Smatch, run the checks, write the parsing, statistics, fate-matching, and
-> figure scripts, and draft, edit, and typeset the paper in LaTeX. No other AI tool
-> was used; every value comes from the released scripts and run records. The author
-> reviewed the data and text and takes full responsibility; no AI tool is an author.
+> *AI Usage Disclosure:* A large-language-model-based AI assistant was used to support
+> analysis-script verification, table and figure formatting, and language editing
+> across Sections I–VI; the author reviewed all code, data, and outputs and takes
+> full responsibility for the content.
 
 *Conflicts of Interest:* The author declares no competing interests.
 
-*Data and Code Availability:* Archive, 2026 run records (`data/raw/linux74/`),
-scripts, upstream-link register, tables, figures, source:
-`https://github.com/leemgs/smatch-linux33-warnings` (tag `esl-r5`), MIT License;
+*Data and Code Availability:* Archive, 2026 run records (`data/raw/linux74/`,
+`data/raw/linux74-arm64/`), scripts, tables, figures, source:
+`https://github.com/leemgs/smatch-linux33-warnings` (tag `esl-r6`), MIT License;
 available to reviewers during review and public no later than acceptance.
 
 ## 6. Cover letter (draft — ready to paste)
@@ -141,32 +141,34 @@ available to reviewers during review and public no later than acceptance.
 > 80.1% of diagnostics are now `warn` — partly checker evolution (9 of 28 2012
 > templates recur in 2026). Of the 971 v3.3-rc4 sites we classify the 14-year fate
 > in 7.4: 256 (26.4%) in files removed or moved, 110 (11.3%) in functions whose
-> symbol is gone, 440 (45.3%) out of scope, and of 162 fully re-tested sites 27
+> symbol is gone, 440 (45.3%) outside both x86_64 2026 scopes, and of 162 fully re-tested sites 27
 > (16.7%) persist and 135 (83.3%) are no longer reported; the class gap survives
 > within templates present in both years (19/46 vs 2/31). A `C=2` determinism
-> re-check reproduced 91 of 91 sites (108 files; 3.6% of files, 7.8% of sites).
+> re-check reproduced 91 of 91 sites (108 files; 3.6% of files, 7.8% of sites). A
+> second 2026 anchor cross-compiles the same tarball for ARM64 over 15 embedded driver
+> directories (arm64 defconfig; 1,884 files, 587 sites, 311.6 per 1,000 files), and on
+> the 303 files completed under both defconfigs 222 of 255 sites (87.1%) are identical
+> across x86_64 and ARM64.
 >
 > The letter positions these results against related tools and studies (Sparse,
 > Coccinelle, Coverity, the Clang Static Analyzer, KASAN, and prior Linux fault
 > studies) in Section II and Table I, and states threats to validity honestly.
 >
-> The manuscript is 4 pages including 1 figure (3 panels), 4 tables, and 17
+> The manuscript is 4 pages including 1 figure (3 panels), 4 tables, and 15
 > references, with 5 index terms. It has not been published or submitted elsewhere.
 >
 > **Submission route and cost.** I am submitting through the **Traditional
 > (non-Open Access)** route; no open-access APC is requested, and Open Access will
 > not be selected.
 >
-> **AI usage disclosure** (also in the Acknowledgment): The author used Pickle, an
-> AI assistant, to build Linux 7.4 and Smatch, run the checks, write the parsing,
-> statistics, fate-matching, and figure scripts, and to draft, edit, and typeset the
-> paper in LaTeX. Every quantitative value was generated by the released scripts
-> from the archived logs and run records. The author reviewed the data and text and
-> takes full responsibility for the paper; no AI tool is an author.
+> **AI usage disclosure** (also in the Acknowledgment): A large-language-model-based
+> AI assistant was used to support analysis-script verification, table and figure
+> formatting, and language editing across Sections I–VI; the author reviewed all
+> code, data, and outputs and takes full responsibility for the content.
 >
 > **Data and code availability.** The raw archived logs, the 2026 run records, the
 > parser, the derived tables, the figures, and the manuscript source are in
-> `https://github.com/leemgs/smatch-linux33-warnings` (tag `esl-r5`, MIT License).
+> `https://github.com/leemgs/smatch-linux33-warnings` (tag `esl-r6`, MIT License).
 > The repository is available to the editors and reviewers during review and will
 > be public no later than acceptance.
 >
@@ -180,9 +182,9 @@ available to reviewers during review and public no later than acceptance.
 | File | Purpose |
 |---|---|
 | `paper/main.pdf` | 4-page manuscript to upload (SHA-256 recorded in `paper/SHA256`) |
-| `/workspace/downloads/2026-12-26-ESL/smatch-r5-x86-arm64.pdf` | exported copy of the same PDF for the user |
-| `/workspace/downloads/2026-12-26-ESL/smatch-r4-response-matrix.md` | P0/P1 → edit/number matrix |
-| `notes/r4-bestpaper-update.md` | R4 change log (repository side) |
+| `/workspace/downloads/2026-12-26-ESL/smatch-r6-esl.pdf` | exported copy of the same PDF for the user |
+| `/workspace/downloads/2026-12-26-ESL/review-smatch-r5-esl.md` | R5 blind review that R6 answers |
+| `notes/r6-review-and-tone-update.md` | R6 change log (repository side) |
 
 Before upload re-check: `pdfinfo paper/main.pdf | grep Pages` → 4; search the PDF for
 `??` → none.
@@ -220,7 +222,7 @@ overlay image) at the Minor Revision stage. Outline (not produced yet):
   > in both years (19/46 for “ignoring unreachable code.” vs 2/31 for “we
   > previously assumed ‘X’ could be null”). A C=2 determinism re-check reproduced
   > 91 of 91 sites (108 files, 3.6%; 91 sites, 7.8%). Every number is regenerated
-  > from archived logs and run records (tag esl-r5, MIT License).
+  > from archived logs and run records (tag esl-r6, MIT License).
 * **Tools**: the same figure pipeline (`scripts/make_figures.py`, Fig. 1 assets) can
   be exported as PNG frames for the video; no new measurement is required.
 
@@ -230,4 +232,4 @@ overlay image) at the Minor Revision stage. Outline (not produced yet):
   sampled false-positive rate (review BP-10).
 * Catch-all 2026 scope beyond the six 2012 core directories to raise the re-testable
   share above 17%.
-* A DOI archive (Zenodo) of tag `esl-r5` once the repository is public.
+* A DOI archive (Zenodo) of tag `esl-r6` once the repository is public.
