@@ -1,0 +1,8 @@
+warning_class,label,n_2012,share_2012_pct,ci95_low_2012_pct,ci95_high_2012_pct,n_2026,share_2026_pct,ci95_low_2026_pct,ci95_high_2026_pct,diff_pp
+null_deref,Null-pointer dereference,482,49.6,46.5,52.8,56,4.8,3.7,6.2,-44.8
+dead_code,Dead-code information,200,20.6,18.2,23.3,450,38.5,35.7,41.3,17.9
+bounds,Buffer / array bounds,156,16.1,13.9,18.5,179,15.3,13.4,17.5,-0.8
+uninitialized,Uninitialized variable,49,5.0,3.8,6.6,5,0.4,0.2,1.0,-4.6
+logic_other,Logic / other,48,4.9,3.7,6.5,479,41.0,38.2,43.8,36.0
+memory_leak,Memory leak,33,3.4,2.4,4.7,0,0.0,0.0,0.3,-3.4
+lock_imbalance,Lock imbalance,3,0.3,0.1,0.9,0,0.0,0.0,0.3,-0.3

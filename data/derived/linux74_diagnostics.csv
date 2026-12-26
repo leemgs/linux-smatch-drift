@@ -1,0 +1,1300 @@
+run_id,file,line,func,severity,message,warning_class,subsystem
+linux74_defconfig,init/main.c,1267,start_kernel,warn,ignoring unreachable code.,dead_code,init
+linux74_defconfig,init/main.c,1493,do_initcall_level,error,buffer overflow 'initcall_levels' 9 <= s32max,bounds,init
+linux74_defconfig,init/initramfs.c,759,do_populate_rootfs,warn,ignoring unreachable code.,dead_code,init
+linux74_defconfig,init/calibrate.c,297,calibrate_delay,warn,was '== 0' instead of '=',logic_other,init
+linux74_defconfig,kernel/panic.c,1209,__stack_chk_fail,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/panic.c,1204,__stack_chk_fail,warn,unused return: flags = smap_save(),logic_other,kernel
+linux74_defconfig,mm/mempool.c,399,mempool_resize,warn,sizeof(void),logic_other,mm
+linux74_defconfig,include/linux/nodemask.h,261,__first_node,warn,unused return: __UNIQUE_ID_y__48 = find_first_bit(),logic_other,include
+linux74_defconfig,include/linux/nodemask.h,267,__next_node,warn,unused return: __UNIQUE_ID_y__51 = find_next_bit(),logic_other,include
+linux74_defconfig,mm/fadvise.c,73,generic_fadvise,warn,signed overflow undefined. 'offset + len < len',logic_other,mm
+linux74_defconfig,arch/x86/events/core.c,1318,collect_event,error,buffer overflow 'cpuc->event_list' 64 <= 2147483646,bounds,arch
+linux74_defconfig,kernel/exit.c,368,will_become_orphaned_pgrp,warn,inconsistent indenting,logic_other,kernel
+linux74_defconfig,kernel/exit.c,391,has_stopped_jobs,warn,inconsistent indenting,logic_other,kernel
+linux74_defconfig,kernel/exit.c,2007,abort,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,mm/page-writeback.c,3039,__folio_start_writeback,warn,unused return: access_ret = arch_make_folio_accessible(),logic_other,mm
+linux74_defconfig,include/linux/entry-common.h,287,syscall_exit_to_user_mode_work,warn,unused return: nr = syscall_get_nr(),logic_other,include
+linux74_defconfig,arch/x86/events/amd/../perf_event.h,1582,set_linear_ip,warn,bitwise AND condition is false here,logic_other,arch
+linux74_defconfig,fs/open.c,193,do_ftruncate,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/super.c,462,super_dev_put,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/super.c,875,sget_fc,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/super.c,1715,fs_bdev_unregister,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/super.c,1714,fs_bdev_unregister,warn,unused return: sd = super_dev_find(),logic_other,fs
+linux74_defconfig,mm/vmscan.c,7141,pgdat_balanced,warn,bitwise AND condition is false here,logic_other,mm
+linux74_defconfig,arch/x86/events/intel/core.c,3666,intel_pmu_acr_late_setup,error,buffer overflow 'cpuc->event_list' 64 <= 2147483646,bounds,arch
+linux74_defconfig,arch/x86/events/intel/core.c,3668,intel_pmu_acr_late_setup,error,buffer overflow 'cpuc->assign' 64 <= 2147483646,bounds,arch
+linux74_defconfig,kernel/signal.c,207,next_signal,warn,we never enter this loop,dead_code,kernel
+linux74_defconfig,kernel/signal.c,1489,__kill_pgrp_info,warn,inconsistent indenting,logic_other,kernel
+linux74_defconfig,kernel/signal.c,1581,kill_pid_usb_asyncio,warn,potential memory corrupting cast 8 vs 4 bytes,logic_other,kernel
+linux74_defconfig,kernel/signal.c,3229,exit_signals,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,arch/x86/events/intel/ds.c,1869,intel_pmu_pebs_via_pt_enable,error,buffer overflow 'ds->pebs_event_reset' 48 <= 2147483623,bounds,arch
+linux74_defconfig,arch/x86/events/intel/ds.c,1871,intel_pmu_pebs_via_pt_enable,error,buffer overflow 'ds->pebs_event_reset' 48 <= s32max,bounds,arch
+linux74_defconfig,arch/x86/events/intel/../perf_event.h,1582,set_linear_ip,warn,bitwise AND condition is false here,logic_other,arch
+linux74_defconfig,arch/x86/events/intel/ds.c,2471,__setup_pebs_gpr_group,warn,bitwise AND condition is false here,logic_other,arch
+linux74_defconfig,fs/pipe.c,1458,get_pipe_info,warn,sizeof(NUMBER)?,logic_other,fs
+linux74_defconfig,fs/pipe.c,1458,get_pipe_info,warn,sizeof(void),logic_other,fs
+linux74_defconfig,fs/pipe.c,1459,get_pipe_info,warn,sizeof(NUMBER)?,logic_other,fs
+linux74_defconfig,fs/pipe.c,1459,get_pipe_info,warn,sizeof(void),logic_other,fs
+linux74_defconfig,arch/x86/events/intel/pt.c,1175,pt_buffer_reset_markers,error,we previously assumed 'buf->stop_te' could be null (see line 1137),null_deref,arch
+linux74_defconfig,arch/x86/events/intel/pt.c,1177,pt_buffer_reset_markers,error,we previously assumed 'buf->intr_te' could be null (see line 1142),null_deref,arch
+linux74_defconfig,kernel/sys.c,296,__do_sys_setpriority,warn,inconsistent indenting,logic_other,kernel
+linux74_defconfig,kernel/sys.c,364,__do_sys_getpriority,warn,inconsistent indenting,logic_other,kernel
+linux74_defconfig,mm/vmstat.c,2171,vmstat_shepherd,warn,ignoring unreachable code.,dead_code,mm
+linux74_defconfig,mm/mm_init.c,598,vmemmap_optimization_verify_zone,warn,unused return: order = pfn_to_section_compound_order(),logic_other,mm
+linux74_defconfig,fs/fcntl.c,938,send_sigio,warn,inconsistent indenting,logic_other,fs
+linux74_defconfig,fs/fcntl.c,984,send_sigurg,warn,inconsistent indenting,logic_other,fs
+linux74_defconfig,arch/x86/events/intel/uncore_snbep.c,1205,snbep_qpi_enable_event,error,buffer overflow 'uncore_extra_pci_dev[die]->dev' 4 <= s32max,bounds,arch
+linux74_defconfig,arch/x86/events/intel/uncore_snbep.c,1466,snbep_pci2phy_map_init,warn,unused return: die_id = uncore_device_to_die(),logic_other,arch
+linux74_defconfig,arch/x86/realmode/rm/../../boot/video-vesa.c,43,vesa_probe,warn,'&vginfo' 2463084544 can't fit into 65535 'ireg.di',bounds,arch
+linux74_defconfig,arch/x86/realmode/rm/../../boot/video-vesa.c,67,vesa_probe,warn,'&vminfo' 1190486016 can't fit into 65535 'ireg.di',bounds,arch
+linux74_defconfig,arch/x86/realmode/rm/../../boot/video-vesa.c,115,vesa_set_mode,warn,'&vminfo' 1190486016 can't fit into 65535 'ireg.di',bounds,arch
+linux74_defconfig,fs/select.c,947,do_poll,warn,unused return: busy_start = busy_loop_current_time(),logic_other,fs
+linux74_defconfig,fs/dcache.c,3633,d_parent_ino,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,kernel/nstree.c,207,__ns_tree_add,warn,unused return: node = ns_tree_node_add(),logic_other,kernel
+linux74_defconfig,fs/file.c,598,switch_files_struct,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/filesystems.c,137,unregister_filesystem,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/filesystems.c,363,filesystems_proc_show,info,'err' is not actually initialized (unreached code).,uninitialized,fs
+linux74_defconfig,fs/filesystems.c,364,filesystems_proc_show,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,kernel/async.c,127,async_run_entry_fn,warn,unused return: calltime = ktime_get(),logic_other,kernel
+linux74_defconfig,kernel/async.c,315,async_synchronize_cookie_domain,warn,unused return: starttime = ktime_get(),logic_other,kernel
+linux74_defconfig,arch/x86/kernel/irqinit.c,88,init_IRQ,error,buffer overflow '(null)' 256 <= s32max,bounds,arch
+linux74_defconfig,include/linux/mm.h,4594,stack_guard_start_gap,warn,bitwise AND condition is false here,logic_other,include
+linux74_defconfig,arch/x86/kernel/sys_x86_64.c,127,stack_guard_placement,warn,bitwise AND condition is false here,logic_other,arch
+linux74_defconfig,fs/namespace.c,2894,do_lock_mount,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/namespace.c,2979,may_change_propagation,warn,inconsistent indenting,logic_other,fs
+linux74_defconfig,fs/namespace.c,6067,do_statmount,error,we previously assumed 'ns' could be null (see line 5989),null_deref,fs
+linux74_defconfig,fs/namespace.c,6243,__do_sys_statmount,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/namespace.c,6241,__do_sys_statmount,warn,unused return: ret = do_statmount(),logic_other,fs
+linux74_defconfig,fs/namespace.c,6401,__do_sys_listmount,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/namespace.c,6400,__do_sys_listmount,warn,unused return: ret = do_listmount(),logic_other,fs
+linux74_defconfig,arch/x86/kernel/i8253.c,51,pit_timer_init,warn,ignoring unreachable code.,dead_code,arch
+linux74_defconfig,include/trace/events/sched.h,213,__trace_sched_switch_state,warn,check sign expansion for '(1 << (state - 1))',logic_other,include
+linux74_defconfig,kernel/sched/core.c,5737,sched_exec,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/core.c,6152,__schedule_bug,warn,unused return: preempt_disable_ip = get_preempt_disable_ip(),logic_other,kernel
+linux74_defconfig,kernel/sched/core.c,7433,__schedule,warn,unused return: rq = context_switch(),logic_other,kernel
+linux74_defconfig,kernel/sched/core.c,7455,do_task_dead,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/core.c,8351,init_idle,error,format string overflow. buf_size: 16 length: 20,bounds,kernel
+linux74_defconfig,kernel/sched/core.c,8469,__balance_push_cpu_stop,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/core.c,8764,sched_cpu_deactivate,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/core.c,9546,sched_move_task,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/core.c,11081,sched_mm_cid_fork,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/core.c,11155,sched_mm_cid_exit,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/core.c,11141,sched_mm_cid_exit,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/core.c,11213,mm_cid_work_fn,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,mm/internal.h,1446,vma_soft_dirty_enabled,warn,bitwise AND condition is false here,logic_other,mm
+linux74_defconfig,mm/gup.c,1241,check_vma_flags,warn,bitwise AND condition is false here,logic_other,mm
+linux74_defconfig,mm/gup.c,1611,fixup_user_fault,error,we previously assumed 'unlocked' could be null (see line 1587),null_deref,mm
+linux74_defconfig,fs/pnode.c,347,propagate_mnt,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,arch/x86/kernel/fpu/signal.c,134,save_sw_bytes,warn,sizeof(NUMBER)?,logic_other,arch
+linux74_defconfig,arch/x86/kernel/fpu/signal.c,456,xstate_sigframe_size,warn,sizeof(NUMBER)?,logic_other,arch
+linux74_defconfig,arch/x86/kernel/fpu/signal.c,43,check_xstate_in_sigframe,warn,sizeof(NUMBER)?,logic_other,arch
+linux74_defconfig,arch/x86/kernel/fpu/signal.c,540,fpu__get_fpstate_size,warn,sizeof(NUMBER)?,logic_other,arch
+linux74_defconfig,arch/x86/kernel/fpu/xstate.c,343,os_xrstor_booting,warn,mask and shift to zero: expr='mask >> 32',logic_other,arch
+linux74_defconfig,arch/x86/kernel/fpu/xstate.c,1684,fpstate_realloc,warn,variable dereferenced before check 'curfps' (see line 1663),null_deref,arch
+linux74_defconfig,fs/sync.c,242,sync_file_range,warn,signed overflow undefined. 'offset + nbytes < offset',logic_other,fs
+linux74_defconfig,fs/fs_struct.c,205,switch_fs_struct,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,kernel/sched/fair.c,1884,account_mm_sched,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/fair.c,2100,task_cache_work,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/fair.c,13981,sched_balance_rq,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,fs/nsfs.c,575,nsfs_fh_to_dentry,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,mm/memory.c,3076,__vm_insert_mixed,warn,ignoring unreachable code.,dead_code,mm
+linux74_defconfig,fs/kernel_read_file.c,61,kernel_read_file,warn,impossible condition '(i_size > (((~0) >> 1))) => (1-s64max > s64max)',logic_other,fs
+linux74_defconfig,fs/kernel_read_file.c,160,kernel_read_file_from_path_initns,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/kernel_read_file.c,159,kernel_read_file_from_path_initns,warn,unused return: file = filp_open(),logic_other,fs
+linux74_defconfig,include/linux/mm.h,4615,vm_end_gap,warn,bitwise AND condition is false here,logic_other,include
+linux74_defconfig,mm/vma.h,640,is_stack_mapping,warn,bitwise AND condition is false here,logic_other,mm
+linux74_defconfig,mm/mmap.c,1548,mmap_init,warn,unused return: ret = __percpu_counter_init_many(),logic_other,mm
+linux74_defconfig,fs/pidfs.c,628,pidfd_ioctl,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/pidfs.c,773,pidfd_pid,warn,sizeof(NUMBER)?,logic_other,fs
+linux74_defconfig,fs/pidfs.c,773,pidfd_pid,warn,sizeof(void),logic_other,fs
+linux74_defconfig,fs/pidfs.c,830,pidfs_exit,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,kernel/sched/deadline.c,2044,dl_server_attach_bw,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/deadline.c,2042,dl_server_attach_bw,warn,unused return: ret = __dl_server_attach_bw_locked(),logic_other,kernel
+linux74_defconfig,kernel/sched/deadline.c,2116,dl_server_swap_bw,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/deadline.c,2114,dl_server_swap_bw,warn,unused return: ret = __dl_server_attach_bw_locked(),logic_other,kernel
+linux74_defconfig,kernel/sched/syscalls.c,1107,__do_sys_sched_getattr,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/syscalls.c,1458,yield_to,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/syscalls.c,1528,sched_rr_get_interval,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/syscalls.c,1540,sched_rr_get_interval,warn,unused return: time_slice = (struct sched_class)->get_rr_interval(),logic_other,kernel
+linux74_defconfig,arch/x86/kernel/cpu/mce/core.c,318,mce_panic,warn,unused return: apei_err = apei_write_mce(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/cpu/mce/core.c,387,ex_handler_msr_mce,warn,ignoring unreachable code.,dead_code,arch
+linux74_defconfig,mm/rmap.c,2023,try_to_unmap_poisoned_hugetlb_one,warn,unused return: pteval = huge_ptep_get(),logic_other,mm
+linux74_defconfig,mm/rmap.c,2302,try_to_unmap_one,error,we previously assumed 'pvmw.pte' could be null (see line 2284),null_deref,mm
+linux74_defconfig,mm/rmap.c,2555,try_to_migrate_one,error,we previously assumed 'pvmw.pte' could be null (see line 2510),null_deref,mm
+linux74_defconfig,kernel/sched/debug.c,425,sched_server_write_common,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/sched/topology.c,1964,sd_init,warn,unused return: sd_id = cpumask_first(),logic_other,kernel
+linux74_defconfig,kernel/locking/mutex.c,53,__mutex_init_generic,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,arch/x86/kernel/cpu/mtrr/cleanup.c,943,mtrr_trim_uncached_memory,error,buffer overflow 'range' 256 <= s32max,bounds,arch
+linux74_defconfig,arch/x86/kernel/cpu/mtrr/cleanup.c,945,mtrr_trim_uncached_memory,error,buffer overflow 'range' 256 <= s32max,bounds,arch
+linux74_defconfig,kernel/locking/rwsem.c,328,__init_rwsem,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,fs/notify/inotify/inotify_user.c,752,__do_sys_inotify_add_watch,warn,sizeof(NUMBER)?,logic_other,fs
+linux74_defconfig,fs/notify/inotify/inotify_user.c,752,__do_sys_inotify_add_watch,warn,sizeof(void),logic_other,fs
+linux74_defconfig,fs/notify/inotify/inotify_user.c,787,__do_sys_inotify_rm_watch,warn,sizeof(NUMBER)?,logic_other,fs
+linux74_defconfig,fs/notify/inotify/inotify_user.c,787,__do_sys_inotify_rm_watch,warn,sizeof(void),logic_other,fs
+linux74_defconfig,kernel/locking/qspinlock.c,347,queued_spin_lock_slowpath,warn,was '== 0' instead of '=',logic_other,kernel
+linux74_defconfig,mm/vmalloc.c,173,vmap_try_huge_pmd,warn,ignoring unreachable code.,dead_code,mm
+linux74_defconfig,mm/vmalloc.c,230,vmap_try_huge_pud,warn,ignoring unreachable code.,dead_code,mm
+linux74_defconfig,mm/vmalloc.c,4174,__vmalloc_node_range_noprof,warn,bitwise AND condition is false here,logic_other,mm
+linux74_defconfig,mm/vmalloc.c,4187,__vmalloc_node_range_noprof,warn,bitwise AND condition is false here,logic_other,mm
+linux74_defconfig,fs/signalfd.c,303,do_signalfd4,warn,sizeof(NUMBER)?,logic_other,fs
+linux74_defconfig,fs/signalfd.c,303,do_signalfd4,warn,sizeof(void),logic_other,fs
+linux74_defconfig,fs/timerfd.c,489,do_timerfd_settime,warn,sizeof(NUMBER)?,logic_other,fs
+linux74_defconfig,fs/timerfd.c,489,do_timerfd_settime,warn,sizeof(void),logic_other,fs
+linux74_defconfig,fs/timerfd.c,555,do_timerfd_gettime,warn,sizeof(NUMBER)?,logic_other,fs
+linux74_defconfig,fs/timerfd.c,555,do_timerfd_gettime,warn,sizeof(void),logic_other,fs
+linux74_defconfig,fs/eventfd.c,330,eventfd_fget,warn,sizeof(NUMBER)?,logic_other,fs
+linux74_defconfig,fs/eventfd.c,330,eventfd_fget,warn,sizeof(void),logic_other,fs
+linux74_defconfig,fs/eventfd.c,368,eventfd_ctx_fileget,warn,sizeof(NUMBER)?,logic_other,fs
+linux74_defconfig,fs/eventfd.c,368,eventfd_ctx_fileget,warn,sizeof(void),logic_other,fs
+linux74_defconfig,arch/x86/kernel/reboot.c,639,native_machine_emergency_restart,warn,ignoring unreachable code.,dead_code,arch
+linux74_defconfig,kernel/locking/rtmutex.c,1578,remove_waiter,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/locking/rtmutex.c,1560,remove_waiter,warn,unused return: owner = rt_mutex_owner(),logic_other,kernel
+linux74_defconfig,mm/vma.c,2216,find_mergeable_anon_vma,warn,unused return: prev = vma_prev(),logic_other,mm
+linux74_defconfig,fs/aio.c,1710,aio_fsync_work,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/locks.c,526,flock64_to_posix_lock,warn,potential negative subtraction from max '((((1 << (8 * 8 - 1 - (((-1)) < 1))) - 1) + (1 << (8 * 8 - 1 - (((-1)) < 1))))) - fl->fl_start',logic_other,fs
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1212,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1218,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1222,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1231,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1235,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1238,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1241,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1257,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1261,print_local_APIC,warn,unused return: icr = apic_icr_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1265,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1270,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1273,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1275,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1280,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1284,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1286,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1288,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1295,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/apic/vector.c,1298,print_local_APIC,warn,unused return: v = apic_read(),logic_other,arch
+linux74_defconfig,fs/binfmt_misc.c,286,open_interp_file,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/binfmt_misc.c,285,open_interp_file,warn,unused return: f = open_exec(),logic_other,fs
+linux74_defconfig,arch/x86/kernel/apic/io_apic.c,1190,print_IO_APIC,warn,ignoring unreachable code.,dead_code,arch
+linux74_defconfig,arch/x86/kernel/apic/io_apic.c,2459,io_apic_unique_id,warn,ignoring unreachable code.,dead_code,arch
+linux74_defconfig,arch/x86/kernel/rethook.c,92,arch_rethook_trampoline_callback,warn,potential memory corrupting cast 8 vs 2 bytes,logic_other,arch
+linux74_defconfig,arch/x86/include/asm/elf.h,157,elf_common_init,warn,inconsistent indenting,logic_other,arch
+linux74_defconfig,kernel/printk/nbcon.c,1598,__nbcon_atomic_flush_pending_con,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/printk/nbcon.c,1575,__nbcon_atomic_flush_pending_con,warn,replace while loop with if statement?,logic_other,kernel
+linux74_defconfig,arch/x86/kernel/hpet.c,724,hpet_select_clockevents,error,format string overflow. buf_size: 10 length: 15,bounds,arch
+linux74_defconfig,kernel/irq/irqdesc.c,340,actions_show,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,arch/x86/kernel/kvm.c,295,__kvm_handle_async_pf,warn,unused return: state = irqentry_enter(),logic_other,arch
+linux74_defconfig,arch/x86/kernel/kvmclock.c,300,kvmclock_setup_percpu,error,testing array offset 'cpu' after use.,bounds,arch
+linux74_defconfig,kernel/irq/manage.c,537,irq_affinity_notify,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,578,irq_set_affinity_notifier,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,655,irq_set_vcpu_affinity,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,685,__disable_irq_nosync,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,872,irq_set_irq_wake,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,985,irq_set_parent,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,1049,irq_thread_check_affinity,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,1993,__free_irq,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,2066,__cleanup_nmi,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,2345,request_nmi,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,2342,request_nmi,warn,unused return: retval = irq_nmi_setup(),logic_other,kernel
+linux74_defconfig,kernel/irq/manage.c,2397,irq_percpu_is_enabled,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,2460,__free_percpu_irq,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,2647,request_percpu_nmi,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,2742,irq_get_irqchip_state,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/manage.c,2787,irq_set_irqchip_state,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/resend.c,81,irq_sw_resend,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/chip.c,67,irq_set_irq_type,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/chip.c,82,irq_set_handler_data,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/chip.c,100,irq_set_msi_desc_off,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/chip.c,130,irq_set_chip_data,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/chip.c,592,handle_nested_irq,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/chip.c,655,handle_untracked_irq,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,mm/slub.c,2710,slab_free_hook,warn,bitwise AND condition is false here,logic_other,mm
+linux74_defconfig,mm/slub.c,6780,slab_ksize,warn,bitwise AND condition is false here,logic_other,mm
+linux74_defconfig,mm/slub.c,9827,create_unique_id,warn,bitwise AND condition is false here,logic_other,mm
+linux74_defconfig,kernel/irq/irqdomain.c,732,irq_domain_associate_many,warn,unused return: of_node = irq_domain_get_of_node(),logic_other,kernel
+linux74_defconfig,kernel/irq/proc.c,98,irq_affinity_hint_proc_show,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/cpuhotplug.c,185,irq_migrate_all_off_this_cpu,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/pm.c,139,suspend_device_irqs,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/irq/pm.c,137,suspend_device_irqs,warn,unused return: sync = suspend_device_irq(),logic_other,kernel
+linux74_defconfig,fs/coredump.c,255,coredump_parse,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/coredump.c,342,coredump_parse,warn,replace while loop with if statement?,logic_other,fs
+linux74_defconfig,fs/coredump.c,1028,coredump_file,warn,unused return: file = filp_open(),logic_other,fs
+linux74_defconfig,fs/coredump.c,1313,vfs_coredump,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/coredump.c,1310,vfs_coredump,warn,unused return: __UNIQUE_ID_guard_1371 = class_no_notify_signal_constructor(),logic_other,fs
+linux74_defconfig,fs/coredump.c,1709,proc_dostring_coredump,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,arch/x86/mm/ioremap.c,895,__early_set_fixmap,warn,ignoring unreachable code.,dead_code,arch
+linux74_defconfig,kernel/rcu/srcutree.c,210,init_srcu_struct_nodes,error,buffer overflow 'ssp->srcu_sup->level' 3 <= s32max,bounds,kernel
+linux74_defconfig,arch/x86/mm/pgtable.c,227,pgd_mop_up_pmds,warn,we never enter this loop,dead_code,arch
+linux74_defconfig,arch/x86/mm/pgtable.c,237,pgd_mop_up_pmds,warn,we never enter this loop,dead_code,arch
+linux74_defconfig,arch/x86/mm/pgtable.c,251,pgd_prepopulate_pmd,warn,we never enter this loop,dead_code,arch
+linux74_defconfig,arch/x86/mm/pgtable.c,278,pgd_prepopulate_user_pmd,warn,we never enter this loop,dead_code,arch
+linux74_defconfig,arch/x86/mm/pgtable.c,568,__native_set_fixmap,warn,ignoring unreachable code.,dead_code,arch
+linux74_defconfig,arch/x86/mm/pgtable.c,783,pte_mkwrite,warn,bitwise AND condition is false here,logic_other,arch
+linux74_defconfig,arch/x86/mm/pgtable.c,793,pmd_mkwrite,warn,bitwise AND condition is false here,logic_other,arch
+linux74_defconfig,mm/swapfile.c,2009,__swap_cluster_free_entries,warn,unused return: old_tb = __swap_table_get(),logic_other,mm
+linux74_defconfig,fs/iomap/direct-io.c,76,iomap_dio_submit_bio,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/iomap/internal.h,15,iomap_max_bio_size,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/iomap/direct-io.c,996,__iomap_dio_read_simple,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/iomap/ioend.c,109,iomap_ioend_writeback_submit,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,include/linux/iomap.h,512,iomap_ioend_flags,warn,bitwise AND condition is false here,logic_other,include
+linux74_defconfig,fs/iomap/bio.c,45,iomap_bio_submit_read_endio,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/iomap/bio.c,138,iomap_bio_read_folio_range_sync,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,arch/x86/mm/pat/set_memory.c,2168,change_page_attr_set_clr,warn,ignoring unreachable code.,dead_code,arch
+linux74_defconfig,arch/x86/mm/pat/set_memory.c,2167,change_page_attr_set_clr,warn,unused return: ret = __change_page_attr_set_clr(),logic_other,arch
+linux74_defconfig,arch/x86/mm/pat/set_memory.c,2787,kernel_map_pages_in_pgd,warn,bitwise AND condition is false here,logic_other,arch
+linux74_defconfig,include/linux/nodemask.h,261,__first_node,warn,unused return: __UNIQUE_ID_y__60 = find_first_bit(),logic_other,include
+linux74_defconfig,include/linux/nodemask.h,267,__next_node,warn,unused return: __UNIQUE_ID_y__63 = find_next_bit(),logic_other,include
+linux74_defconfig,include/linux/nodemask.h,261,__first_node,warn,unused return: __UNIQUE_ID_y__40 = find_first_bit(),logic_other,include
+linux74_defconfig,include/linux/nodemask.h,267,__next_node,warn,unused return: __UNIQUE_ID_y__43 = find_next_bit(),logic_other,include
+linux74_defconfig,kernel/rcu/tree.c,2240,rcu_gp_cleanup,error,buffer overflow '__per_cpu_offset' 64 <= s32max,bounds,kernel
+linux74_defconfig,kernel/rcu/tree.c,2798,force_qs_rnp,error,buffer overflow '__per_cpu_offset' 64 <= s32max,bounds,kernel
+linux74_defconfig,kernel/rcu/tree_exp.h,255,rcu_report_exp_cpu_mult,error,buffer overflow '__per_cpu_offset' 64 <= s32max,bounds,kernel
+linux74_defconfig,kernel/rcu/tree_exp.h,372,__sync_rcu_exp_select_node_cpus,error,buffer overflow '__per_cpu_offset' 64 <= s32max,bounds,kernel
+linux74_defconfig,kernel/rcu/tree_exp.h,407,__sync_rcu_exp_select_node_cpus,error,buffer overflow '__per_cpu_offset' 64 <= 2147483646,bounds,kernel
+linux74_defconfig,kernel/rcu/tree_exp.h,738,rcu_exp_need_qs,warn,unused return: __kcsan_scoped_1427_dummy_p = kcsan_begin_scoped_access(),logic_other,kernel
+linux74_defconfig,kernel/rcu/tree_exp.h,766,rcu_exp_handler,warn,unused return: __kcsan_scoped_1431_dummy_p = kcsan_begin_scoped_access(),logic_other,kernel
+linux74_defconfig,kernel/rcu/tree_plugin.h,225,rcu_preempt_ctxt_queue,error,we previously assumed 'rnp->exp_tasks' could be null (see line 164),null_deref,kernel
+linux74_defconfig,kernel/rcu/tree_plugin.h,236,rcu_preempt_ctxt_queue,error,we previously assumed 'rnp->gp_tasks' could be null (see line 163),null_deref,kernel
+linux74_defconfig,kernel/rcu/tree_plugin.h,276,rcu_preempt_ctxt_queue,warn,unused return: __kcsan_scoped_1470_dummy_p = kcsan_begin_scoped_access(),logic_other,kernel
+linux74_defconfig,mm/hugetlb.c,3279,hugetlb_folio_init_vmemmap,warn,unused return: ret = folio_ref_freeze(),logic_other,mm
+linux74_defconfig,mm/hugetlb.c,4337,hugetlb_add_param,error,buffer overflow 'hstate_cmdline_buf' 2048 <= s32max,bounds,mm
+linux74_defconfig,arch/x86/platform/efi/quirks.c,807,efi_crash_gracefully_on_page_fault,warn,ignoring unreachable code.,dead_code,arch
+linux74_defconfig,kernel/dma/direct.c,382,dma_direct_free,warn,unused return: page_order = get_order(),logic_other,kernel
+linux74_defconfig,fs/proc/task_mmu.c,1796,clear_refs_write,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/proc/task_mmu.c,1902,pagemap_pte_hole,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/proc/task_mmu.c,1974,pte_to_pagemap_entry,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/proc/task_mmu.c,2114,pagemap_hugetlb_range,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/proc/task_mmu.c,2629,pagemap_scan_test_walk,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,mm/mempolicy.c,2913,__mpol_equal,warn,ignoring unreachable code.,dead_code,mm
+linux74_defconfig,kernel/dma/swiotlb.c,1501,mem_used,warn,inconsistent indenting,logic_other,kernel
+linux74_defconfig,arch/x86/include/asm/unwind_user.h,13,unwind_user_word_size,warn,bitwise AND condition is false here,logic_other,arch
+linux74_defconfig,fs/proc/array.c,570,do_task_stat,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/proc/array.c,496,do_task_stat,warn,unused return: vsize = task_vsize(),logic_other,fs
+linux74_defconfig,fs/proc/array.c,521,do_task_stat,warn,unused return: tty_pgrp = pid_nr_ns(),logic_other,fs
+linux74_defconfig,fs/proc/array.c,523,do_task_stat,warn,unused return: tty_nr = new_encode_dev(),logic_other,fs
+linux74_defconfig,fs/proc/array.c,536,do_task_stat,warn,unused return: sid = task_session_nr_ns(),logic_other,fs
+linux74_defconfig,fs/proc/array.c,537,do_task_stat,warn,unused return: ppid = task_ppid_nr_ns(),logic_other,fs
+linux74_defconfig,fs/proc/array.c,538,do_task_stat,warn,unused return: pgid = task_pgrp_nr_ns(),logic_other,fs
+linux74_defconfig,mm/migrate.c,842,folio_migrate_flags,warn,bitwise AND condition is false here,logic_other,mm
+linux74_defconfig,mm/migrate.c,993,__buffer_migrate_folio,warn,unused return: migrating = test_and_set_bit_lock(),logic_other,mm
+linux74_defconfig,mm/migrate.c,2616,do_pages_stat,warn,sizeof(void),logic_other,mm
+linux74_defconfig,mm/hugetlb_cgroup.c,122,hugetlb_cgroup_init,warn,unused return: ret = page_counter_set_max(),logic_other,mm
+linux74_defconfig,mm/hugetlb_cgroup.c,124,hugetlb_cgroup_init,warn,unused return: ret = page_counter_set_max(),logic_other,mm
+linux74_defconfig,kernel/module/kallsyms.c,60,elf_type,warn,bitwise AND condition is false here,logic_other,kernel
+linux74_defconfig,kernel/module/kallsyms.c,66,elf_type,warn,bitwise AND condition is false here,logic_other,kernel
+linux74_defconfig,mm/numa_memblks.c,109,numa_set_distance,error,we previously assumed 'numa_distance' could be null (see line 92),null_deref,mm
+linux74_defconfig,mm/numa_memblks.c,164,numa_remove_memblk_from,error,buffer overflow 'mi->blk' 128 <= s32max,bounds,mm
+linux74_defconfig,ipc/namespace.c,143,free_ipcs,error,double free of 'ns' (line 143),logic_other,ipc
+linux74_defconfig,fs/proc/proc_sysctl.c,1253,get_links,warn,unused return: link = find_entry(),logic_other,fs
+linux74_defconfig,fs/kernfs/mount.c,149,__kernfs_fh_to_dentry,warn,unused return: inode = kernfs_get_inode(),logic_other,fs
+linux74_defconfig,fs/kernfs/mount.c,258,kernfs_node_dentry,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/kernfs/mount.c,256,kernfs_node_dentry,warn,unused return: knparent = find_next_ancestor(),logic_other,fs
+linux74_defconfig,kernel/futex/core.c,262,futex_private_hash,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/futex/core.c,278,futex_hash,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/futex/core.c,1549,futex_cleanup_end,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/futex/core.c,1870,futex_hash_allocate,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/futex/core.c,2010,futex_hash_allocate_default,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/futex/syscalls.c,66,futex_get_robust_list_common,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,fs/kernfs/dir.c,786,kernfs_find_and_get_node_by_id,warn,unused return: gen = kernfs_id_gen(),logic_other,fs
+linux74_defconfig,fs/proc/vmcore.c,1745,vmcore_init,warn,missing error code? 'rc',logic_other,fs
+linux74_defconfig,kernel/time/hrtimer.c,372,ktime_add_safe,warn,signed overflow undefined. 'lhs + rhs < lhs',logic_other,kernel
+linux74_defconfig,kernel/time/hrtimer.c,372,ktime_add_safe,warn,signed overflow undefined. 'lhs + rhs < rhs',logic_other,kernel
+linux74_defconfig,kernel/time/hrtimer.c,992,clock_was_set,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,fs/kernfs/symlink.c,50,kernfs_create_link,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,kernel/futex/waitwake.c,203,futex_wake,warn,missing error code? 'ret',logic_other,kernel
+linux74_defconfig,kernel/time/timekeeping.c,1736,do_settimeofday64,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/time/timekeeping.c,1807,timekeeping_inject_offset,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/time/timekeeping.c,1804,timekeeping_inject_offset,warn,unused return: ret = __timekeeping_inject_offset(),logic_other,kernel
+linux74_defconfig,kernel/time/timekeeping.c,1887,change_clocksource,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,security/keys/key.c,393,key_payload_reserve,warn,signed overflow undefined. 'key->user->qnbytes + delta < key->user->qnbytes',logic_other,security
+linux74_defconfig,kernel/time/clocksource.c,472,watchdog_check_freq,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/time/clocksource.c,467,watchdog_check_freq,warn,unused return: wd_ts0 = (struct clocksource)->read(),logic_other,kernel
+linux74_defconfig,kernel/time/clocksource.c,468,watchdog_check_freq,warn,unused return: cs_ts = (struct clocksource)->read(),logic_other,kernel
+linux74_defconfig,kernel/time/clocksource.c,469,watchdog_check_freq,warn,unused return: wd_ts1 = (struct clocksource)->read(),logic_other,kernel
+linux74_defconfig,fs/netfs/buffered_read.c,339,netfs_read_to_pagecache,error,we previously assumed 'rreq->cache_resources.ops' could be null (see line 363),null_deref,fs
+linux74_defconfig,kernel/time/alarmtimer.c,112,alarmtimer_rtc_add_device,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/time/alarmtimer.c,194,alarmtimer_fired,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/time/alarmtimer.c,232,alarmtimer_suspend,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/time/alarmtimer.c,385,alarm_try_to_cancel,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/time/posix-timers.c,456,posix_timer_unhash_and_free,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/time/posix-timers.c,511,do_timer_create,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/time/posix-timers.c,568,do_timer_create,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/time/posix-timers.c,794,__do_sys_timer_getoverrun,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,security/keys/proc.c,211,proc_keys_show,error,format string overflow. buf_size: 16 length: 22,bounds,security
+linux74_defconfig,security/keys/proc.c,213,proc_keys_show,error,format string overflow. buf_size: 16 length: 22,bounds,security
+linux74_defconfig,security/keys/proc.c,215,proc_keys_show,error,format string overflow. buf_size: 16 length: 22,bounds,security
+linux74_defconfig,security/keys/proc.c,217,proc_keys_show,error,format string overflow. buf_size: 16 length: 22,bounds,security
+linux74_defconfig,kernel/time/tick-broadcast.c,191,tick_install_broadcast_device,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,fs/netfs/misc.c,141,netfs_dirty_folio,warn,unused return: cookie = netfs_i_cookie(),logic_other,fs
+linux74_defconfig,kernel/time/timer_migration.c,1522,tmigr_clear_cpu_available,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/time/timer_migration.c,1518,tmigr_clear_cpu_available,warn,unused return: firstexp = __tmigr_cpu_deactivate(),logic_other,kernel
+linux74_defconfig,kernel/time/timer_migration.c,1930,tmigr_setup_groups,error,we previously assumed 'start' could be null (see line 1814),null_deref,kernel
+linux74_defconfig,security/security.c,1385,security_inode_init_security,error,we previously assumed 'initxattrs' could be null (see line 1359),null_deref,security
+linux74_defconfig,fs/netfs/read_retry.c,228,netfs_retry_read_subrequests,error,we previously assumed 'rreq->netfs_ops->prepare_read' could be null (see line 145),null_deref,fs
+linux74_defconfig,fs/netfs/read_retry.c,225,netfs_retry_read_subrequests,warn,unused return: part = netfs_limit_iter(),logic_other,fs
+linux74_defconfig,kernel/kexec_core.c,1279,crash_cma_ranges_show,warn,we never enter this loop,dead_code,kernel
+linux74_defconfig,kernel/crash_core.c,310,crash_exclude_core_ranges,warn,we never enter this loop,dead_code,kernel
+linux74_defconfig,kernel/cgroup/cgroup.c,5560,__cgroup_procs_write,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/cgroup/cgroup.c,5557,__cgroup_procs_write,warn,unused return: ret = cgroup_attach_permissions(),logic_other,kernel
+linux74_defconfig,kernel/cgroup/cgroup.c,7389,cgroup_disable,warn,we never enter this loop,dead_code,kernel
+linux74_defconfig,fs/ext4/extents.c,3966,ext4_convert_unwritten_extents_endio,warn,unused return: ee_len = ext4_ext_get_actual_len(),logic_other,fs
+linux74_defconfig,fs/ext4/extents.c,3997,convert_initialized_extent,warn,unused return: ee_len = ext4_ext_get_actual_len(),logic_other,fs
+linux74_defconfig,security/selinux/selinuxfs.c,489,sel_make_policy_nodes,warn,unused return: ret = PTR_ERR(),logic_other,security
+linux74_defconfig,security/selinux/selinuxfs.c,496,sel_make_policy_nodes,warn,unused return: ret = PTR_ERR(),logic_other,security
+linux74_defconfig,kernel/cgroup/misc.c,71,valid_type,warn,always true condition '(type >= 0) => (0-u32max >= 0)',logic_other,kernel
+linux74_defconfig,kernel/cgroup/misc.c,71,valid_type,warn,unsigned 'type' is never less than zero.,logic_other,kernel
+linux74_defconfig,kernel/cgroup/misc.c,222,misc_cg_max_show,warn,we never enter this loop,dead_code,kernel
+linux74_defconfig,kernel/cgroup/misc.c,269,misc_cg_max_write,warn,we never enter this loop,dead_code,kernel
+linux74_defconfig,kernel/cgroup/misc.c,311,misc_cg_current_show,warn,we never enter this loop,dead_code,kernel
+linux74_defconfig,kernel/cgroup/misc.c,334,misc_cg_peak_show,warn,we never enter this loop,dead_code,kernel
+linux74_defconfig,kernel/cgroup/misc.c,358,misc_cg_capacity_show,warn,we never enter this loop,dead_code,kernel
+linux74_defconfig,kernel/cgroup/misc.c,373,__misc_events_show,warn,we never enter this loop,dead_code,kernel
+linux74_defconfig,kernel/cgroup/misc.c,453,misc_cg_alloc,warn,we never enter this loop,dead_code,kernel
+linux74_defconfig,kernel/cgroup/misc.c,453,misc_cg_alloc,warn,unsigned 'i' is never less than zero.,logic_other,kernel
+linux74_defconfig,fs/ext4/extents_status.c,879,__es_insert_extent,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,security/selinux/netnode.c,118,sel_netnode_find,warn,ignoring unreachable code.,dead_code,security
+linux74_defconfig,security/selinux/netnode.c,159,sel_netnode_insert,warn,ignoring unreachable code.,dead_code,security
+linux74_defconfig,security/selinux/netnode.c,224,sel_netnode_sid_slow,warn,ignoring unreachable code.,dead_code,security
+linux74_defconfig,block/bio.c,65,biovec_slab,warn,ignoring unreachable code.,dead_code,block
+linux74_defconfig,security/selinux/ss/ebitmap.c,205,ebitmap_netlbl_import,warn,ignoring unreachable code.,dead_code,security
+linux74_defconfig,block/blk-sysfs.c,172,queue_async_depth_store,warn,ignoring unreachable code.,dead_code,block
+linux74_defconfig,block/blk-sysfs.c,162,queue_async_depth_store,warn,unused return: memflags = blk_mq_freeze_queue(),logic_other,block
+linux74_defconfig,security/selinux/ss/services.c,288,constraint_expr_eval,error,buffer overflow 's' 5 <= s32max,bounds,security
+linux74_defconfig,security/selinux/ss/services.c,293,constraint_expr_eval,error,buffer overflow 's' 5 <= s32max,bounds,security
+linux74_defconfig,security/selinux/ss/services.c,374,constraint_expr_eval,warn,ignoring unreachable code.,dead_code,security
+linux74_defconfig,security/selinux/ss/services.c,379,constraint_expr_eval,warn,ignoring unreachable code.,dead_code,security
+linux74_defconfig,security/selinux/ss/services.c,391,constraint_expr_eval,warn,ignoring unreachable code.,dead_code,security
+linux74_defconfig,security/selinux/ss/services.c,404,constraint_expr_eval,warn,ignoring unreachable code.,dead_code,security
+linux74_defconfig,security/selinux/ss/services.c,415,constraint_expr_eval,warn,ignoring unreachable code.,dead_code,security
+linux74_defconfig,security/selinux/ss/services.c,427,constraint_expr_eval,warn,ignoring unreachable code.,dead_code,security
+linux74_defconfig,security/selinux/ss/services.c,432,constraint_expr_eval,warn,ignoring unreachable code.,dead_code,security
+linux74_defconfig,block/blk-mq-tag.c,224,blk_mq_get_tag,warn,unused return: ws = bt_wait_ptr(),logic_other,block
+linux74_defconfig,security/selinux/ss/conditional.c,52,cond_evaluate_expr,error,buffer overflow 's' 10 <= s32max,bounds,security
+linux74_defconfig,security/selinux/ss/conditional.c,58,cond_evaluate_expr,error,buffer overflow 's' 10 <= s32max,bounds,security
+linux74_defconfig,security/selinux/ss/conditional.c,64,cond_evaluate_expr,error,buffer overflow 's' 10 <= s32max,bounds,security
+linux74_defconfig,security/selinux/ss/conditional.c,70,cond_evaluate_expr,error,buffer overflow 's' 10 <= s32max,bounds,security
+linux74_defconfig,security/selinux/ss/conditional.c,76,cond_evaluate_expr,error,buffer overflow 's' 10 <= s32max,bounds,security
+linux74_defconfig,kernel/kprobes.c,720,optprobe_finalize_generation,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/kprobes.c,1803,register_aggr_kprobe,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/kprobes.c,2119,__register_kprobe,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/kprobes.c,2346,unregister_kprobes,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/kprobes.c,891,flush_unoptimizing_kprobes,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,block/ioprio.c,101,__do_sys_ioprio_set,warn,inconsistent indenting,logic_other,block
+linux74_defconfig,block/ioprio.c,213,__do_sys_ioprio_get,warn,inconsistent indenting,logic_other,block
+linux74_defconfig,fs/ext4/inode.c,3731,ext4_set_iomap,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/ext4/inode.c,3756,ext4_set_iomap,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/ext4/inode.c,3761,ext4_set_iomap,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/ext4/inode.c,3965,ext4_iomap_alloc,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/ext4/inode.c,4053,ext4_iomap_begin,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,kernel/seccomp.c,1379,__seccomp_filter,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/seccomp.c,1415,__seccomp_permit_syscall,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,fs/hugetlbfs/inode.c,136,hugetlbfs_file_mmap,warn,signed overflow undefined. 'vma_len + (vma->vm_pgoff << 12) < vma_len',logic_other,fs
+linux74_defconfig,fs/ext4/ioctl.c,764,ext4_ioctl_setproject,warn,unused return: raw_inode = ext4_raw_inode(),logic_other,fs
+linux74_defconfig,kernel/delayacct.c,182,delayacct_add_tsk,warn,signed overflow undefined. 'd->cpu_delay_total + t2 < d->cpu_delay_total',logic_other,kernel
+linux74_defconfig,kernel/delayacct.c,186,delayacct_add_tsk,warn,signed overflow undefined. 'd->cpu_run_virtual_total + t3 < d->cpu_run_virtual_total',logic_other,kernel
+linux74_defconfig,block/bsg.c,137,bsg_ioctl,warn,unused return: __UNIQUE_ID_x__584 = clock_t_to_jiffies(),logic_other,block
+linux74_defconfig,io_uring/kbuf.c,487,io_destroy_buffers,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,io_uring/kbuf.c,497,io_destroy_bl,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,io_uring/kbuf.c,744,io_unregister_pbuf_ring,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,kernel/trace/ring_buffer.c,921,rb_wake_up_waiters,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/trace/ring_buffer.c,6985,ring_buffer_poll_remote,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/trace/ring_buffer.c,6982,ring_buffer_poll_remote,warn,unused return: wakeup = rb_num_of_entries(),logic_other,kernel
+linux74_defconfig,fs/ext4/mballoc.c,3084,ext4_mb_regular_allocator,warn,unused return: lost = atomic_inc_return(),logic_other,fs
+linux74_defconfig,fs/ext4/mballoc.c,4452,ext4_mb_pa_adjust_overlap,warn,unused return: iter = rb_prev(),logic_other,fs
+linux74_defconfig,fs/ext4/mballoc.c,4472,ext4_mb_pa_adjust_overlap,warn,unused return: iter = rb_next(),logic_other,fs
+linux74_defconfig,fs/ext4/mballoc.c,4951,ext4_mb_use_preallocated,warn,unused return: iter = rb_prev(),logic_other,fs
+linux74_defconfig,io_uring/tctx.c,59,io_uring_free_tctx,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,fs/ext4/mmp.c,72,write_mmp_block,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,block/blk-iocost.c,2402,ioc_timer_fn,warn,unused return: __UNIQUE_ID_v__915 = div64_u64(),logic_other,block
+linux74_defconfig,kernel/trace/trace.c,462,rm_trace_export,error,we previously assumed '*p' could be null (see line 455),null_deref,kernel
+linux74_defconfig,kernel/trace/trace.c,4713,tracing_set_trace_read,warn,unused return: r = sprintf(),logic_other,kernel
+linux74_defconfig,kernel/trace/trace.c,5329,tracing_release_pipe,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/trace/trace.c,6476,tracing_mark_open,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,io_uring/wait.c,107,io_cqring_min_timer_wakeup,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,fs/ext4/namei.c,2978,ext4_empty_dir,error,we previously assumed 'bh' could be null (see line 2971),null_deref,fs
+linux74_defconfig,fs/fat/misc.c,326,fat_truncate_time,warn,unused return: ts = current_time(),logic_other,fs
+linux74_defconfig,kernel/trace/trace_events.c,1704,s_next,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/trace/trace_eprobe.c,904,__trace_eprobe_create,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/trace/trace_eprobe.c,901,__trace_eprobe_create,warn,unused return: ep = alloc_event_probe(),logic_other,kernel
+linux74_defconfig,io_uring/zcrx.c,500,io_zcrx_append_area,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,io_uring/zcrx.c,643,io_close_queue,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,io_uring/zcrx.c,758,zcrx_unregister_user,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,io_uring/zcrx.c,871,import_zcrx,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,io_uring/zcrx.c,1050,io_register_zcrx,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,io_uring/zcrx.c,1123,io_terminate_zcrx,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,io_uring/zcrx.c,1122,io_terminate_zcrx,warn,unused return: ifq = xa_find(),logic_other,io_uring
+linux74_defconfig,io_uring/zcrx.c,1543,zcrx_flush_rq,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,kernel/trace/trace_kprobe.c,131,trace_kprobe_module_exist,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,io_uring/napi.c,61,__io_napi_add_id,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,io_uring/napi.c,230,io_napi_blocking_busy_loop,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,io_uring/napi.c,225,io_napi_blocking_busy_loop,warn,unused return: is_stale = __io_napi_do_busy_loop(),logic_other,io_uring
+linux74_defconfig,io_uring/napi.c,400,io_napi_sqpoll_busy_poll,warn,ignoring unreachable code.,dead_code,io_uring
+linux74_defconfig,io_uring/napi.c,397,io_napi_sqpoll_busy_poll,warn,unused return: is_stale = __io_napi_do_busy_loop(),logic_other,io_uring
+linux74_defconfig,kernel/static_call_inline.c,334,__static_call_mod_text_reserved,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,lib/decompress_bunzip2.c,270,get_next_block,error,buffer overflow 'length' 258 <= s32max,bounds,lib
+linux74_defconfig,fs/nfs/inode.c,2071,nfs_ooo_merge,error,testing array offset 'cnt' after use.,bounds,fs
+linux74_defconfig,lib/kobject_uevent.c,454,zap_modalias_env,error,buffer overflow 'env->envp' 64 <= s32max,bounds,lib
+linux74_defconfig,lib/kobject_uevent.c,455,zap_modalias_env,error,buffer overflow 'env->envp' 64 <= s32max,bounds,lib
+linux74_defconfig,lib/kobject_uevent.c,458,zap_modalias_env,error,buffer overflow 'env->envp' 64 <= 2147483646,bounds,lib
+linux74_defconfig,lib/radix-tree.c,1126,set_iter_tags,warn,unsigned 'tag_long' is never less than zero.,logic_other,lib
+linux74_defconfig,kernel/events/core.c,357,event_function_call,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/events/core.c,4126,visit_groups_merge,error,we previously assumed '*evt' could be null (see line 4127),null_deref,kernel
+linux74_defconfig,kernel/events/core.c,5573,attach_global_ctx_data,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/events/core.c,6042,perf_event_release_kernel,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/events/core.c,7612,perf_mmap,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/events/core.c,8082,perf_sample_ustack_size,warn,signed overflow undefined. 'header_size + stack_size < header_size',logic_other,kernel
+linux74_defconfig,kernel/events/core.c,9328,perf_event_exec,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/events/core.c,9530,perf_event_alloc_task_data,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/events/core.c,13158,perf_pmu_register,warn,unused return: _pmu = __must_check_fn(),logic_other,kernel
+linux74_defconfig,kernel/events/core.c,13184,__pmu_detach_event,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/events/core.c,13273,perf_pmu_unregister,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/events/core.c,13428,perf_init_event,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/events/core.c,13427,perf_init_event,warn,unused return: pmu = idr_find(),logic_other,kernel
+linux74_defconfig,kernel/events/core.c,13807,perf_event_alloc,info,'__ptr' is not actually initialized (unreached code).,uninitialized,kernel
+linux74_defconfig,kernel/events/core.c,13807,perf_event_alloc,info,'__val' is not actually initialized (unreached code).,uninitialized,kernel
+linux74_defconfig,kernel/events/core.c,13807,perf_event_alloc,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,fs/nfs/write.c,1007,nfs_scan_commit,warn,potential negative subtraction from max 'max - ret',logic_other,fs
+linux74_defconfig,kernel/events/hw_breakpoint.c,246,bp_slots_histogram_add,error,buffer overflow 'hist->count' 4 <= s32max,bounds,kernel
+linux74_defconfig,kernel/jump_label.c,653,__jump_label_mod_text_reserved,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/jump_label.c,741,jump_label_add_module,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,kernel/rseq.c,298,rseq_slowpath_update_usr,warn,ignoring unreachable code.,dead_code,kernel
+linux74_defconfig,drivers/pci/pci-driver.c,216,pci_match_device,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,sound/core/sound.c,161,snd_open,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,drivers/pci/irq.c,102,pci_swizzle_interrupt_pin,warn,signedness bug returning '(-2)',logic_other,drivers
+linux74_defconfig,sound/core/init.c,300,snd_card_init,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/init.c,433,snd_disconnect_release,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/init.c,510,snd_card_disconnect,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/init.c,520,snd_card_disconnect,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/init.c,924,snd_card_register,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/init.c,1070,snd_component_add,error,we previously assumed 'card->components' could be null (see line 1041),null_deref,sound
+linux74_defconfig,sound/core/init.c,1132,snd_card_file_remove,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/init.c,1141,snd_card_file_remove,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,lib/rhashtable.c,730,__rhashtable_next_in_table,warn,ignoring unreachable code.,dead_code,lib
+linux74_defconfig,sound/core/control.c,87,snd_ctl_open,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/control.c,188,snd_ctl_notify,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/control.c,504,__snd_ctl_add_replace,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/control.c,526,snd_ctl_add_replace,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/control.c,524,snd_ctl_add_replace,warn,unused return: err = __snd_ctl_add_replace(),logic_other,sound
+linux74_defconfig,sound/core/control.c,898,snd_ctl_card_info,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/control.c,2078,snd_ctl_ioctl,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/control.c,2086,snd_ctl_ioctl,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/control.c,2094,snd_ctl_ioctl,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/control.c,2077,snd_ctl_ioctl,warn,unused return: err = snd_ctl_tlv_ioctl(),logic_other,sound
+linux74_defconfig,sound/core/control.c,2085,snd_ctl_ioctl,warn,unused return: err = snd_ctl_tlv_ioctl(),logic_other,sound
+linux74_defconfig,sound/core/control.c,2093,snd_ctl_ioctl,warn,unused return: err = snd_ctl_tlv_ioctl(),logic_other,sound
+linux74_defconfig,sound/core/misc.c,173,snd_fasync_free,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,lib/bitmap-str.c,481,bitmap_parse,warn,signed overflow undefined. '(((nmaskbits + ((4 * 8)) - 1) / ((4 * 8))) - chunks) * 32 < nmaskbits',logic_other,lib
+linux74_defconfig,sound/core/info.c,487,snd_info_card_create,error,format string overflow. buf_size: 8 length: 16,bounds,sound
+linux74_defconfig,lib/string_helpers.c,126,string_get_size,error,buffer overflow 'tmp' 12 <= s32max,bounds,lib
+linux74_defconfig,drivers/pci/setup-bus.c,134,pci_dev_res_restore,warn,unused return: res_name = pci_resource_name(),logic_other,drivers
+linux74_defconfig,drivers/pci/setup-bus.c,397,reset_resource,warn,unused return: res_name = pci_resource_name(),logic_other,drivers
+linux74_defconfig,lib/hexdump.c,51,hex_to_bin,warn,shift has higher precedence than mask '(ch - 48 + 1)' & '((ch - 57 - 1) & (48 - 1 - ch)) >> 8',logic_other,lib
+linux74_defconfig,lib/hexdump.c,52,hex_to_bin,warn,shift has higher precedence than mask '(cu - 65 + 11)' & '((cu - 70 - 1) & (65 - 1 - cu)) >> 8',logic_other,lib
+linux74_defconfig,sound/core/vmaster.c,116,master_init,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/hwdep.c,158,snd_hwdep_release,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/hwdep.c,154,snd_hwdep_release,warn,unused return: err = (struct snd_hwdep_ops)->release(),logic_other,sound
+linux74_defconfig,sound/core/hwdep.c,293,snd_hwdep_control_ioctl,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/hwdep.c,305,snd_hwdep_control_ioctl,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,drivers/pci/msi/msi.c,903,__pci_restore_msix_state,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,fs/nfs/nfs4proc.c,1416,nfs4_opendata_alloc,error,we previously assumed 'c' could be null (see line 1384),null_deref,fs
+linux74_defconfig,sound/core/timer.c,543,snd_timer_close,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/timer.c,1101,snd_timer_free,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/timer.c,1360,snd_timer_proc_read,error,we previously assumed 'timer->card' could be null (see line 1353),null_deref,sound
+linux74_defconfig,sound/core/timer.c,1375,snd_timer_proc_read,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/timer.c,1374,snd_timer_proc_read,warn,unused return: resolution = snd_timer_hw_resolution(),logic_other,sound
+linux74_defconfig,sound/core/timer.c,1485,snd_timer_user_ccallback,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/timer.c,1616,snd_timer_user_release,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/timer.c,1733,snd_timer_user_next_device,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/timer.c,1764,snd_timer_user_ginfo,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/timer.c,1830,snd_timer_user_gstatus,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/timer.c,1904,snd_timer_user_info,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/timer.c,1976,snd_timer_user_params,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/timer.c,2030,snd_timer_user_status32,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/timer.c,2052,snd_timer_user_status64,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,drivers/pci/pcie/bwctrl.c,153,pcie_set_target_speed,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/pci/pcie/bwctrl.c,143,pcie_set_target_speed,warn,unused return: ret = pcie_bwctrl_change_speed(),logic_other,drivers
+linux74_defconfig,drivers/pci/pcie/bwctrl.c,259,pcie_bwnotif_probe,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,sound/core/hrtimer.c,47,snd_hrtimer_callback,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/hrtimer.c,86,snd_hrtimer_close,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm.c,96,snd_pcm_control_ioctl,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm.c,1104,snd_pcm_dev_disconnect,warn,unused return: __UNIQUE_ID_guard_528 = class_mutex_constructor(),logic_other,sound
+linux74_defconfig,lib/crypto/sha256.c,126,sha256_block_generic,error,buffer overflow 'sha256_K' 64 <= 64,bounds,lib
+linux74_defconfig,lib/crypto/sha256.c,126,sha256_block_generic,error,buffer overflow 'W' 64 <= 64,bounds,lib
+linux74_defconfig,lib/crypto/sha256.c,127,sha256_block_generic,error,buffer overflow 'sha256_K' 64 <= 65,bounds,lib
+linux74_defconfig,lib/crypto/sha256.c,127,sha256_block_generic,error,buffer overflow 'W' 64 <= 65,bounds,lib
+linux74_defconfig,lib/crypto/sha256.c,128,sha256_block_generic,error,buffer overflow 'sha256_K' 64 <= 66,bounds,lib
+linux74_defconfig,lib/crypto/sha256.c,128,sha256_block_generic,error,buffer overflow 'W' 64 <= 66,bounds,lib
+linux74_defconfig,lib/crypto/sha256.c,129,sha256_block_generic,error,buffer overflow 'sha256_K' 64 <= 67,bounds,lib
+linux74_defconfig,lib/crypto/sha256.c,129,sha256_block_generic,error,buffer overflow 'W' 64 <= 67,bounds,lib
+linux74_defconfig,lib/crypto/sha256.c,130,sha256_block_generic,error,buffer overflow 'sha256_K' 64 <= 68,bounds,lib
+linux74_defconfig,lib/crypto/sha256.c,130,sha256_block_generic,error,buffer overflow 'W' 64 <= 68,bounds,lib
+linux74_defconfig,lib/crypto/sha256.c,131,sha256_block_generic,error,buffer overflow 'sha256_K' 64 <= 69,bounds,lib
+linux74_defconfig,lib/crypto/sha256.c,131,sha256_block_generic,error,buffer overflow 'W' 64 <= 69,bounds,lib
+linux74_defconfig,lib/crypto/sha256.c,132,sha256_block_generic,error,buffer overflow 'sha256_K' 64 <= 70,bounds,lib
+linux74_defconfig,lib/crypto/sha256.c,132,sha256_block_generic,error,buffer overflow 'W' 64 <= 70,bounds,lib
+linux74_defconfig,drivers/pci/proc.c,516,pci_proc_init,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,lib/crypto/sha512.c,100,sha512_block_generic,error,buffer overflow 'sha512_K' 80 <= 80,bounds,lib
+linux74_defconfig,lib/crypto/sha512.c,100,sha512_block_generic,error,buffer overflow 'W' 16 <= 16,bounds,lib
+linux74_defconfig,lib/crypto/sha512.c,102,sha512_block_generic,error,buffer overflow 'sha512_K' 80 <= 81,bounds,lib
+linux74_defconfig,lib/crypto/sha512.c,102,sha512_block_generic,error,buffer overflow 'W' 16 <= 17,bounds,lib
+linux74_defconfig,lib/crypto/sha512.c,104,sha512_block_generic,error,buffer overflow 'sha512_K' 80 <= 82,bounds,lib
+linux74_defconfig,lib/crypto/sha512.c,104,sha512_block_generic,error,buffer overflow 'W' 16 <= 18,bounds,lib
+linux74_defconfig,lib/crypto/sha512.c,106,sha512_block_generic,error,buffer overflow 'sha512_K' 80 <= 83,bounds,lib
+linux74_defconfig,lib/crypto/sha512.c,106,sha512_block_generic,error,buffer overflow 'W' 16 <= 19,bounds,lib
+linux74_defconfig,lib/crypto/sha512.c,108,sha512_block_generic,error,buffer overflow 'sha512_K' 80 <= 84,bounds,lib
+linux74_defconfig,lib/crypto/sha512.c,108,sha512_block_generic,error,buffer overflow 'W' 16 <= 20,bounds,lib
+linux74_defconfig,lib/crypto/sha512.c,110,sha512_block_generic,error,buffer overflow 'sha512_K' 80 <= 85,bounds,lib
+linux74_defconfig,lib/crypto/sha512.c,110,sha512_block_generic,error,buffer overflow 'W' 16 <= 21,bounds,lib
+linux74_defconfig,lib/crypto/sha512.c,112,sha512_block_generic,error,buffer overflow 'sha512_K' 80 <= 86,bounds,lib
+linux74_defconfig,lib/crypto/sha512.c,112,sha512_block_generic,error,buffer overflow 'W' 16 <= 22,bounds,lib
+linux74_defconfig,fs/nfs/nfs4xdr.c,1198,encode_attrs,error,we previously assumed 'umask' could be null (see line 1107),null_deref,fs
+linux74_defconfig,fs/nfs/nfs4xdr.c,1371,encode_lockt,warn,unused return: p = xdr_encode_hyper(),logic_other,fs
+linux74_defconfig,fs/nfs/nfs4xdr.c,1767,encode_delegattr,warn,unused return: p = xdr_encode_nfstime4(),logic_other,fs
+linux74_defconfig,fs/nfs/nfs4xdr.c,2071,encode_layoutget,warn,unused return: p = xdr_encode_hyper(),logic_other,fs
+linux74_defconfig,fs/nfs/nfs4xdr.c,2136,encode_layoutreturn,warn,unused return: p = xdr_encode_hyper(),logic_other,fs
+linux74_defconfig,fs/nfs/nfs4xdr.c,5171,decode_lock_denied,warn,unused return: p = xdr_inline_decode(),logic_other,fs
+linux74_defconfig,fs/nfs/nfs4xdr.c,5811,decode_exchange_id,warn,unused return: p = xdr_decode_hyper(),logic_other,fs
+linux74_defconfig,sound/core/pcm_native.c,1030,snd_pcm_hw_free,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm_native.c,1054,snd_pcm_sw_params,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm_native.c,1283,snd_pcm_channel_info,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm_native.c,2381,snd_pcm_drop,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm_native.c,2377,snd_pcm_drop,warn,unused return: result = snd_pcm_stop(),logic_other,sound
+linux74_defconfig,sound/core/pcm_native.c,2451,snd_pcm_link,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm_native.c,3079,snd_pcm_release,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm_native.c,3173,snd_pcm_rewind,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm_native.c,3170,snd_pcm_rewind,warn,unused return: ret = rewind_appl_ptr(),logic_other,sound
+linux74_defconfig,sound/core/pcm_native.c,3197,snd_pcm_forward,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm_native.c,3194,snd_pcm_forward,warn,unused return: ret = forward_appl_ptr(),logic_other,sound
+linux74_defconfig,sound/core/pcm_native.c,3217,snd_pcm_delay,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm_native.c,3305,snd_pcm_sync_ptr,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm_native.c,3407,snd_pcm_ioctl_sync_ptr_compat,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm_compat.c,525,snd_pcm_ioctl_sync_ptr_buggy,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/pcm_memory.c,65,do_alloc_pages,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,fs/nfs/nfs4idmap.c,315,nfs_idmap_get_key,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,fs/nfs/nfs4idmap.c,314,nfs_idmap_get_key,warn,unused return: rkey = nfs_idmap_request_key(),logic_other,fs
+linux74_defconfig,fs/nfs/callback_xdr.c,241,decode_layoutrecall_args,warn,unused return: p = xdr_decode_hyper(),logic_other,fs
+linux74_defconfig,fs/nfs/callback_xdr.c,248,decode_layoutrecall_args,warn,unused return: p = xdr_decode_hyper(),logic_other,fs
+linux74_defconfig,fs/nfs/callback_xdr.c,614,encode_attr_change,warn,unused return: p = xdr_encode_hyper(),logic_other,fs
+linux74_defconfig,fs/nfs/callback_xdr.c,627,encode_attr_size,warn,unused return: p = xdr_encode_hyper(),logic_other,fs
+linux74_defconfig,sound/core/seq/seq_clientmgr.c,129,client_use_ptr,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_clientmgr.c,245,seq_create_client1,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_clientmgr.c,259,seq_free_client1,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_clientmgr.c,297,seq_free_client,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_clientmgr.c,342,snd_seq_open,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_clientmgr.c,2294,snd_seq_ioctl,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_clientmgr.c,2292,snd_seq_ioctl,warn,unused return: err = (struct ioctl_handler)->func(),logic_other,sound
+linux74_defconfig,sound/core/seq/seq_compat.c,54,snd_seq_call_port_info_ioctl,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_compat.c,52,snd_seq_call_port_info_ioctl,warn,unused return: err = snd_seq_kernel_client_ctl(),logic_other,sound
+linux74_defconfig,sound/core/seq/seq_clientmgr.c,2358,snd_seq_create_kernel_client,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_clientmgr.c,2710,snd_sequencer_device_init,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_clientmgr.c,2708,snd_sequencer_device_init,warn,unused return: err = snd_register_device(),logic_other,sound
+linux74_defconfig,sound/core/seq/seq_memory.c,504,snd_seq_pool_done,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_queue.c,393,snd_seq_queue_set_owner,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_queue.c,690,snd_seq_info_queues_read,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,drivers/acpi/osl.c,1703,acpi_os_initialize,warn,unused return: rv = acpi_os_map_generic_address(),logic_other,drivers
+linux74_defconfig,sound/core/seq/seq_fifo.c,136,snd_seq_fifo_event_in,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_fifo.c,224,snd_seq_fifo_cell_putback,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_fifo.c,270,snd_seq_fifo_resize,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,drivers/acpi/utils.c,454,acpi_handle_list_equal,warn,sizeof(void),logic_other,drivers
+linux74_defconfig,sound/core/seq/seq_timer.c,75,snd_seq_timer_delete,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_timer.c,164,snd_seq_timer_interrupt,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_timer.c,301,snd_seq_timer_open,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_timer.c,321,snd_seq_timer_close,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_ports.c,301,snd_seq_delete_port,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/core/seq/seq_ports.c,650,snd_seq_port_disconnect,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,drivers/acpi/bus.c,1398,acpi_bus_init,warn,unused return: status = acpi_install_table_handler(),logic_other,drivers
+linux74_defconfig,sound/hda/core/device.c,153,snd_hdac_device_register,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/hda/core/device.c,151,snd_hdac_device_register,warn,unused return: err = hda_widget_sysfs_init(),logic_other,sound
+linux74_defconfig,sound/hda/core/device.c,172,snd_hdac_device_unregister,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/hda/core/controller.c,120,snd_hdac_bus_stop_cmd_io,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/hda/core/controller.c,339,snd_hdac_bus_get_response_rirb,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,drivers/acpi/acpi_processor.c,385,acpi_processor_get_info,error,format string overflow. buf_size: 8 length: 12,bounds,drivers
+linux74_defconfig,sound/hda/common/codec.c,3831,snd_hda_multi_out_analog_prepare,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/hda/common/auto_parser.c,583,hda_get_autocfg_input_label,error,buffer overflow 'cfg->inputs' 18 <= s32max,bounds,sound
+linux74_defconfig,drivers/dma/dmaengine.c,1402,__get_unmap_pool,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,sound/hda/common/controller.c,107,azx_pcm_close,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/hda/common/controller.c,267,azx_pcm_trigger,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/hda/common/controller.c,1133,probe_codec,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,sound/hda/common/controller.c,1130,probe_codec,warn,unused return: err = azx_get_response(),logic_other,sound
+linux74_defconfig,sound/hda/common/hwdep.c,98,snd_hda_create_hwdep,error,format string overflow. buf_size: 16 length: 21,bounds,sound
+linux74_defconfig,sound/hda/controllers/intel.c,758,azx_irq_pending_work,warn,ignoring unreachable code.,dead_code,sound
+linux74_defconfig,fs/nfs/blocklayout/dev.c,228,nfs4_block_decode_volume,warn,unused return: p = xdr_decode_hyper(),logic_other,fs
+linux74_defconfig,fs/nfs/blocklayout/dev.c,399,bl_open_path,warn,unused return: bdev_file = bdev_file_open_by_path(),logic_other,fs
+linux74_defconfig,fs/nfs/blocklayout/extent_tree.c,153,__ext_tree_insert,warn,unused return: be = ext_try_to_merge_left(),logic_other,fs
+linux74_defconfig,fs/nfs/blocklayout/extent_tree.c,160,__ext_tree_insert,warn,unused return: be = ext_try_to_merge_right(),logic_other,fs
+linux74_defconfig,drivers/acpi/acpica/dsmethod.c,345,acpi_ds_begin_method_execution,error,we previously assumed 'obj_desc->method.mutex' could be null (see line 323),null_deref,drivers
+linux74_defconfig,fs/nfs/flexfilelayout/flexfilelayout.c,1626,ff_layout_io_track_ds_error,warn,unused return: err = ff_layout_track_ds_error(),logic_other,fs
+linux74_defconfig,fs/nfs/flexfilelayout/flexfilelayout.c,2756,ff_layout_encode_ff_iostat_head,warn,unused return: p = xdr_encode_hyper(),logic_other,fs
+linux74_defconfig,fs/nfs/flexfilelayout/flexfilelayout.c,2762,ff_layout_encode_ff_iostat_head,warn,unused return: p = xdr_encode_hyper(),logic_other,fs
+linux74_defconfig,fs/nfs/flexfilelayout/flexfilelayout.c,3060,ff_layout_encode_io_latency,warn,unused return: p = xdr_encode_hyper(),logic_other,fs
+linux74_defconfig,drivers/tty/tty_io.c,283,check_tty_count,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/tty_io.c,3014,__do_SAK,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/tty_io.c,3024,__do_SAK,warn,inconsistent indenting,logic_other,drivers
+linux74_defconfig,drivers/tty/tty_io.c,3012,__do_SAK,warn,unused return: session = get_pid(),logic_other,drivers
+linux74_defconfig,drivers/tty/tty_io.c,3466,tty_register_driver,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/tty_io.c,3509,tty_unregister_driver,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/n_tty.c,330,n_tty_packet_mode_flush,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/n_tty.c,753,commit_echoes,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/n_tty.c,750,commit_echoes,warn,unused return: echoed = __process_echoes(),logic_other,drivers
+linux74_defconfig,drivers/tty/n_tty.c,770,process_echoes,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/n_tty.c,767,process_echoes,warn,unused return: echoed = __process_echoes(),logic_other,drivers
+linux74_defconfig,drivers/tty/n_tty.c,1089,isig,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/n_tty.c,2243,n_tty_read,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/n_tty.c,2389,n_tty_write,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/n_tty.c,2388,n_tty_write,warn,unused return: num = (struct tty_operations)->write(),logic_other,drivers
+linux74_defconfig,drivers/tty/n_tty.c,2494,n_tty_ioctl,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/n_tty.c,2491,n_tty_ioctl,warn,unused return: num = inq_canon(),logic_other,drivers
+linux74_defconfig,drivers/tty/n_tty.c,2493,n_tty_ioctl,warn,unused return: num = read_cnt(),logic_other,drivers
+linux74_defconfig,drivers/char/virtio_console.c,1626,handle_control_message,error,we previously assumed 'port' could be null (see line 1592),null_deref,drivers
+linux74_defconfig,drivers/char/virtio_console.c,2084,virtcons_probe,error,we previously assumed 'vdev->config->get' could be null (see line 2050),null_deref,drivers
+linux74_defconfig,fs/ext4/super.c,2819,ext4_check_test_dummy_encryption,warn,unused return: sbi = EXT4_SB(),logic_other,fs
+linux74_defconfig,fs/ext4/super.c,2944,ext4_check_opt_consistency,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/ext4/super.c,2947,ext4_check_opt_consistency,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,fs/ext4/super.c,4185,ext4_register_li_request,error,we previously assumed 'ext4_li_info' could be null (see line 4178),null_deref,fs
+linux74_defconfig,fs/ext4/super.c,4905,ext4_check_feature_compatibility,warn,bitwise AND condition is false here,logic_other,fs
+linux74_defconfig,lib/zlib_deflate/deftree.c,212,tr_static_init,error,buffer overflow 'dist_code' 512 <= 16777471,bounds,lib
+linux74_defconfig,lib/zlib_deflate/deftree.c,328,pqdownheap,error,buffer overflow 's->heap' 573 <= s32max,bounds,lib
+linux74_defconfig,lib/zlib_deflate/deftree.c,404,gen_bitlen,error,buffer overflow 's->bl_count' 16 <= s32max,bounds,lib
+linux74_defconfig,lib/zlib_deflate/deftree.c,935,zlib_tr_tally,error,buffer overflow 'dist_code' 512 <= 33554687,bounds,lib
+linux74_defconfig,lib/zlib_deflate/deftree.c,992,compress_block,error,buffer overflow 'dist_code' 512 <= 767,bounds,lib
+linux74_defconfig,drivers/acpi/acpica/nsnames.c,234,acpi_ns_build_normalized_path,error,we previously assumed 'full_path' could be null (see line 217),null_deref,drivers
+linux74_defconfig,drivers/acpi/acpica/nsrepair.c,266,acpi_ns_simple_repair,error,we previously assumed 'return_object' could be null (see line 140),null_deref,drivers
+linux74_defconfig,fs/lockd/svclock.c,453,nlmsvc_lock,warn,unused return: inode = nlmsvc_file_inode(),logic_other,fs
+linux74_defconfig,lib/lz4/lz4_decompress.c,152,LZ4_decompress_generic,warn,maybe use && instead of &,logic_other,lib
+linux74_defconfig,lib/zstd/decompress/huf_decompress.c,436,HUF_readDTableX1_wksp,error,buffer overflow 'wksp->huffWeight' 256 <= s32max,bounds,lib
+linux74_defconfig,lib/zstd/decompress/huf_decompress.c,466,HUF_readDTableX1_wksp,error,buffer overflow 'wksp->symbols' 256 <= s32max,bounds,lib
+linux74_defconfig,lib/zstd/decompress/huf_decompress.c,475,HUF_readDTableX1_wksp,error,buffer overflow 'wksp->symbols' 256 <= s32max,bounds,lib
+linux74_defconfig,lib/zstd/decompress/huf_decompress.c,484,HUF_readDTableX1_wksp,error,buffer overflow 'wksp->symbols' 256 <= s32max,bounds,lib
+linux74_defconfig,lib/zstd/decompress/huf_decompress.c,491,HUF_readDTableX1_wksp,error,buffer overflow 'wksp->symbols' 256 <= s32max,bounds,lib
+linux74_defconfig,lib/zstd/decompress/huf_decompress.c,499,HUF_readDTableX1_wksp,error,buffer overflow 'wksp->symbols' 256 <= s32max,bounds,lib
+linux74_defconfig,lib/zstd/decompress/huf_decompress.c,650,HUF_decompress4X1_usingDTable_internal_body,warn,maybe use && instead of &,logic_other,lib
+linux74_defconfig,lib/zstd/decompress/huf_decompress.c,1244,HUF_readDTableX2_wksp,error,buffer overflow 'wksp->rankVal' 12 <= 4294967294,bounds,lib
+linux74_defconfig,lib/zstd/decompress/huf_decompress.c,1431,HUF_decompress4X2_usingDTable_internal_body,warn,maybe use && instead of &,logic_other,lib
+linux74_defconfig,fs/9p/vfs_inode.c,812,v9fs_vfs_atomic_open,warn,unused return: v9inode = V9FS_I(),logic_other,fs
+linux74_defconfig,lib/zstd/decompress/zstd_decompress.c,1039,ZSTD_decompressMultiFrame,warn,unused return: dict = ZSTD_DDict_dictContent(),logic_other,lib
+linux74_defconfig,lib/zstd/decompress/zstd_decompress.c,1040,ZSTD_decompressMultiFrame,warn,unused return: dictSize = ZSTD_DDict_dictSize(),logic_other,lib
+linux74_defconfig,fs/9p/vfs_inode_dotl.c,552,v9fs_vfs_setattr_dotl,warn,unused return: v9ses = v9fs_dentry2v9ses(),logic_other,fs
+linux74_defconfig,lib/zstd/decompress/zstd_decompress_block.c,941,ZSTD_execSequenceEnd,warn,inconsistent indenting,logic_other,lib
+linux74_defconfig,lib/zstd/decompress/zstd_decompress_block.c,990,ZSTD_execSequenceEndSplitLitBuffer,warn,inconsistent indenting,logic_other,lib
+linux74_defconfig,lib/zstd/decompress/zstd_decompress_block.c,1647,ZSTD_decompressSequences_body,warn,inconsistent indenting,logic_other,lib
+linux74_defconfig,lib/zstd/decompress/zstd_decompress_block.c,1063,ZSTD_execSequence,warn,inconsistent indenting,logic_other,lib
+linux74_defconfig,drivers/acpi/processor_idle.c,923,acpi_processor_setup_lpi_states,error,buffer overflow 'pr->power.lpi_states' 8 <= 9,bounds,drivers
+linux74_defconfig,lib/xz/xz_dec_lzma2.c,610,lzma_literal_probs,error,buffer overflow 's->lzma.literal' 16 <= u32max,bounds,lib
+linux74_defconfig,drivers/acpi/platform_profile.c,618,platform_profile_register,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/acpi/platform_profile.c,657,platform_profile_remove,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/acpi/platform_profile.c,652,platform_profile_remove,warn,unused return: __UNIQUE_ID_guard_482 = class_mutex_constructor(),logic_other,drivers
+linux74_defconfig,fs/tracefs/event_inode.c,748,eventfs_create_dir,warn,ignoring unreachable code.,dead_code,fs
+linux74_defconfig,include/linux/nodemask.h,304,__first_unset_node,warn,unused return: __UNIQUE_ID_y__54 = find_first_zero_bit(),logic_other,include
+linux74_defconfig,drivers/acpi/battery.c,986,sysfs_add_battery,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/acpi/battery.c,969,sysfs_add_battery,warn,unused return: extended_info_available = _test_bit(),logic_other,drivers
+linux74_defconfig,drivers/acpi/battery.c,1167,acpi_battery_update,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/acpi/battery.c,1191,acpi_battery_update,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/acpi/battery.c,1224,acpi_battery_refresh,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/acpi/battery.c,1319,battery_notify,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,net/socket.c,606,sock_from_file,warn,sizeof(NUMBER)?,logic_other,net
+linux74_defconfig,net/socket.c,606,sock_from_file,warn,sizeof(void),logic_other,net
+linux74_defconfig,lib/oid_registry.c,62,look_up_OID,error,buffer overflow 'oid_index' 107 <= 256,bounds,lib
+linux74_defconfig,drivers/tty/tty_port.c,404,tty_port_hangup,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/tty_port.c,665,tty_port_close_start,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/tty_port.c,785,tty_port_open,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,arch/x86/pci/fixup.c,222,quirk_pcie_aspm_write,error,buffer overflow 'quirk_aspm_offset' 48 <= u32max,bounds,arch
+linux74_defconfig,drivers/tty/tty_jobctrl.c,181,session_clear_tty,warn,inconsistent indenting,logic_other,drivers
+linux74_defconfig,drivers/tty/tty_jobctrl.c,228,tty_signal_session_leader,warn,inconsistent indenting,logic_other,drivers
+linux74_defconfig,drivers/tty/tty_jobctrl.c,554,tiocgsid,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/tty_jobctrl.c,551,tiocgsid,warn,unused return: sid = pid_vnr(),logic_other,drivers
+linux74_defconfig,drivers/tty/pty.c,63,pty_close,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/pty.c,262,pty_set_termios,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/pty.c,326,pty_start,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/pty.c,338,pty_stop,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/pty.c,791,ptmx_open,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/pty.c,789,ptmx_open,warn,unused return: index = devpts_new_index(),logic_other,drivers
+linux74_defconfig,drivers/tty/vt/vt_ioctl.c,624,vt_setactivate,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/vt_ioctl.c,641,vt_disallocate,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/vt_ioctl.c,638,vt_disallocate,warn,unused return: vc = vc_deallocate(),logic_other,drivers
+linux74_defconfig,drivers/tty/vt/vt_ioctl.c,788,vt_ioctl,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/vt_ioctl.c,812,vt_ioctl,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/vt_ioctl.c,823,vt_ioctl,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/vt_ioctl.c,844,vt_ioctl,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/vt_ioctl.c,1300,vt_move_to_console,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/vc_screen.c,240,vcs_lseek,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/vc_screen.c,238,vcs_lseek,warn,unused return: size = vcs_size(),logic_other,drivers
+linux74_defconfig,drivers/tty/vt/selection.c,409,paste_selection,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/keyboard.c,1303,kbd_bh,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/keyboard.c,1601,kbd_event,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/keyboard.c,1756,vt_do_kdgkbdiacr,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/keyboard.c,1779,vt_do_kdgkbdiacruc,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/keyboard.c,2105,vt_do_kdgkb_ioctl,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/keyboard.c,2142,vt_do_kdskled,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/keyboard.c,2154,vt_do_kdskled,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/vt.c,1819,vc_t416_color,error,buffer overflow 'vc->vc_par' 16 <= s32max,bounds,drivers
+linux74_defconfig,drivers/tty/vt/vt.c,1820,vc_t416_color,error,buffer overflow 'vc->vc_par' 16 <= s32max,bounds,drivers
+linux74_defconfig,drivers/tty/vt/vt.c,1821,vc_t416_color,error,buffer overflow 'vc->vc_par' 16 <= s32max,bounds,drivers
+linux74_defconfig,drivers/tty/vt/vt.c,3722,tioclinux,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/vt.c,3721,tioclinux,warn,unused return: data = mouse_reporting(),logic_other,drivers
+linux74_defconfig,drivers/tty/vt/vt.c,4415,show_bind,warn,unused return: bind = con_is_bound(),logic_other,drivers
+linux74_defconfig,drivers/tty/vt/vt.c,4995,con_get_cmap,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/vt.c,5058,con_font_get,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/vt/vt.c,5142,con_font_default,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/char/hpet.c,483,hpet_ioctl_ieon,error,format string overflow. buf_size: 7 length: 16,bounds,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1457,uart_rs485_config,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1456,uart_rs485_config,warn,unused return: ret = (struct uart_port)->rs485_config(),logic_other,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1475,uart_get_rs485_config,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1510,uart_set_rs485_config,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1536,uart_get_iso7816_config,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1568,uart_set_iso7816_config,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1618,uart_ioctl,warn,unused return: ret = uart_get_lsr_info(),logic_other,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1622,uart_ioctl,warn,unused return: ret = uart_get_rs485_config(),logic_other,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1626,uart_ioctl,warn,unused return: ret = uart_set_rs485_config(),logic_other,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1630,uart_ioctl,warn,unused return: ret = uart_set_iso7816_config(),logic_other,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1634,uart_ioctl,warn,unused return: ret = uart_get_iso7816_config(),logic_other,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1638,uart_ioctl,warn,unused return: ret = (struct uart_ops)->ioctl(),logic_other,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1759,uart_tty_port_shutdown,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,1866,uart_hangup,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,2060,uart_line_info,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,2059,uart_line_info,warn,unused return: status = (struct uart_ops)->get_mctrl(),logic_other,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,2493,uart_resume_port,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,2635,uart_configure_port,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,3038,console_show,warn,unused return: console = uart_console_registered(),logic_other,drivers
+linux74_defconfig,drivers/tty/serial/serial_core.c,3243,serial_core_remove_one_port,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_core.c,175,serial_link_irq_chain,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_core.c,615,serial8250_suspend_port,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_port.c,1268,autoconfig_irq,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_port.c,1257,autoconfig_irq,warn,unused return: save_ICP = inb_p(),logic_other,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_port.c,1264,autoconfig_irq,warn,unused return: save_mcr = serial8250_in_MCR(),logic_other,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_port.c,1267,autoconfig_irq,warn,unused return: save_ier = serial_in(),logic_other,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_port.c,1959,serial8250_do_get_mctrl,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_port.c,1957,serial8250_do_get_mctrl,warn,unused return: status = serial8250_modem_status(),logic_other,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_port.c,2174,serial8250_startup_special,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_port.c,2261,serial8250_THRE_test,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_port.c,2453,serial8250_do_shutdown,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_port.c,2666,serial8250_update_uartclk,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_port.c,2875,serial8250_do_set_termios,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,net/core/skbuff.c,378,napi_skb_cache_get_bulk,error,buffer overflow 'nc->skb_cache' 128 <= u32max,bounds,net
+linux74_defconfig,net/core/skbuff.c,5001,skb_segment,error,we previously assumed 'list_skb' could be null (see line 4942),null_deref,net
+linux74_defconfig,drivers/iommu/amd/iommu.c,1504,domain_flush_complete,warn,inconsistent indenting,logic_other,drivers
+linux74_defconfig,drivers/iommu/amd/iommu.c,2267,init_gcr3_table,warn,missing error code? 'ret',logic_other,drivers
+linux74_defconfig,drivers/tty/serial/8250/8250_mid.c,248,mid8250_set_termios,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/iommu/amd/init.c,1797,alloc_pci_segment,warn,unused return: __UNIQUE_ID_x__639 = __roundup_pow_of_two(),logic_other,drivers
+linux74_defconfig,drivers/iommu/generic_pt/fmt/../iommu_pt.h,225,pt_iommu_amdv1_iova_to_phys,warn,sizeof(NUMBER)?,logic_other,drivers
+linux74_defconfig,drivers/iommu/generic_pt/fmt/../iommu_pt.h,319,pt_iommu_amdv1_read_and_clear_dirty,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/iommu/generic_pt/fmt/../iommu_pt.h,353,amdv1_set_dirty,warn,sizeof(NUMBER)?,logic_other,drivers
+linux74_defconfig,drivers/iommu/intel/iommu.c,513,device_lookup_iommu,error,we previously assumed 'pdev' could be null (see line 486),null_deref,drivers
+linux74_defconfig,drivers/iommu/intel/iommu.c,1627,copy_context_table,error,we previously assumed 'new_ce' could be null (see line 1564),null_deref,drivers
+linux74_defconfig,drivers/iommu/generic_pt/fmt/../pt_defs.h,208,pt_feature,warn,bitwise AND condition is false here,logic_other,drivers
+linux74_defconfig,drivers/iommu/generic_pt/fmt/../iommu_pt.h,225,pt_iommu_vtdss_iova_to_phys,warn,sizeof(NUMBER)?,logic_other,drivers
+linux74_defconfig,drivers/iommu/generic_pt/fmt/../iommu_pt.h,319,pt_iommu_vtdss_read_and_clear_dirty,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/iommu/generic_pt/fmt/../iommu_pt.h,353,vtdss_set_dirty,warn,sizeof(NUMBER)?,logic_other,drivers
+linux74_defconfig,drivers/iommu/generic_pt/fmt/../iommu_pt.h,1192,pt_init_common,warn,bitwise AND condition is false here,logic_other,drivers
+linux74_defconfig,drivers/iommu/generic_pt/fmt/../iommu_pt.h,225,pt_iommu_x86_64_iova_to_phys,warn,sizeof(NUMBER)?,logic_other,drivers
+linux74_defconfig,drivers/iommu/generic_pt/fmt/../iommu_pt.h,319,pt_iommu_x86_64_read_and_clear_dirty,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/iommu/generic_pt/fmt/../iommu_pt.h,353,x86_64_set_dirty,warn,sizeof(NUMBER)?,logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/drm_bridge.c,628,drm_bridge_attach,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/gpu/drm/drm_edid.c,5774,drm_edid_to_eld,error,buffer overflow 'eld' 128 <= s32max,bounds,drivers
+linux74_defconfig,drivers/gpu/drm/drm_framebuffer.c,661,drm_mode_getfb2_ioctl,error,we previously assumed 'fb->funcs->create_handle' could be null (see line 603),null_deref,drivers
+linux74_defconfig,net/sched/act_api.c,2300,tc_dump_action,warn,unused return: t = nlmsg_data(),logic_other,net
+linux74_defconfig,net/netlink/af_netlink.c,1069,netlink_bind,error,we previously assumed 'nlk->groups' could be null (see line 1062),null_deref,net
+linux74_defconfig,drivers/gpu/drm/drm_syncobj.c,517,drm_syncobj_find_fence,warn,unused return: timeout = schedule_timeout(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/drm_syncobj.c,1185,drm_syncobj_array_wait_timeout,warn,unused return: timeout = schedule_timeout(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/drm_vblank.c,2207,drm_vblank_timer_function,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/gpu/drm/drm_vblank.c,2204,drm_vblank_timer_function,warn,unused return: ret_overrun = hrtimer_forward_now(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/drm_vblank.c,2313,drm_crtc_vblank_stop_canceled_timer,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/base/core.c,1150,device_links_check_suppliers,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/base/core.c,1323,waiting_for_supplier_show,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/base/core.c,2723,dev_driver_uevent,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/base/core.c,3670,device_add,warn,unused return: error = dev_set_name(),logic_other,drivers
+linux74_defconfig,drivers/base/dd.c,426,__device_set_driver_override,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/base/dd.c,769,really_probe,warn,variable dereferenced before check 'dev->bus' (see line 689),null_deref,drivers
+linux74_defconfig,drivers/base/dd.c,1232,__driver_attach_async_helper,warn,unused return: ret = driver_probe_device(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/drm_atomic_helper.c,3827,drm_atomic_helper_suspend,warn,unused return: state = ERR_PTR(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/drm_atomic_helper.c,3838,drm_atomic_helper_suspend,warn,unused return: state = ERR_PTR(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/drm_probe_helper.c,793,output_poll_execute,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,net/core/filter.c,2835,____bpf_msg_pull_data,error,buffer overflow 'msg->sg.data' 19 <= 4294967277,bounds,net
+linux74_defconfig,net/core/filter.c,2836,____bpf_msg_pull_data,error,buffer overflow 'msg->sg.data' 19 <= 4294967277,bounds,net
+linux74_defconfig,net/core/filter.c,2837,____bpf_msg_pull_data,error,buffer overflow 'msg->sg.data' 19 <= 4294967277,bounds,net
+linux74_defconfig,net/netfilter/core.c,149,nf_hook_entries_grow,error,we previously assumed 'old' could be null (see line 109),null_deref,net
+linux74_defconfig,drivers/gpu/drm/display/drm_dp_helper.c,3848,drm_dp_pcon_frl_configure_2,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,net/netfilter/nf_log.c,350,seq_start,warn,unused return: net = seq_file_net(),logic_other,net
+linux74_defconfig,net/netfilter/nf_log.c,362,seq_next,warn,unused return: net = seq_file_net(),logic_other,net
+linux74_defconfig,net/netfilter/nfnetlink_log.c,606,__build_packet_message,error,we previously assumed 'skb->dev' could be null (see line 590),null_deref,net
+linux74_defconfig,drivers/gpu/drm/display/drm_dp_mst_topology.c,373,drm_dp_encode_sideband_req,error,buffer overflow 'req->u.allocate_payload.sdp_stream_sink' 16 <= s32max,bounds,drivers
+linux74_defconfig,net/core/netdev-genl.c,51,netdev_nl_dev_fill,warn,inconsistent indenting,logic_other,net
+linux74_defconfig,drivers/gpu/drm/ttm/ttm_bo_util.c,943,ttm_lru_walk_for_evict,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/gpu/drm/ttm/ttm_backup.c,163,ttm_backup_backup_folio,warn,inconsistent indenting,logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/i915_drv.h,419,IS_PLATFORM,warn,unused return: pi = __platform_mask_index(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/i915_drv.h,420,IS_PLATFORM,warn,unused return: pb = __platform_mask_bit(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/i915_drv.h,433,IS_SUBPLATFORM,warn,unused return: pb = __platform_mask_bit(),logic_other,drivers
+linux74_defconfig,net/netfilter/nf_conntrack_netlink.c,1259,ctnetlink_dump_table,error,testing array offset 'i' after use.,bounds,net
+linux74_defconfig,net/netfilter/nf_conntrack_irc.c,182,help,warn,unused return: iph = ip_hdr(),logic_other,net
+linux74_defconfig,drivers/gpu/drm/i915/intel_memory_region.c,344,intel_memory_regions_hw_probe,warn,unused return: mem = ERR_PTR(),logic_other,drivers
+linux74_defconfig,drivers/base/power/qos.c,553,dev_pm_qos_add_notifier,error,we previously assumed 'dev->power.qos' could be null (see line 545),null_deref,drivers
+linux74_defconfig,net/netfilter/nf_log_syslog.c,229,nf_log_dump_tcp_header,warn,mask and shift to zero: expr='__builtin_bswap32((((th->words[3]) & 14))) >> 22',logic_other,net
+linux74_defconfig,drivers/base/power/wakeup.c,1119,wakeup_sources_stats_seq_next,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/base/firmware_loader/main.c,898,_request_firmware,warn,unused return: ret = firmware_fallback_sysfs(),logic_other,drivers
+linux74_defconfig,drivers/base/firmware_loader/main.c,901,_request_firmware,warn,unused return: ret = assign_fw(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gem/i915_gem_object.h,181,__i915_gem_object_lock,error,we previously assumed 'ww' could be null (see line 170),null_deref,drivers
+linux74_defconfig,drivers/block/virtio_blk.c,155,virtblk_add_req,error,buffer overflow 'sgs' 3 <= 3,bounds,drivers
+linux74_defconfig,drivers/misc/mei/interrupt.c,437,mei_irq_read_handler,error,buffer overflow 'dev->rd_msg_hdr' 512 <= s32max,bounds,drivers
+linux74_defconfig,net/ipv4/route.c,2126,fib_multipath_hash,error,we previously assumed 'fl4' could be null (see line 2115),null_deref,net
+linux74_defconfig,drivers/gpu/drm/i915/gt/gen6_ppgtt.c,142,gen6_ppgtt_insert_entries,warn,unused return: vaddr = __px_vaddr(),logic_other,drivers
+linux74_defconfig,drivers/misc/mei/client.c,1798,mei_msg_hdr_init,warn,unused return: next_ext = mei_ext_next(),logic_other,drivers
+linux74_defconfig,drivers/base/regmap/regmap.c,120,regmap_cached,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/base/regmap/regmap.c,119,regmap_cached,warn,unused return: ret = regcache_read(),logic_other,drivers
+linux74_defconfig,drivers/base/regmap/regmap.c,3404,regmap_register_patch,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/base/regmap/regmap.c,3398,regmap_register_patch,warn,unused return: ret = _regmap_multi_reg_write(),logic_other,drivers
+linux74_defconfig,drivers/misc/mei/main.c,1001,fw_status_show,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/misc/mei/main.c,1000,fw_status_show,warn,unused return: err = mei_fw_status(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/gen8_ppgtt.c,494,gen8_ppgtt_insert_pte,warn,unused return: vaddr = __px_vaddr(),logic_other,drivers
+linux74_defconfig,drivers/misc/mei/bus.c,1343,mei_cl_bus_dev_release,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/base/regmap/regmap-debugfs.c,403,regmap_reg_ranges_read_file,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/base/regmap/regmap-debugfs.c,469,regmap_cache_only_write_file,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/base/regmap/regmap-debugfs.c,546,regmap_debugfs_init,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/base/regmap/regmap-debugfs.c,651,regmap_debugfs_exit,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/misc/mei/hw-me.c,1388,__mei_me_irq_thread_handler,warn,unused return: rets = mei_irq_write_handler(),logic_other,drivers
+linux74_defconfig,drivers/misc/mei/hw-me.c,1486,mei_me_polling_thread,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,net/ipv4/ip_output.c,1641,ip_send_unicast_reply,warn,unused return: rt = skb_rtable(),logic_other,net
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_engine_heartbeat.c,174,heartbeat,error,we previously assumed 'rq' could be null (see line 152),null_deref,drivers
+linux74_defconfig,net/xfrm/xfrm_policy.c,3789,__xfrm_policy_check,error,testing array offset 'dir' after use.,bounds,net
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_execlists_submission.c,3941,execlists_create_virtual,warn,assigning (-2) to unsigned variable 've->base.instance',logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_execlists_submission.c,3942,execlists_create_virtual,warn,assigning (-2) to unsigned variable 've->base.uabi_instance',logic_other,drivers
+linux74_defconfig,include/net/tcp.h,948,tcp_rto_min,warn,unused return: __UNIQUE_ID_v__1142 = dst_metric_rtt(),logic_other,include
+linux74_defconfig,net/ipv4/tcp_input.c,2340,tcp_sacktag_write_queue,error,buffer overflow 'sp' 4 <= 2147483646,bounds,net
+linux74_defconfig,net/ipv4/tcp_input.c,2341,tcp_sacktag_write_queue,error,buffer overflow 'sp' 4 <= 2147483646,bounds,net
+linux74_defconfig,net/ipv4/tcp_input.c,5160,tcp_sack_maybe_coalesce,error,buffer overflow 'sp' 4 <= 255,bounds,net
+linux74_defconfig,net/unix/af_unix.c,1243,unix_find_bsd,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/unix/af_unix.c,1243,unix_find_bsd,warn,unused return: __UNIQUE_ID_label_1017 = class___override_init_fs_constructor(),logic_other,net
+linux74_defconfig,net/unix/af_unix.c,1245,unix_find_bsd,warn,unused return: err = kern_path(),logic_other,net
+linux74_defconfig,net/xfrm/xfrm_input.c,531,xfrm_input,error,we previously assumed 'x->type' could be null (see line 489),null_deref,net
+linux74_defconfig,net/ipv4/tcp_output.c,831,tcp_options_write,error,we previously assumed 'tp' could be null (see line 799),null_deref,net
+linux74_defconfig,net/ipv4/tcp_output.c,4487,tcp_delack_max,warn,unused return: __UNIQUE_ID_x__1576 = tcp_rto_min(),logic_other,net
+linux74_defconfig,net/xfrm/xfrm_output.c,628,xfrm_dev_direct_output,warn,unused return: dst = skb_dst(),logic_other,net
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_reset.c,363,find_sfc_paired_vecs_engine,error,buffer overflow 'engine->gt->engine' 27 <= s32max,bounds,drivers
+linux74_defconfig,net/xfrm/xfrm_user.c,1154,xfrm_del_sa,warn,was '== 0' instead of '=',logic_other,net
+linux74_defconfig,net/xfrm/xfrm_user.c,3148,xfrm_add_acquire,warn,unused return: err = km_query(),logic_other,net
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_rps.c,789,intel_rps_mark_interactive,warn,unused return: gt__ = rps_to_gt(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_rps.c,821,gen6_rps_set,warn,unused return: gt__ = rps_to_gt(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_rps.c,836,vlv_rps_set,warn,unused return: gt__ = rps_to_gt(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_rps.c,871,intel_rps_unpark,warn,unused return: gt__ = rps_to_gt(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_rps.c,954,intel_rps_park,warn,unused return: gt__ = rps_to_gt(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_rps.c,1052,intel_rps_boost,warn,unused return: gt__ = rps_to_gt(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_rps.c,1067,intel_rps_boost,warn,unused return: gt__ = rps_to_gt(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_rps.c,1582,intel_rps_enable,warn,unused return: gt__ = rps_to_gt(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_sseu.c,112,intel_sseu_copy_eumask_to_user,error,buffer overflow 'eu_mask' 128 <= s32max,bounds,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_sseu_debugfs.c,71,gen11_sseu_device_status,error,buffer overflow 'eu_reg' 16 <= 509,bounds,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_sseu_debugfs.c,100,gen11_sseu_device_status,error,buffer overflow 'eu_reg' 16 <= 635,bounds,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_sseu_debugfs.c,124,gen9_sseu_device_status,error,buffer overflow 'eu_reg' 6 <= 509,bounds,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/intel_sseu_debugfs.c,158,gen9_sseu_device_status,error,buffer overflow 'eu_reg' 6 <= 635,bounds,drivers
+linux74_defconfig,net/ipv6/addrconf.c,4509,if6_get_next,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/ipv6/addrconf.c,4516,if6_get_next,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/packet/af_packet.c,455,__packet_get_status,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/packet/af_packet.c,1153,packet_current_rx_frame,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/packet/af_packet.c,1210,packet_increment_rx_head,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/packet/af_packet.c,4197,packet_getsockopt,warn,unused return: val = packet_sock_flag(),logic_other,net
+linux74_defconfig,net/packet/af_packet.c,4200,packet_getsockopt,warn,unused return: val = packet_sock_flag(),logic_other,net
+linux74_defconfig,net/packet/af_packet.c,4239,packet_getsockopt,warn,unused return: val = packet_sock_flag(),logic_other,net
+linux74_defconfig,net/packet/af_packet.c,4264,packet_getsockopt,warn,unused return: val = packet_sock_flag(),logic_other,net
+linux74_defconfig,net/packet/af_packet.c,4267,packet_getsockopt,warn,unused return: val = packet_sock_flag(),logic_other,net
+linux74_defconfig,net/ipv4/udp.c,2827,__udp4_lib_demux_lookup,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/ipv4/arp.c,1465,arp_format_neigh_entry,error,format string overflow. buf_size: 16 length: 19,bounds,net
+linux74_defconfig,net/ipv4/arp.c,1478,arp_format_pneigh_entry,error,format string overflow. buf_size: 16 length: 19,bounds,net
+linux74_defconfig,drivers/gpu/drm/i915/gem/i915_gem_context.h,219,i915_gem_context_get_engine,warn,inconsistent indenting,logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gem/i915_gem_context.c,2339,finalize_create_context_locked,warn,unused return: old = xa_erase(),logic_other,drivers
+linux74_defconfig,net/ipv6/route.c,3491,ip6_route_check_nh,error,we previously assumed '_dev' could be null (see line 3452),null_deref,net
+linux74_defconfig,net/ipv6/route.c,5916,rt6_fill_node,error,we previously assumed 'dst' could be null (see line 5899),null_deref,net
+linux74_defconfig,net/ipv4/devinet.c,1590,inetdev_event,warn,unused return: in_dev = inetdev_init(),logic_other,net
+linux74_defconfig,drivers/gpu/drm/i915/gem/i915_gem_execbuffer.c,2136,eb_move_to_gpu,warn,maybe use && instead of &,logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gem/i915_gem_execbuffer.c,2589,eb_pin_engine,warn,unused return: err = intel_context_pin_ww(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gem/i915_gem_internal.c,94,i915_gem_object_get_pages_internal,warn,unused return: sg = __sg_next(),logic_other,drivers
+linux74_defconfig,net/ipv6/udp.c,1213,__udp6_lib_demux_lookup,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/ipv4/igmp.c,2817,ip_mc_gsfget,error,we previously assumed 'psl' could be null (see line 2808),null_deref,net
+linux74_defconfig,net/ipv6/mcast.c,639,ip6_mc_msfget,error,we previously assumed 'psl' could be null (see line 628),null_deref,net
+linux74_defconfig,drivers/gpu/drm/i915/gem/i915_gem_wait.c,130,i915_gem_fence_wait_priority,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,net/ipv4/fib_semantics.c,1584,fib_create_info,error,we previously assumed 'nh' could be null (see line 1455),null_deref,net
+linux74_defconfig,drivers/gpu/drm/i915/i915_request.c,2220,i915_request_show,warn,unused return: x = print_sched_attr(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/i915_vma.c,1166,remap_contiguous_pages,warn,unused return: sg = __sg_next(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/i915_vma.c,1167,remap_contiguous_pages,warn,unused return: iter = __sg_next(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/uc/intel_guc_ads.c,242,guc_mapping_table_init,warn,unused return: guc_class = engine_class_to_guc_class(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/uc/intel_guc_ads.c,485,guc_mmio_reg_state_init,warn,unused return: guc_class = engine_class_to_guc_class(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/uc/intel_guc_ads.c,562,guc_prep_golden_context,warn,unused return: guc_class = engine_class_to_guc_class(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/uc/intel_guc_ads.c,639,guc_init_golden_context,warn,unused return: guc_class = engine_class_to_guc_class(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/uc/intel_guc_ads.c,1060,intel_guc_engine_usage_record_map,warn,unused return: guc_class = engine_class_to_guc_class(),logic_other,drivers
+linux74_defconfig,net/ipv4/nexthop.c,1327,nh_check_attr_group,warn,unused return: nhg = nla_data(),logic_other,net
+linux74_defconfig,drivers/gpu/drm/i915/gt/uc/intel_guc_capture.c,960,guc_capture_get_prealloc_node,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,net/ipv4/sysctl_net_ipv4.c,327,proc_tcp_fastopen_key,error,buffer overflow 'user_key' 8 <= s32max,bounds,net
+linux74_defconfig,net/ipv4/sysctl_net_ipv4.c,328,proc_tcp_fastopen_key,error,buffer overflow 'user_key' 8 <= s32max,bounds,net
+linux74_defconfig,net/ipv4/sysctl_net_ipv4.c,329,proc_tcp_fastopen_key,error,buffer overflow 'user_key' 8 <= s32max,bounds,net
+linux74_defconfig,net/ipv4/ipmr.c,602,ipmr_reg_vif,error,format string overflow. buf_size: 16 length: 17,bounds,net
+linux74_defconfig,net/ipv6/exthdrs.c,751,ipv6_rthdr_rcv,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/ipv6/datagram.c,1005,ip6_datagram_send_ctl,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/ipv4/ipconfig.c,1302,ic_dynamic,warn,the 'CONF_TIMEOUT_MULT' macro might need parens,logic_other,net
+linux74_defconfig,drivers/gpu/drm/i915/gt/uc/intel_guc_submission.c,2872,prepare_context_registration_info_v70,warn,unused return: guc = gt_to_guc(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/uc/intel_guc_submission.c,5943,guc_create_virtual,warn,assigning (-2) to unsigned variable 've->base.instance',logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/gt/uc/intel_guc_submission.c,5944,guc_create_virtual,warn,assigning (-2) to unsigned variable 've->base.uabi_instance',logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/i915_hwmon.c,110,hwm_field_read_and_scale,warn,unused return: reg_value = intel_uncore_read(),logic_other,drivers
+linux74_defconfig,net/ipv6/netfilter.c,216,br_ip6_fragment,warn,unused return: err = PTR_ERR(),logic_other,net
+linux74_defconfig,net/ipv4/ip_tunnel.c,357,ip_tunnel_create,warn,potential negative subtraction from max '65535 - t_hlen',logic_other,net
+linux74_defconfig,net/ipv4/ip_tunnel.c,387,ip_tunnel_rcv,warn,unused return: iph = ip_hdr(),logic_other,net
+linux74_defconfig,net/ipv4/ip_tunnel.c,1098,ip_tunnel_change_mtu,warn,potential negative subtraction from max '65535 - t_hlen',logic_other,net
+linux74_defconfig,net/sunrpc/auth_gss/svcauth_gss.c,1289,gss_proxy_save_rsc,warn,unused return: rscp = rsc_update(),logic_other,net
+linux74_defconfig,net/sunrpc/auth_gss/gss_rpc_xdr.c,323,gssx_dec_status,warn,unused return: p = xdr_decode_hyper(),logic_other,net
+linux74_defconfig,net/sunrpc/auth_gss/gss_rpc_xdr.c,336,gssx_dec_status,warn,unused return: p = xdr_decode_hyper(),logic_other,net
+linux74_defconfig,net/sunrpc/auth_gss/gss_rpc_xdr.c,403,gssx_enc_call_ctx,warn,unused return: err = gssx_enc_option(),logic_other,net
+linux74_defconfig,net/sunrpc/auth_gss/gss_rpc_xdr.c,652,gssx_enc_ctx,warn,unused return: p = xdr_encode_hyper(),logic_other,net
+linux74_defconfig,net/sunrpc/auth_gss/gss_rpc_xdr.c,717,gssx_dec_ctx,warn,unused return: p = xdr_decode_hyper(),logic_other,net
+linux74_defconfig,net/sunrpc/auth_gss/gss_rpc_xdr.c,764,gssx_enc_cb,warn,unused return: p = xdr_encode_hyper(),logic_other,net
+linux74_defconfig,net/sunrpc/auth_gss/gss_rpc_xdr.c,775,gssx_enc_cb,warn,unused return: p = xdr_encode_hyper(),logic_other,net
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_audio.c,837,intel_audio_hdmi_eld_compute_config,error,buffer overflow 'eld' 128 <= s32max,bounds,drivers
+linux74_defconfig,net/wireless/core.c,187,__cfg80211_switch_netns,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/wireless/core.c,218,__cfg80211_switch_netns,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/wireless/core.c,1840,cfg80211_netdev_notifier_call,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/wireless/sysfs.c,123,wiphy_suspend,warn,unused return: ret = rdev_suspend(),logic_other,net
+linux74_defconfig,net/ipv6/ip6_offload.c,275,ipv6_gro_receive,warn,inconsistent indenting,logic_other,net
+linux74_defconfig,drivers/dma-buf/dma-resv.c,219,dma_resv_reserve_fences,error,we previously assumed 'old' could be null (see line 197),null_deref,drivers
+linux74_defconfig,drivers/dma-buf/dma-resv.c,743,dma_resv_test_signaled,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,net/wireless/reg.c,2496,reg_leave_invalid_nan_wk,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/wireless/reg.c,2495,reg_leave_invalid_nan_wk,warn,unused return: valid = reg_wdev_chan_valid(),logic_other,net
+linux74_defconfig,net/wireless/reg.c,3960,reg_set_rd_driver,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/wireless/reg.c,3979,reg_set_rd_driver,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/wireless/reg.c,4191,wiphy_regulatory_register,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/wireless/reg.c,4451,regulatory_exit,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/netlabel/netlabel_domainhash.c,688,netlbl_domhsh_remove_af4,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/netlabel/netlabel_domainhash.c,691,netlbl_domhsh_remove_af4,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/netlabel/netlabel_domainhash.c,755,netlbl_domhsh_remove_af6,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/netlabel/netlabel_domainhash.c,757,netlbl_domhsh_remove_af6,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/netlabel/netlabel_unlabeled.c,585,netlbl_unlhsh_condremove_iface,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/netlabel/netlabel_unlabeled.c,588,netlbl_unlhsh_condremove_iface,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_color.c,1553,ivb_load_luts,error,we previously assumed 'post_csc_lut' could be null (see line 1543),null_deref,drivers
+linux74_defconfig,net/mac80211/scan.c,1056,ieee80211_scan_state_set_channel,warn,unused return: __UNIQUE_ID_x__2312 = msecs_to_jiffies(),logic_other,net
+linux74_defconfig,net/9p/trans_virtio.c,279,p9_virtio_request,error,buffer overflow 'sgs' 2 <= s32max,bounds,net
+linux74_defconfig,net/9p/trans_virtio.c,499,p9_virtio_zc_request,error,buffer overflow 'sgs' 4 <= s32max,bounds,net
+linux74_defconfig,net/9p/trans_virtio.c,502,p9_virtio_zc_request,error,buffer overflow 'sgs' 4 <= s32max,bounds,net
+linux74_defconfig,net/mac80211/iface.c,984,ieee80211_uninit,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/mac80211/iface.c,981,ieee80211_uninit,warn,unused return: __UNIQUE_ID_guard_2274 = class_wiphy_constructor(),logic_other,net
+linux74_defconfig,net/mac80211/iface.c,2020,ieee80211_setup_sdata,error,we previously assumed 'sdata->dev' could be null (see line 1976),null_deref,net
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_display_power.c,1066,intel_display_power_get_in_set,warn,unused return: wf = intel_display_power_get(),logic_other,drivers
+linux74_defconfig,net/dns_resolver/dns_query.c,97,dns_query,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/dns_resolver/dns_query.c,96,dns_query,warn,unused return: rkey = request_key_tag(),logic_other,net
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_dmc.c,405,is_valid_dmc_id,warn,always true condition '(dmc_id >= 0) => (0-u32max >= 0)',logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_dmc.c,1716,intel_dmc_debugfs_status_show,error,we previously assumed 'dmc' could be null (see line 1702),null_deref,drivers
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_dmc.c,1838,intel_pipedmc_start_mmioaddr,error,buffer overflow 'dmc->dmc_info' 5 <= u32max,bounds,drivers
+linux74_defconfig,net/mac80211/cfg.c,2385,ieee80211_stop_ap,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/mac80211/cfg.c,2769,sta_link_apply_parameters,error,we previously assumed 'sband' could be null (see line 2714),null_deref,net
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_dpll_mgr.c,4007,adlp_cmtg_clock_gating_wa,warn,unused return: val = intel_de_read(),logic_other,drivers
+linux74_defconfig,include/net/codel_impl.h,244,codel_dequeue,warn,unused return: drop = codel_should_drop(),logic_other,include
+linux74_defconfig,net/mac80211/tx.c,2841,ieee80211_build_hdr,warn,unused return: authorized = test_sta_flag(),logic_other,net
+linux74_defconfig,net/mac80211/tx.c,3739,ieee80211_xmit_fast_finish,error,we previously assumed 'key' could be null (see line 3707),null_deref,net
+linux74_defconfig,drivers/scsi/hosts.c,282,scsi_add_host_with_dma,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/scsi/hosts.c,419,scsi_host_alloc,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/scsi/scsi_ioctl.c,205,sg_set_timeout,warn,unused return: __UNIQUE_ID_x__588 = clock_t_to_jiffies(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_link_bw.c,69,intel_link_bw_init_limits,error,we previously assumed 'crtc_state' could be null (see line 67),null_deref,drivers
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_link_bw.c,394,str_to_fxp_q4_nonneg,warn,potential negative subtraction from max '((~0 >> 1)) - frac_val',logic_other,drivers
+linux74_defconfig,drivers/scsi/scsi_scan.c,161,scsi_complete_async_scans,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/scsi/scsi_proc.c,233,scsi_proc_host_add,error,format string overflow. buf_size: 10 length: 11,bounds,drivers
+linux74_defconfig,drivers/scsi/scsi_proc.c,263,scsi_proc_host_rm,error,format string overflow. buf_size: 10 length: 11,bounds,drivers
+linux74_defconfig,drivers/scsi/scsi_common.c,138,scsilun_to_int,error,buffer overflow 'scsilun->scsi_lun' 8 <= 8,bounds,drivers
+linux74_defconfig,drivers/scsi/scsi_common.c,166,int_to_scsilun,error,buffer overflow 'scsilun->scsi_lun' 8 <= 8,bounds,drivers
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_plane.c,912,intel_plane_atomic_check_with_state,error,we previously assumed 'fb' could be null (see line 900),null_deref,drivers
+linux74_defconfig,drivers/scsi/sd.c,832,sd_major,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/net/netconsole.c,2229,send_udp,warn,unused return: result = netpoll_send_udp(),logic_other,drivers
+linux74_defconfig,drivers/net/phy/mdio_bus_provider.c,410,mdiobus_scan,warn,unused return: phydev = ERR_PTR(),logic_other,drivers
+linux74_defconfig,drivers/net/phy/realtek/realtek_main.c,3031,rtl9000a_config_intr,warn,unused return: err = phy_write_paged(),logic_other,drivers
+linux74_defconfig,drivers/net/phy/realtek/realtek_main.c,3038,rtl9000a_config_intr,warn,unused return: err = rtl9000a_ack_interrupt(),logic_other,drivers
+linux74_defconfig,drivers/ata/libata-sff.c,2154,ata_resources_present,error,buffer overflow 'pdev->resource' 11 <= s32max,bounds,drivers
+linux74_defconfig,drivers/ata/libata-sff.c,2155,ata_resources_present,error,buffer overflow 'pdev->resource' 11 <= s32max,bounds,drivers
+linux74_defconfig,drivers/net/virtio_net.c,1579,__virtnet_xdp_xmit_one,error,buffer overflow 'sq->sg' 19 <= 255,bounds,drivers
+linux74_defconfig,drivers/ata/libahci.c,1327,ahci_init_controller,warn,unused return: tmp = readl(),logic_other,drivers
+linux74_defconfig,net/mac80211/rc80211_minstrel_ht.c,1390,minstrel_ht_tx_status,error,buffer overflow 'ar' 4 <= s32max,bounds,net
+linux74_defconfig,drivers/cdrom/cdrom.c,573,cdrom_mrw_set_lba_space,error,buffer overflow 'buffer' 16 <= 65538,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/broadcom/tg3.c,1212,__tg3_writephy,warn,unused return: frame_val = (struct tg3)->read32(),logic_other,drivers
+linux74_defconfig,drivers/net/ethernet/broadcom/tg3.c,2513,tg3_phy_write_and_check_testpat,error,buffer overflow 'test_pat[chan]' 6 <= 6,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/broadcom/tg3.c,6485,tg3_dump_state,error,buffer overflow 'regs' 8192 <= 8192,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/broadcom/tg3.c,6486,tg3_dump_state,error,buffer overflow 'regs' 8192 <= 8193,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/broadcom/tg3.c,6486,tg3_dump_state,error,buffer overflow 'regs' 8192 <= 8194,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/broadcom/tg3.c,6491,tg3_dump_state,error,buffer overflow 'regs' 8192 <= 8192,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/broadcom/tg3.c,6491,tg3_dump_state,error,buffer overflow 'regs' 8192 <= 8193,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/broadcom/tg3.c,6491,tg3_dump_state,error,buffer overflow 'regs' 8192 <= 8194,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/broadcom/tg3.c,10814,tg3_reset_hw,warn,inconsistent indenting,logic_other,drivers
+linux74_defconfig,drivers/usb/core/hcd.c,1790,usb_hcd_flush_endpoint,warn,unused return: is_in = usb_urb_dir_in(),logic_other,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e100.c,800,e100_eeprom_save,error,buffer overflow 'nic->eeprom' 256 <= 65533,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e100.c,1445,e100_phy_init,warn,unused return: stat = mdio_read(),logic_other,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e100.c,2441,e100_get_regs_len,warn,unused return: nic = netdev_priv(),logic_other,drivers
+linux74_defconfig,drivers/usb/core/hub.c,499,set_port_led,warn,unused return: status = set_port_feature(),logic_other,drivers
+linux74_defconfig,drivers/input/serio/serio.c,919,serio_resume,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/serio/i8042.c,463,i8042_stop,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/serio/i8042.c,597,i8042_handle_data,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/serio/i8042.c,594,i8042_handle_data,warn,unused return: filtered = i8042_filter(),logic_other,drivers
+linux74_defconfig,drivers/input/serio/i8042.c,902,i8042_check_aux,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/serio/i8042.c,1038,i8042_controller_init,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/serio/i8042.c,1355,i8042_create_aux_port,error,buffer overflow 'i8042_ports' 6 <= s32max,bounds,drivers
+linux74_defconfig,drivers/input/serio/serport.c,245,serport_ldisc_hangup,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/serio/libps2.c,167,ps2_drain,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/serio/libps2.c,227,ps2_adjust_timeout,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/serio/libps2.c,238,ps2_adjust_timeout,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/usb/core/driver.c,1740,usb_autosuspend_device,warn,unused return: status = pm_runtime_put_sync_autosuspend(),logic_other,drivers
+linux74_defconfig,drivers/usb/core/driver.c,1798,usb_autopm_put_interface,warn,unused return: status = pm_runtime_put_sync(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/ehci-hub.c,363,ehci_bus_suspend,warn,unused return: t3 = ehci_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/ehci-hub.c,442,ehci_bus_resume,warn,unused return: power_okay = ehci_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/ehci-hub.c,1121,ehci_hub_control,warn,unused return: temp1 = ehci_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/ehci-sched.c,239,reserve_release_intr_bandwidth,error,buffer overflow 'ehci->bandwidth' 64 <= 70,bounds,drivers
+linux74_defconfig,drivers/usb/host/ehci-sched.c,1338,reserve_release_iso_bandwidth,error,buffer overflow 'ehci->bandwidth' 64 <= 70,bounds,drivers
+linux74_defconfig,drivers/usb/host/ehci-sched.c,1340,reserve_release_iso_bandwidth,error,buffer overflow 'ehci->bandwidth' 64 <= 70,bounds,drivers
+linux74_defconfig,drivers/usb/host/ehci-sched.c,1445,sitd_slot_ok,error,buffer overflow 'ehci->bandwidth' 64 <= u32max,bounds,drivers
+linux74_defconfig,drivers/usb/host/ohci-dbg.c,285,ohci_dump_td,warn,unused return: cbp = hc32_to_cpup(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/ohci-dbg.c,286,ohci_dump_td,warn,unused return: be = hc32_to_cpup(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/ohci-dbg.c,337,ohci_dump_ed,warn,unused return: tmp = hc32_to_cpup(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/ohci-hcd.c,788,io_watchdog_func,warn,unused return: tmp = hc32_to_cpu(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/ohci-pci.c,61,ohci_quirk_opti,warn,unused return: ohci = hcd_to_ohci(),logic_other,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000/e1000_hw.c,1042,e1000_copper_link_preconfig,warn,unused return: ret_val = e1000_read_phy_reg(),logic_other,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000/e1000_hw.c,1045,e1000_copper_link_preconfig,warn,unused return: ret_val = e1000_write_phy_reg(),logic_other,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000/e1000_hw.c,2437,e1000_check_for_link,warn,unused return: ret_val = e1000_polarity_reversal_workaround(),logic_other,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000/e1000_hw.c,4235,e1000_read_mac_addr,error,buffer overflow 'hw->perm_mac_addr' 6 <= 6,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000/e1000_ethtool.c,1225,e1000_integrated_phy_loopback,warn,unused return: ctrl_reg = readl(),logic_other,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,977,e1000_set_eee_pchlan,warn,unused return: ret_val = e1000_write_emi_reg_locked(),logic_other,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3443,e1000_read_nvm_spt,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 131068,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3445,e1000_read_nvm_spt,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 131068,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3462,e1000_read_nvm_spt,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 131068,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3463,e1000_read_nvm_spt,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 131069,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3471,e1000_read_nvm_spt,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 131068,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3473,e1000_read_nvm_spt,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 131068,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3476,e1000_read_nvm_spt,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 131068,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3478,e1000_read_nvm_spt,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 131069,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3532,e1000_read_nvm_ich8lan,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 131068,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3533,e1000_read_nvm_ich8lan,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 131068,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3912,e1000_write_nvm_ich8lan,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 131068,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3913,e1000_write_nvm_ich8lan,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 131068,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3985,e1000_update_nvm_checksum_spt,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 2048,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,3987,e1000_update_nvm_checksum_spt,error,buffer overflow 'dev_spec->shadow_ram' 2048 <= 2048,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ich8lan.c,5357,e1000_kmrn_lock_loss_workaround_ich8lan,warn,unused return: ret_val = e1000e_phy_has_link_generic(),logic_other,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/80003es2lan.c,375,e1000_read_phy_reg_gg82563_80003es2lan,warn,unused return: ret_val = e1000e_read_phy_reg_mdic(),logic_other,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/80003es2lan.c,444,e1000_write_phy_reg_gg82563_80003es2lan,warn,unused return: ret_val = e1000e_read_phy_reg_mdic(),logic_other,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/mac.c,176,e1000_check_alt_mac_addr_generic,error,buffer overflow 'alt_mac_addr' 6 <= 6,bounds,drivers
+linux74_defconfig,drivers/input/input.c,633,input_start_device,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/input.c,717,input_close_device,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/input.c,769,input_disconnect_device,info,'__UNIQUE_ID_guard_497' is not actually initialized (unreached code).,uninitialized,drivers
+linux74_defconfig,drivers/input/input.c,769,input_disconnect_device,info,'__UNIQUE_ID_unlock_498' is not actually initialized (unreached code).,uninitialized,drivers
+linux74_defconfig,drivers/input/input.c,777,input_disconnect_device,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/input.c,1806,input_inhibit_device,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/input.c,1850,input_uninhibit_device,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/input.c,2268,__input_unregister_device,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/input.c,2356,input_device_tune_vals,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/input.c,2744,input_unregister_handle,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/ff-core.c,180,erase_effect,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/usb/host/xhci-ring.c,542,xhci_abort_cmd_ring,warn,unused return: flags = _raw_spin_lock_irqsave(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-ring.c,1806,xhci_handle_command_timeout,warn,unused return: usbsts = readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-ring.c,3812,xhci_queue_bulk_tx,warn,unused return: ret = prepare_transfer(),logic_other,drivers
+linux74_defconfig,drivers/input/keyboard/atkbd.c,1433,atkbd_attr_set_helper,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/mouse/psmouse-base.c,1473,psmouse_disconnect,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/input/mouse/psmouse-base.c,1461,psmouse_disconnect,warn,unused return: __UNIQUE_ID_guard_467 = class_mutex_constructor(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-hub.c,581,xhci_disable_port,warn,unused return: portsc = xhci_portsc_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-hub.c,631,xhci_clear_port_change_bit,warn,unused return: portsc = xhci_portsc_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-hub.c,1336,xhci_hub_control,warn,unused return: portsc = xhci_portsc_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-hub.c,1355,xhci_hub_control,warn,unused return: portsc = xhci_portsc_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-hub.c,1364,xhci_hub_control,warn,unused return: portsc = xhci_portsc_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-hub.c,1397,xhci_hub_control,warn,unused return: portsc = xhci_portsc_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-hub.c,1445,xhci_hub_control,warn,unused return: portsc = xhci_portsc_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-hub.c,1468,xhci_hub_control,warn,unused return: portsc = xhci_portsc_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-hub.c,1485,xhci_hub_control,warn,unused return: portsc = xhci_portsc_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-hub.c,1492,xhci_hub_control,warn,unused return: portsc = xhci_portsc_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-hub.c,1499,xhci_hub_control,warn,unused return: portsc = xhci_portsc_readl(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci-hub.c,1536,xhci_hub_control,warn,unused return: portsc = xhci_portsc_readl(),logic_other,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/netdev.c,6758,__e1000_shutdown,warn,unused return: retval = e1e_wphy_locked(),logic_other,drivers
+linux74_defconfig,drivers/usb/host/xhci.h,2521,xhci_decode_doorbell,warn,unused return: ret = sprintf(),logic_other,drivers
+linux74_defconfig,drivers/input/mouse/alps.c,912,alps_process_packet_v4,error,buffer overflow 'priv->multi_data' 6 <= s32max,bounds,drivers
+linux74_defconfig,drivers/net/ethernet/intel/e1000e/ptp.c,234,e1000e_systim_overflow_work,warn,unused return: ts = ns_to_timespec64(),logic_other,drivers
+linux74_defconfig,drivers/input/mouse/psmouse-smbus.c,267,psmouse_smbus_init,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/usb/storage/scsiglue.c,565,show_info,warn,inconsistent indenting,logic_other,drivers
+linux74_defconfig,drivers/usb/storage/initializers.c,88,usb_stor_huawei_e220_init,warn,unused return: result = usb_stor_control_msg(),logic_other,drivers
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_snps_hdmi_pll.c,79,get_ana_cp_int_prop,error,buffer overflow 'curve_freq_hz[c]' 8 <= s32max,bounds,drivers
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_snps_hdmi_pll.c,80,get_ana_cp_int_prop,error,buffer overflow 'curve_0[c]' 8 <= s32max,bounds,drivers
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_snps_hdmi_pll.c,82,get_ana_cp_int_prop,error,buffer overflow 'curve_freq_hz[c]' 8 <= s32max,bounds,drivers
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_snps_hdmi_pll.c,83,get_ana_cp_int_prop,error,buffer overflow 'curve_2[c]' 8 <= s32max,bounds,drivers
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_snps_hdmi_pll.c,85,get_ana_cp_int_prop,error,buffer overflow 'curve_freq_hz[c]' 8 <= s32max,bounds,drivers
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_snps_hdmi_pll.c,86,get_ana_cp_int_prop,error,buffer overflow 'curve_1[c]' 8 <= s32max,bounds,drivers
+linux74_defconfig,drivers/gpu/drm/i915/display/intel_snps_hdmi_pll.c,191,compute_hdmi_tmds_pll,error,buffer overflow 'curve_freq_hz[c]' 8 <= 8,bounds,drivers
+linux74_defconfig,drivers/i2c/busses/i2c-i801.c,748,i801_block_transaction_byte_by_byte,error,buffer overflow 'data->block' 34 <= 255,bounds,drivers
+linux74_defconfig,drivers/ptp/ptp_chardev.c,151,ptp_open,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/ptp/ptp_chardev.c,176,ptp_release,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/ptp/ptp_chardev.c,243,ptp_extts_request,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/ptp/ptp_chardev.c,298,ptp_perout_request,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/ptp/ptp_chardev.c,310,ptp_enable_pps,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/ptp/ptp_chardev.c,482,ptp_pin_setfunc,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/ptp/ptp_chardev.c,640,ptp_read,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/power/supply/power_supply_core.c,1860,__power_supply_register,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/power/supply/power_supply_core.c,1969,power_supply_unregister,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/gpu/drm/i915/pxp/intel_pxp.c,467,intel_pxp_key_check,warn,unused return: obj = to_intel_bo(),logic_other,drivers
+linux74_defconfig,drivers/hwmon/hwmon.c,273,hwmon_thermal_register_sensors,warn,unused return: drvdata = dev_get_drvdata(),logic_other,drivers
+linux74_defconfig,drivers/hwmon/hwmon.c,394,pec_store,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/thermal/thermal_core.c,1673,thermal_zone_get_zone_by_name,warn,unused return: ref = ERR_PTR(),logic_other,drivers
+linux74_defconfig,drivers/cpufreq/cpufreq.c,1236,cpufreq_policy_put_kobj,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/cpufreq/cpufreq.c,1785,cpufreq_remove_dev,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/cpufreq/amd-pstate.c,1097,amd_pstate_init_freq,warn,unused return: bios_min_freq = perf_to_freq(),logic_other,drivers
+linux74_defconfig,drivers/md/dm.c,748,open_table_device,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/md/dm.c,747,open_table_device,warn,unused return: bdev_file = bdev_file_open_by_dev(),logic_other,drivers
+linux74_defconfig,drivers/firmware/efi/efi.c,1143,efi_mem_reserve_persistent,error,we previously assumed 'efi_memreserve_root' could be null (see line 1136),null_deref,drivers
+linux74_defconfig,drivers/md/dm-table.c,1113,setup_indexes,error,buffer overflow 't->counts' 16 <= s32max,bounds,drivers
+linux74_defconfig,drivers/md/dm-table.c,2099,dm_table_set_restrictions,warn,unused return: old_limits = queue_limits_start_update(),logic_other,drivers
+linux74_defconfig,drivers/cpufreq/intel_pstate.c,1417,intel_pstate_resume,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/cpufreq/intel_pstate.c,3963,intel_pstate_init,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/cpufreq/intel_pstate.c,3961,intel_pstate_init,warn,unused return: rc = intel_pstate_register_driver(),logic_other,drivers
+linux74_defconfig,drivers/hid/hid-core.c,3039,hid_add_device,warn,inconsistent indenting,logic_other,drivers
+linux74_defconfig,drivers/mailbox/mailbox.c,94,tx_tick,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/mailbox/mailbox.c,134,txdone_hrtimer,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/mailbox/mailbox.c,350,mbox_clean_and_put_channel,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/mailbox/mailbox.c,374,__mbox_bind_client,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/mailbox/mailbox.c,486,mbox_request_channel,warn,unused return: chan = ERR_PTR(),logic_other,drivers
+linux74_defconfig,drivers/mailbox/mailbox.c,673,mbox_seq_show,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/hid/hid-ntrig.c,161,ntrig_report_version,warn,unused return: ret = ntrig_version_string(),logic_other,drivers
+linux74_defconfig,drivers/nvmem/core.c,552,nvmem_cell_entry_drop,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/nvmem/core.c,591,nvmem_cell_entry_add,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/nvmem/core.c,889,nvmem_layout_register,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/nvmem/core.c,887,nvmem_layout_register,warn,unused return: ret = (struct nvmem_layout)->add_cells(),logic_other,drivers
+linux74_defconfig,drivers/nvmem/core.c,917,nvmem_disconnect,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/hid/hid-sony.c,995,sixaxis_raw_event,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/hid/hid-sony.c,1186,rb4_ps5_guitar_raw_event,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/hid/hid-sony.c,1876,sony_battery_get_property,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/hid/hid-sony.c,2125,sony_cancel_work_sync,warn,ignoring unreachable code.,dead_code,drivers
+linux74_defconfig,drivers/hid/usbhid/hid-core.c,1667,hid_resume,warn,unused return: status = hid_resume_common(),logic_other,drivers
+linux74_defconfig,drivers/md/md.c,2642,bind_rdev_to_array,warn,unused return: err = sysfs_create_link(),logic_other,drivers
+linux74_defconfig,drivers/md/md.c,10878,check_sb_changes,warn,unused return: ret = remove_and_add_spares(),logic_other,drivers
+linux74_defconfig,arch/x86/boot/memory.c,29,detect_memory_e820,warn,'&buf' 2469277696 can't fit into 65535 'ireg.di',bounds,arch
+linux74_defconfig,arch/x86/boot/video-vesa.c,43,vesa_probe,warn,'&vginfo' 3855351808 can't fit into 65535 'ireg.di',bounds,arch
+linux74_defconfig,arch/x86/boot/video-vesa.c,67,vesa_probe,warn,'&vminfo' 1446055936 can't fit into 65535 'ireg.di',bounds,arch
+linux74_defconfig,arch/x86/boot/video-vesa.c,115,vesa_set_mode,warn,'&vminfo' 1446055936 can't fit into 65535 'ireg.di',bounds,arch
+linux74_defconfig,arch/x86/boot/cpu.c,28,cpu_name,error,format string overflow. buf_size: 6 length: 15,bounds,arch
+linux74_defconfig,arch/x86/boot/compressed/ident_map_64.c,299,set_clr_page_flags,warn,bitwise AND condition is false here,logic_other,arch
+linux74_defconfig,arch/x86/boot/compressed/ident_map_64.c,321,set_clr_page_flags,warn,bitwise AND condition is false here,logic_other,arch
+linux74_defconfig,arch/x86/boot/compressed/pgtable_64.c,148,configure_5level_paging,error,__builtin_memcpy() '&trampoline_32bit_src' too small (8 vs 160),logic_other,arch
+linux74_defconfig,arch/x86/boot/compressed/misc.c,386,early_sev_detect,warn,bitwise AND condition is false here,logic_other,arch
+linux74_defconfig,net/mac80211/mlme.c,1101,ieee80211_rearrange_tpe_psd,error,buffer overflow 'psd->power' 16 <= 509,bounds,net
+linux74_defconfig,net/mac80211/mlme.c,1115,ieee80211_rearrange_tpe_psd,error,buffer overflow 'tmp' 16 <= 509,bounds,net
+linux74_defconfig,net/mac80211/mlme.c,2754,ieee80211_send_assoc,warn,unused return: pos = ieee80211_add_wmm_info_ie(),logic_other,net
+linux74_defconfig,net/wireless/nl80211.c,1894,nl80211_parse_connkeys,warn,ignoring unreachable code.,dead_code,net
+linux74_defconfig,net/wireless/nl80211.c,4914,nl80211_send_iface,error,we previously assumed 'rdev->ops->get_channel' could be null (see line 4837),null_deref,net
+linux74_allmod_matched,kernel/irq/irqdesc.c,340,actions_show,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,include/linux/nodemask.h,261,__first_node,warn,unused return: __UNIQUE_ID_y__50 = find_first_bit(),logic_other,include
+linux74_allmod_matched,kernel/irq/manage.c,537,irq_affinity_notify,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,578,irq_set_affinity_notifier,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,655,irq_set_vcpu_affinity,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,685,__disable_irq_nosync,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,872,irq_set_irq_wake,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,985,irq_set_parent,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,1049,irq_thread_check_affinity,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,1993,__free_irq,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,2066,__cleanup_nmi,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,2345,request_nmi,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,2342,request_nmi,warn,unused return: retval = irq_nmi_setup(),logic_other,kernel
+linux74_allmod_matched,kernel/irq/manage.c,2397,irq_percpu_is_enabled,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,2460,__free_percpu_irq,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,2647,request_percpu_nmi,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,2742,irq_get_irqchip_state,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/manage.c,2787,irq_set_irqchip_state,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/resend.c,81,irq_sw_resend,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/resend.c,189,irq_inject_interrupt,warn,unused return: err = check_irq_resend(),logic_other,kernel
+linux74_allmod_matched,kernel/irq/chip.c,67,irq_set_irq_type,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/chip.c,82,irq_set_handler_data,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/chip.c,100,irq_set_msi_desc_off,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/chip.c,130,irq_set_chip_data,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/chip.c,592,handle_nested_irq,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/chip.c,655,handle_untracked_irq,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,mm/mempool.c,398,mempool_resize,warn,sizeof(void),logic_other,mm
+linux74_allmod_matched,kernel/irq/generic-chip.c,336,irq_domain_alloc_generic_chips,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/generic-chip.c,541,irq_setup_generic_chip,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,include/linux/nodemask.h,267,__next_node,warn,unused return: __UNIQUE_ID_y__53 = find_next_bit(),logic_other,include
+linux74_allmod_matched,kernel/irq/proc.c,98,irq_affinity_hint_proc_show,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,mm/fadvise.c,73,generic_fadvise,warn,signed overflow undefined. 'offset + len < len',logic_other,mm
+linux74_allmod_matched,kernel/irq/cpuhotplug.c,185,irq_migrate_all_off_this_cpu,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/pm.c,139,suspend_device_irqs,warn,ignoring unreachable code.,dead_code,kernel
+linux74_allmod_matched,kernel/irq/pm.c,137,suspend_device_irqs,warn,unused return: sync = suspend_device_irq(),logic_other,kernel
+linux74_allmod_matched,fs/smb/client/cifsfs.c,946,abort_reconnect,warn,ignoring unreachable code.,dead_code,fs
+linux74_allmod_matched,sound/core/seq/seq_clientmgr.c,129,client_use_ptr,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_clientmgr.c,245,seq_create_client1,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_clientmgr.c,259,seq_free_client1,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_clientmgr.c,297,seq_free_client,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_clientmgr.c,342,snd_seq_open,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_clientmgr.c,2294,snd_seq_ioctl,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_clientmgr.c,2292,snd_seq_ioctl,warn,unused return: err = (struct ioctl_handler)->func(),logic_other,sound
+linux74_allmod_matched,sound/core/seq/seq_compat.c,54,snd_seq_call_port_info_ioctl,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_compat.c,52,snd_seq_call_port_info_ioctl,warn,unused return: err = snd_seq_kernel_client_ctl(),logic_other,sound
+linux74_allmod_matched,sound/core/seq/seq_clientmgr.c,2358,snd_seq_create_kernel_client,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_clientmgr.c,2710,snd_sequencer_device_init,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_clientmgr.c,2708,snd_sequencer_device_init,warn,unused return: err = snd_register_device(),logic_other,sound
+linux74_allmod_matched,sound/core/seq/seq_memory.c,504,snd_seq_pool_done,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_queue.c,393,snd_seq_queue_set_owner,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_queue.c,690,snd_seq_info_queues_read,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_fifo.c,136,snd_seq_fifo_event_in,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_fifo.c,224,snd_seq_fifo_cell_putback,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_fifo.c,270,snd_seq_fifo_resize,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_timer.c,75,snd_seq_timer_delete,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_timer.c,164,snd_seq_timer_interrupt,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_timer.c,301,snd_seq_timer_open,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_timer.c,321,snd_seq_timer_close,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_ports.c,301,snd_seq_delete_port,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_ports.c,650,snd_seq_port_disconnect,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_midi.c,89,snd_midi_input_event,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_midi.c,156,event_process_midi,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_ump_client.c,501,snd_seq_ump_probe,error,buffer overflow 'client->ump_info' 33 <= 256,bounds,sound
+linux74_allmod_matched,sound/core/seq/seq_virmidi.c,206,snd_virmidi_input_open,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/seq_virmidi.c,252,snd_virmidi_input_close,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,drivers/media/rc/rc-main.c,265,ir_free_table,warn,ignoring unreachable code.,dead_code,drivers
+linux74_allmod_matched,drivers/media/rc/rc-main.c,524,ir_setkeytable,warn,ignoring unreachable code.,dead_code,drivers
+linux74_allmod_matched,drivers/media/rc/rc-main.c,1977,rc_register_device,warn,ignoring unreachable code.,dead_code,drivers
+linux74_allmod_matched,sound/core/seq/oss/seq_oss_synth.c,121,snd_seq_oss_synth_probe,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/oss/seq_oss_synth.c,155,snd_seq_oss_synth_remove,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,fs/smb/client/connect.c,190,cifs_signal_cifsd_for_reconnect,warn,ignoring unreachable code.,dead_code,fs
+linux74_allmod_matched,fs/smb/client/connect.c,2730,drop_mnt_ref,warn,ignoring unreachable code.,dead_code,fs
+linux74_allmod_matched,fs/smb/client/connect.c,4542,cifs_sb_tlink,warn,ignoring unreachable code.,dead_code,fs
+linux74_allmod_matched,fs/smb/client/connect.c,4546,cifs_sb_tlink,warn,ignoring unreachable code.,dead_code,fs
+linux74_allmod_matched,sound/core/seq/oss/seq_oss_midi.c,221,snd_seq_oss_midi_check_exit_port,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/oss/seq_oss_midi.c,581,send_midi_event,warn,unused return: len = snd_seq_oss_timer_start(),logic_other,sound
+linux74_allmod_matched,sound/core/seq/oss/seq_oss_readq.c,77,snd_seq_oss_readq_clear,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,sound/core/seq/oss/seq_oss_readq.c,244,snd_seq_oss_readq_put_timestamp,warn,ignoring unreachable code.,dead_code,sound
+linux74_allmod_matched,include/linux/nodemask.h,261,__first_node,warn,unused return: __UNIQUE_ID_y__51 = find_first_bit(),logic_other,include
+linux74_allmod_matched,include/linux/nodemask.h,267,__next_node,warn,unused return: __UNIQUE_ID_y__54 = find_next_bit(),logic_other,include
+linux74_allmod_matched,fs/smb/client/file.c,1946,cifs_reopen_file,warn,ignoring unreachable code.,dead_code,fs
+linux74_allmod_matched,fs/smb/client/file.c,1919,cifs_reopen_file,warn,unused return: rc = smb311_posix_get_inode_info(),logic_other,fs
+linux74_allmod_matched,fs/smb/client/file.c,1922,cifs_reopen_file,warn,unused return: rc = cifs_get_inode_info_unix(),logic_other,fs
+linux74_allmod_matched,fs/smb/client/file.c,1924,cifs_reopen_file,warn,unused return: rc = cifs_get_inode_info(),logic_other,fs
+linux74_allmod_matched,fs/smb/client/file.c,3969,cifs_oplock_break,warn,ignoring unreachable code.,dead_code,fs
+linux74_allmod_matched,fs/smb/client/inode.c,2112,__cifs_unlink,warn,unused return: cifs_inode = CIFS_I(),logic_other,fs
+linux74_allmod_matched,mm/vmstat.c,2171,vmstat_shepherd,warn,ignoring unreachable code.,dead_code,mm
+linux74_allmod_matched,fs/smb/client/transport.c,184,smb_send_kvec,warn,ignoring unreachable code.,dead_code,fs
+linux74_allmod_matched,fs/smb/client/transport.c,176,smb_send_kvec,warn,unused return: rc = sock_sendmsg(),logic_other,fs
+linux74_allmod_matched,fs/smb/client/transport.c,1165,compound_send_recv,error,we previously assumed 'resp_iov' could be null (see line 1141),null_deref,fs
+linux74_allmod_matched,drivers/net/ethernet/broadcom/bnx2x/bnx2x_link.c,5642,bnx2x_link_settings_status,warn,signedness bug returning '(-22)',logic_other,drivers
+linux74_allmod_matched,drivers/net/ethernet/broadcom/bnx2x/bnx2x_link.c,10398,bnx2x_848x3_config_init,warn,unused return: rc = bnx2x_848xx_cmn_config_init(),logic_other,drivers
+linux74_allmod_matched,drivers/net/ethernet/broadcom/bnx2x/bnx2x_stats.c,1527,bnx2x_prep_fw_stats_req,error,buffer overflow 'bp->fw_stats_req->query' 139 <= s32max,bounds,drivers
+linux74_allmod_matched,drivers/net/ethernet/broadcom/bnx2x/bnx2x_stats.c,1544,bnx2x_prep_fw_stats_req,error,buffer overflow 'bp->fw_stats_req->query' 139 <= s32max,bounds,drivers
+linux74_allmod_matched,drivers/net/ethernet/broadcom/bnx2x/bnx2x_ethtool.c,432,bnx2x_set_link_ksettings,warn,unused return: cfg_idx = bnx2x_get_link_cfg_idx(),logic_other,drivers
+linux74_allmod_matched,mm/gup.c,1611,fixup_user_fault,error,we previously assumed 'unlocked' could be null (see line 1587),null_deref,mm
+linux74_allmod_matched,drivers/net/ethernet/broadcom/bnx2x/bnx2x_sriov.c,1888,bnx2x_iov_adjust_stats_req,error,buffer overflow 'bp->fw_stats_req->query' 139 <= s32max,bounds,drivers
+linux74_allmod_matched,mm/memory.c,3076,__vm_insert_mixed,warn,ignoring unreachable code.,dead_code,mm
+linux74_allmod_matched,include/linux/mm.h,4615,vm_end_gap,warn,bitwise AND condition is false here,logic_other,include
+linux74_allmod_matched,fs/smb/client/cifs_spnego.c,178,cifs_get_spnego_key,warn,ignoring unreachable code.,dead_code,fs
+linux74_allmod_matched,fs/smb/client/cifs_spnego.c,177,cifs_get_spnego_key,warn,unused return: spnego_key = request_key(),logic_other,fs
+linux74_allmod_matched,mm/vmalloc.c,173,vmap_try_huge_pmd,warn,ignoring unreachable code.,dead_code,mm
+linux74_allmod_matched,mm/vmalloc.c,230,vmap_try_huge_pud,warn,ignoring unreachable code.,dead_code,mm
+linux74_allmod_matched,mm/vmalloc.c,4174,__vmalloc_node_range_noprof,warn,bitwise AND condition is false here,logic_other,mm
+linux74_allmod_matched,mm/vmalloc.c,4187,__vmalloc_node_range_noprof,warn,bitwise AND condition is false here,logic_other,mm
+linux74_allmod_matched,mm/mempolicy.c,2913,__mpol_equal,warn,ignoring unreachable code.,dead_code,mm
+linux74_allmod_matched,mm/migrate.c,2616,do_pages_stat,warn,sizeof(void),logic_other,mm
+linux74_allmod_matched,mm/kasan/kasan_test_c.c,961,rcu_uaf_reclaim,warn,statement has no effect 'fp->i',logic_other,mm
+linux74_allmod_matched,mm/kasan/kasan_test_c.c,999,workqueue_uaf,warn,statement has no effect 'work->data',logic_other,mm
+linux74_allmod_matched,mm/kasan/kasan_test_c.c,1695,kasan_global_oob_right,error,buffer overflow 'array' 10 <= 13,bounds,mm
+linux74_allmod_matched,mm/kasan/kasan_test_c.c,2314,copy_user_test_oob,warn,unused return: unused = copy_from_user(),logic_other,mm
+linux74_allmod_matched,mm/kasan/kasan_test_c.c,2316,copy_user_test_oob,warn,unused return: unused = copy_to_user(),logic_other,mm
+linux74_allmod_matched,mm/kasan/kasan_test_c.c,2318,copy_user_test_oob,warn,unused return: unused = __copy_from_user(),logic_other,mm
+linux74_allmod_matched,mm/kasan/kasan_test_c.c,2320,copy_user_test_oob,warn,unused return: unused = __copy_to_user(),logic_other,mm
+linux74_allmod_matched,mm/kasan/kasan_test_c.c,2322,copy_user_test_oob,warn,unused return: unused = __copy_from_user_inatomic(),logic_other,mm
+linux74_allmod_matched,mm/kasan/kasan_test_c.c,2324,copy_user_test_oob,warn,unused return: unused = __copy_to_user_inatomic(),logic_other,mm
+linux74_allmod_matched,mm/kasan/kasan_test_c.c,2334,copy_user_test_oob,warn,unused return: unused = strncpy_from_user(),logic_other,mm
+linux74_allmod_matched,mm/khugepaged.c,1569,collapse_anon,warn,unused return: order = max_order_from_offset(),logic_other,mm
+linux74_allmod_matched,mm/memcontrol.c,6057,__mem_cgroup_try_charge_swap,warn,ignoring unreachable code.,dead_code,mm
+linux74_allmod_matched,mm/memory-failure.c,2373,memory_failure_pfn,warn,ignoring unreachable code.,dead_code,mm
+linux74_allmod_matched,mm/page_isolation.c,219,set_migratetype_isolate,warn,ignoring unreachable code.,dead_code,mm
+linux74_allmod_matched,mm/numa_memblks.c,109,numa_set_distance,error,we previously assumed 'numa_distance' could be null (see line 92),null_deref,mm
+linux74_allmod_matched,mm/numa_memblks.c,164,numa_remove_memblk_from,error,buffer overflow 'mi->blk' 2048 <= s32max,bounds,mm
+linux74_allmod_matched,mm/damon/ops-common.c,533,damos_ops_has_filter,warn,ignoring unreachable code.,dead_code,mm
+linux74_allmod_matched,mm/damon/core.c,166,damon_has_prep,warn,ignoring unreachable code.,dead_code,mm
+linux74_allmod_matched,drivers/net/ethernet/broadcom/bnx2x/bnx2x_main.c,1485,bnx2x_poll_hw_usage_counters,error,buffer overflow 'dmae_reg_go_c' 16 <= 135,bounds,drivers
+linux74_allmod_matched,drivers/net/ethernet/broadcom/bnx2x/bnx2x_main.c,7991,bnx2x_init_hw_func,warn,unused return: cdu_ilt_start = bnx2x_iov_init_ilt(),logic_other,drivers
+linux74_allmod_matched,drivers/net/ethernet/broadcom/bnx2x/bnx2x_main.c,9350,bnx2x_chip_cleanup,warn,unused return: rc = bnx2x_clean_tx_queue(),logic_other,drivers
+linux74_allmod_matched,drivers/net/ethernet/broadcom/bnx2x/bnx2x_cmn.c,2417,bnx2x_nic_load_no_mcp,error,buffer overflow 'bnx2x_load_count[path]' 3 <= s32max,bounds,drivers
+linux74_allmod_matched,drivers/net/ethernet/broadcom/bnx2x/bnx2x_cmn.c,2423,bnx2x_nic_load_no_mcp,error,buffer overflow 'bnx2x_load_count[path]' 3 <= s32max,bounds,drivers

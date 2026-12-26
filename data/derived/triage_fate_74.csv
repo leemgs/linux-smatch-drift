@@ -1,0 +1,8 @@
+item_id,file_2012,func,sites_in_2012_snapshot,file_74,file_exists_74,func_symbol_present_74,checked_2026,check_status_2026,diagnostics_2026_in_scope,diagnostics_2026_in_func,first_2026_message
+T1,mm/memblock.c,__next_mem_pfn_range,1,mm/memblock.c,1,1,1,completed,0,0,
+T2,kernel/irq/manage.c,irq_thread,1,kernel/irq/manage.c,1,1,1,completed,0,0,
+T3,fs/ext4/move_extent.c,mext_replace_branches,1,fs/ext4/move_extent.c,1,0,1,completed,0,0,
+T4,lib/radix-tree.c,radix_tree_tag_get,1,lib/radix-tree.c,1,1,1,completed,0,0,
+FIX1,drivers/net/ethernet/broadcom/bnx2x/bnx2x_cmn.c,bnx2x_tpa_stop,1,drivers/net/ethernet/broadcom/bnx2x/bnx2x_cmn.c,1,1,1,completed,0,0,
+FIX2,fs/cifs/connect.c,cifs_construct_tcon,1,fs/smb/client/connect.c,1,1,1,completed,0,0,
+SEQ,sound/core/seq/seq_prioq.c,,4,sound/core/seq/seq_prioq.c,1,,1,completed,0,,

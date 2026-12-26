@@ -8,6 +8,7 @@ Outputs (figures/):
 from __future__ import annotations
 
 import csv
+import json
 from pathlib import Path
 
 import matplotlib
@@ -184,7 +185,101 @@ def fig2():
     plt.close(fig)
 
 
+def fig3():
+    """R3 longitudinal figure: 2012 rc4 vs 2026 7.4 (classes, fate, per-1k rate).
+
+    Designed at its printed width (5.5 in) so every label stays >= 7 pt.
+    """
+    cls = read_csv("longitudinal_class_compare.csv")
+    fate = {r["fate"]: int(r["sites"]) for r in read_csv("fate_summary.csv")}
+    summ = json.loads((ROOT / "data" / "derived" / "analysis_summary_linux74.json").read_text())
+    mc = summ["matched_core"]
+
+    fig = plt.figure(figsize=(5.5, 1.62))
+    gs = gridspec.GridSpec(1, 3, width_ratios=[1.30, 1.02, 0.72], wspace=0.80,
+                           left=0.105, right=0.995, bottom=0.215, top=0.955)
+
+    # ---- (a) class shares 2012 vs 2026
+    short = {"null_deref": "Null", "dead_code": "Dead code", "bounds": "Bounds",
+             "uninitialized": "Uninit", "logic_other": "Other",
+             "memory_leak": "Leak", "lock_imbalance": "Lock"}
+    labels = [short[r["warning_class"]] for r in cls][::-1]
+    s12 = [float(r["share_2012_pct"]) for r in cls][::-1]
+    s26 = [float(r["share_2026_pct"]) for r in cls][::-1]
+    y = list(range(len(labels)))
+    h = 0.36
+    ax = fig.add_subplot(gs[0, 0])
+    ax.barh([i + h / 2 for i in y], s12, height=h, color=C_ERR, label="2012")
+    ax.barh([i - h / 2 for i in y], s26, height=h, color=C_WARN, label="2026")
+    ax.set_yticks(y)
+    ax.set_yticklabels(labels, fontsize=7.2)
+    ax.set_xlim(0, 92)
+    for i, (a, b) in enumerate(zip(s12, s26)):
+        ax.text(max(a, b) + 1.0, i, f"{a:.1f}/{b:.1f}", va="center", ha="left", fontsize=7.0)
+    ax.set_xlabel("Share of distinct sites (%)", fontsize=7.2)
+    ax.set_title("(a) Class share, 2012 vs. 2026", loc="left", fontsize=7.5)
+    ax.legend(loc="lower right", frameon=False, handlelength=1.0, borderaxespad=0.1, fontsize=7.0)
+    ax.tick_params(labelsize=7.0, length=2)
+    for sp in ("top", "right"):
+        ax.spines[sp].set_visible(False)
+
+    # ---- (b) 14-year fate of the 971 v3.3-rc4 distinct sites
+    cats = [
+        ("Persists", fate["persists_same_message"] + fate["persists_same_class"], C_GONE),
+        ("Not reported", fate["no_longer_reported"], "#5f80ad"),
+        ("Out of scope", fate["file_exists_out_of_scope"], C_INFO),
+        ("Func absent", fate["function_symbol_absent"], C_WARN),
+        ("File removed", fate["file_removed_or_moved"], "#8f8f8f"),
+    ]
+    cat_lab = [c[0] for c in cats][::-1]
+    cat_val = [c[1] for c in cats][::-1]
+    cat_col = [c[2] for c in cats][::-1]
+    axb = fig.add_subplot(gs[0, 1])
+    yb = list(range(len(cat_lab)))
+    axb.barh(yb, cat_val, color=cat_col, height=0.66)
+    axb.set_yticks(yb)
+    axb.set_yticklabels(cat_lab, fontsize=7.2)
+    axb.set_xlim(0, 700)
+    for i, v in enumerate(cat_val):
+        axb.text(v + 10, i, f"{v} ({100.0 * v / 971:.1f}%)", va="center", ha="left", fontsize=7.0)
+    axb.set_xlabel("v3.3-rc4 sites (n = 971)", fontsize=7.2)
+    axb.set_title("(b) 14-year fate in 7.4", loc="left", fontsize=7.5)
+    axb.tick_params(axis="x", labelsize=7.0, length=2)
+    axb.tick_params(axis="y", length=2)
+    for sp in ("top", "right"):
+        axb.spines[sp].set_visible(False)
+
+    # ---- (c) sites per 1,000 checked files
+    axc = fig.add_subplot(gs[0, 2])
+    groups = ["All", "Matched"]
+    v12 = [173.8, mc["sites_per_1000_2012"]]
+    v26 = [392.7, mc["sites_per_1000_2026"]]
+    x = [0, 1]
+    w = 0.36
+    b1 = axc.bar([i - w / 2 for i in x], v12, width=w, color=C_ERR, label="2012")
+    b2 = axc.bar([i + w / 2 for i in x], v26, width=w, color=C_WARN, label="2026")
+    for bars in (b1, b2):
+        for r in bars:
+            axc.text(r.get_x() + r.get_width() / 2, r.get_height() + 10, f"{r.get_height():.0f}",
+                     ha="center", va="bottom", fontsize=7.0)
+    axc.set_xticks(x)
+    axc.set_xticklabels(groups, fontsize=7.0)
+    axc.set_ylim(0, 600)
+    axc.set_ylabel("Sites / 1,000 files", fontsize=7.2)
+    axc.set_title("(c) Site density", loc="left", fontsize=7.5)
+    axc.legend(loc="upper left", frameon=False, handlelength=0.9, borderaxespad=0.05, fontsize=7.0)
+    axc.tick_params(labelsize=7.0, length=2)
+    for sp in ("top", "right"):
+        axc.spines[sp].set_visible(False)
+
+    with plt.rc_context({"savefig.bbox": "standard"}):
+        fig.savefig(FIG / "fig3_longitudinal.pdf")
+        fig.savefig(FIG / "fig3_longitudinal.png", dpi=300)
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     fig1()
     fig2()
+    fig3()
     print("figures written to", FIG)

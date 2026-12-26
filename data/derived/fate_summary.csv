@@ -1,0 +1,8 @@
+fate,sites,share_of_971_pct,share_of_recheckable_pct
+persists_same_message,21,2.2,12.7
+persists_same_class,6,0.6,3.6
+reported_other_class,0,0.0,0.0
+no_longer_reported,138,14.2,83.6
+file_exists_out_of_scope,440,45.3,
+function_symbol_absent,110,11.3,
+file_removed_or_moved,256,26.4,

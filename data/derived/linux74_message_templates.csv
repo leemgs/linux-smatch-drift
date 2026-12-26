@@ -1,0 +1,316 @@
+run_id,template,distinct,error,warn,info
+linux74_defconfig,ignoring unreachable code.,435,0,435,0
+linux74_defconfig,buffer overflow 'X' N <= N,86,86,0,0
+linux74_defconfig,buffer overflow 'X' N <= s32max,61,61,0,0
+linux74_defconfig,we previously assumed 'X' could be null (see line N),54,54,0,0
+linux74_defconfig,bitwise AND condition is false here,47,0,47,0
+linux74_defconfig,inconsistent indenting,27,0,27,0
+linux74_defconfig,sizeof(NUMBER)?,21,0,21,0
+linux74_defconfig,unused return: v = apic_read(),18,0,18,0
+linux74_defconfig,format string overflow. buf_size: N length: N,16,16,0,0
+linux74_defconfig,we never enter this loop,15,0,15,0
+linux74_defconfig,sizeof(void),14,0,14,0
+linux74_defconfig,unused return: portsc = xhci_portsc_readl(),12,0,12,0
+linux74_defconfig,unused return: p = xdr_encode_hyper(),11,0,11,0
+linux74_defconfig,signed overflow undefined. 'X',10,0,10,0
+linux74_defconfig,unused return: gt__ = rps_to_gt(),8,0,8,0
+linux74_defconfig,'X' N can'X'ireg.di',7,0,7,0
+linux74_defconfig,unused return: p = xdr_decode_hyper(),7,0,7,0
+linux74_defconfig,'X' is not actually initialized (unreached code).,5,0,0,5
+linux74_defconfig,potential negative subtraction from max 'X',5,0,5,0
+linux74_defconfig,buffer overflow 'X' N <= u32max,5,5,0,0
+linux74_defconfig,unused return: val = packet_sock_flag(),5,0,5,0
+linux74_defconfig,unused return: guc_class = engine_class_to_guc_class(),5,0,5,0
+linux74_defconfig,testing array offset 'X' after use.,4,4,0,0
+linux74_defconfig,maybe use && instead of &,4,0,4,0
+linux74_defconfig,assigning (-N) to unsigned variable 'X',4,0,4,0
+linux74_defconfig,was 'X' instead of 'X',3,0,3,0
+linux74_defconfig,missing error code? 'X',3,0,3,0
+linux74_defconfig,unsigned 'X' is never less than zero.,3,0,3,0
+linux74_defconfig,unused return: err = snd_ctl_tlv_ioctl(),3,0,3,0
+linux74_defconfig,potential memory corrupting cast N vs N bytes,2,0,2,0
+linux74_defconfig,mask and shift to zero: expr='X',2,0,2,0
+linux74_defconfig,variable dereferenced before check 'X' (see line N),2,0,2,0
+linux74_defconfig,unused return: file = filp_open(),2,0,2,0
+linux74_defconfig,unused return: ret = __dl_server_attach_bw_locked(),2,0,2,0
+linux74_defconfig,replace while loop with if statement?,2,0,2,0
+linux74_defconfig,unused return: ret = page_counter_set_max(),2,0,2,0
+linux74_defconfig,unused return: ee_len = ext4_ext_get_actual_len(),2,0,2,0
+linux74_defconfig,unused return: ret = PTR_ERR(),2,0,2,0
+linux74_defconfig,always true condition 'X',2,0,2,0
+linux74_defconfig,unused return: iter = rb_prev(),2,0,2,0
+linux74_defconfig,unused return: is_stale = __io_napi_do_busy_loop(),2,0,2,0
+linux74_defconfig,unused return: res_name = pci_resource_name(),2,0,2,0
+linux74_defconfig,shift has higher precedence than mask 'X' & 'X',2,0,2,0
+linux74_defconfig,unused return: echoed = __process_echoes(),2,0,2,0
+linux74_defconfig,unused return: timeout = schedule_timeout(),2,0,2,0
+linux74_defconfig,unused return: state = ERR_PTR(),2,0,2,0
+linux74_defconfig,unused return: net = seq_file_net(),2,0,2,0
+linux74_defconfig,unused return: pb = __platform_mask_bit(),2,0,2,0
+linux74_defconfig,unused return: iph = ip_hdr(),2,0,2,0
+linux74_defconfig,unused return: vaddr = __px_vaddr(),2,0,2,0
+linux74_defconfig,unused return: sg = __sg_next(),2,0,2,0
+linux74_defconfig,unused return: ret_val = e1000e_read_phy_reg_mdic(),2,0,2,0
+linux74_defconfig,unused return: flags = smap_save(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_y__48 = find_first_bit(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_y__51 = find_next_bit(),1,0,1,0
+linux74_defconfig,unused return: access_ret = arch_make_folio_accessible(),1,0,1,0
+linux74_defconfig,unused return: nr = syscall_get_nr(),1,0,1,0
+linux74_defconfig,unused return: sd = super_dev_find(),1,0,1,0
+linux74_defconfig,unused return: order = pfn_to_section_compound_order(),1,0,1,0
+linux74_defconfig,unused return: die_id = uncore_device_to_die(),1,0,1,0
+linux74_defconfig,unused return: busy_start = busy_loop_current_time(),1,0,1,0
+linux74_defconfig,unused return: node = ns_tree_node_add(),1,0,1,0
+linux74_defconfig,unused return: calltime = ktime_get(),1,0,1,0
+linux74_defconfig,unused return: starttime = ktime_get(),1,0,1,0
+linux74_defconfig,unused return: ret = do_statmount(),1,0,1,0
+linux74_defconfig,unused return: ret = do_listmount(),1,0,1,0
+linux74_defconfig,check sign expansion for 'X',1,0,1,0
+linux74_defconfig,unused return: preempt_disable_ip = get_preempt_disable_ip(),1,0,1,0
+linux74_defconfig,unused return: rq = context_switch(),1,0,1,0
+linux74_defconfig,impossible condition 'X',1,0,1,0
+linux74_defconfig,unused return: ret = __percpu_counter_init_many(),1,0,1,0
+linux74_defconfig,unused return: time_slice = (struct sched_class)->get_rr_interval(),1,0,1,0
+linux74_defconfig,unused return: apei_err = apei_write_mce(),1,0,1,0
+linux74_defconfig,unused return: pteval = huge_ptep_get(),1,0,1,0
+linux74_defconfig,unused return: sd_id = cpumask_first(),1,0,1,0
+linux74_defconfig,unused return: owner = rt_mutex_owner(),1,0,1,0
+linux74_defconfig,unused return: prev = vma_prev(),1,0,1,0
+linux74_defconfig,unused return: icr = apic_icr_read(),1,0,1,0
+linux74_defconfig,unused return: f = open_exec(),1,0,1,0
+linux74_defconfig,unused return: state = irqentry_enter(),1,0,1,0
+linux74_defconfig,unused return: retval = irq_nmi_setup(),1,0,1,0
+linux74_defconfig,unused return: of_node = irq_domain_get_of_node(),1,0,1,0
+linux74_defconfig,unused return: sync = suspend_device_irq(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_guard_1371 = class_no_notify_signal_constructor(),1,0,1,0
+linux74_defconfig,unused return: old_tb = __swap_table_get(),1,0,1,0
+linux74_defconfig,unused return: ret = __change_page_attr_set_clr(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_y__60 = find_first_bit(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_y__63 = find_next_bit(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_y__40 = find_first_bit(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_y__43 = find_next_bit(),1,0,1,0
+linux74_defconfig,unused return: __kcsan_scoped_1427_dummy_p = kcsan_begin_scoped_access(),1,0,1,0
+linux74_defconfig,unused return: __kcsan_scoped_1431_dummy_p = kcsan_begin_scoped_access(),1,0,1,0
+linux74_defconfig,unused return: __kcsan_scoped_1470_dummy_p = kcsan_begin_scoped_access(),1,0,1,0
+linux74_defconfig,unused return: ret = folio_ref_freeze(),1,0,1,0
+linux74_defconfig,unused return: page_order = get_order(),1,0,1,0
+linux74_defconfig,unused return: vsize = task_vsize(),1,0,1,0
+linux74_defconfig,unused return: tty_pgrp = pid_nr_ns(),1,0,1,0
+linux74_defconfig,unused return: tty_nr = new_encode_dev(),1,0,1,0
+linux74_defconfig,unused return: sid = task_session_nr_ns(),1,0,1,0
+linux74_defconfig,unused return: ppid = task_ppid_nr_ns(),1,0,1,0
+linux74_defconfig,unused return: pgid = task_pgrp_nr_ns(),1,0,1,0
+linux74_defconfig,unused return: migrating = test_and_set_bit_lock(),1,0,1,0
+linux74_defconfig,double free of 'X' (line N),1,1,0,0
+linux74_defconfig,unused return: link = find_entry(),1,0,1,0
+linux74_defconfig,unused return: inode = kernfs_get_inode(),1,0,1,0
+linux74_defconfig,unused return: knparent = find_next_ancestor(),1,0,1,0
+linux74_defconfig,unused return: gen = kernfs_id_gen(),1,0,1,0
+linux74_defconfig,unused return: ret = __timekeeping_inject_offset(),1,0,1,0
+linux74_defconfig,unused return: wd_ts0 = (struct clocksource)->read(),1,0,1,0
+linux74_defconfig,unused return: cs_ts = (struct clocksource)->read(),1,0,1,0
+linux74_defconfig,unused return: wd_ts1 = (struct clocksource)->read(),1,0,1,0
+linux74_defconfig,unused return: cookie = netfs_i_cookie(),1,0,1,0
+linux74_defconfig,unused return: firstexp = __tmigr_cpu_deactivate(),1,0,1,0
+linux74_defconfig,unused return: part = netfs_limit_iter(),1,0,1,0
+linux74_defconfig,unused return: ret = cgroup_attach_permissions(),1,0,1,0
+linux74_defconfig,unused return: memflags = blk_mq_freeze_queue(),1,0,1,0
+linux74_defconfig,unused return: ws = bt_wait_ptr(),1,0,1,0
+linux74_defconfig,unused return: raw_inode = ext4_raw_inode(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_x__584 = clock_t_to_jiffies(),1,0,1,0
+linux74_defconfig,unused return: wakeup = rb_num_of_entries(),1,0,1,0
+linux74_defconfig,unused return: lost = atomic_inc_return(),1,0,1,0
+linux74_defconfig,unused return: iter = rb_next(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_v__915 = div64_u64(),1,0,1,0
+linux74_defconfig,unused return: r = sprintf(),1,0,1,0
+linux74_defconfig,unused return: ts = current_time(),1,0,1,0
+linux74_defconfig,unused return: ep = alloc_event_probe(),1,0,1,0
+linux74_defconfig,unused return: ifq = xa_find(),1,0,1,0
+linux74_defconfig,unused return: _pmu = __must_check_fn(),1,0,1,0
+linux74_defconfig,unused return: pmu = idr_find(),1,0,1,0
+linux74_defconfig,signedness bug returning 'X',1,0,1,0
+linux74_defconfig,unused return: err = __snd_ctl_add_replace(),1,0,1,0
+linux74_defconfig,unused return: err = (struct snd_hwdep_ops)->release(),1,0,1,0
+linux74_defconfig,unused return: resolution = snd_timer_hw_resolution(),1,0,1,0
+linux74_defconfig,unused return: ret = pcie_bwctrl_change_speed(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_guard_528 = class_mutex_constructor(),1,0,1,0
+linux74_defconfig,unused return: p = xdr_encode_nfstime4(),1,0,1,0
+linux74_defconfig,unused return: p = xdr_inline_decode(),1,0,1,0
+linux74_defconfig,unused return: result = snd_pcm_stop(),1,0,1,0
+linux74_defconfig,unused return: ret = rewind_appl_ptr(),1,0,1,0
+linux74_defconfig,unused return: ret = forward_appl_ptr(),1,0,1,0
+linux74_defconfig,unused return: rkey = nfs_idmap_request_key(),1,0,1,0
+linux74_defconfig,unused return: err = (struct ioctl_handler)->func(),1,0,1,0
+linux74_defconfig,unused return: err = snd_seq_kernel_client_ctl(),1,0,1,0
+linux74_defconfig,unused return: err = snd_register_device(),1,0,1,0
+linux74_defconfig,unused return: rv = acpi_os_map_generic_address(),1,0,1,0
+linux74_defconfig,unused return: status = acpi_install_table_handler(),1,0,1,0
+linux74_defconfig,unused return: err = hda_widget_sysfs_init(),1,0,1,0
+linux74_defconfig,unused return: err = azx_get_response(),1,0,1,0
+linux74_defconfig,unused return: bdev_file = bdev_file_open_by_path(),1,0,1,0
+linux74_defconfig,unused return: be = ext_try_to_merge_left(),1,0,1,0
+linux74_defconfig,unused return: be = ext_try_to_merge_right(),1,0,1,0
+linux74_defconfig,unused return: err = ff_layout_track_ds_error(),1,0,1,0
+linux74_defconfig,unused return: session = get_pid(),1,0,1,0
+linux74_defconfig,unused return: num = (struct tty_operations)->write(),1,0,1,0
+linux74_defconfig,unused return: num = inq_canon(),1,0,1,0
+linux74_defconfig,unused return: num = read_cnt(),1,0,1,0
+linux74_defconfig,unused return: sbi = EXT4_SB(),1,0,1,0
+linux74_defconfig,unused return: inode = nlmsvc_file_inode(),1,0,1,0
+linux74_defconfig,unused return: v9inode = V9FS_I(),1,0,1,0
+linux74_defconfig,unused return: dict = ZSTD_DDict_dictContent(),1,0,1,0
+linux74_defconfig,unused return: dictSize = ZSTD_DDict_dictSize(),1,0,1,0
+linux74_defconfig,unused return: v9ses = v9fs_dentry2v9ses(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_guard_482 = class_mutex_constructor(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_y__54 = find_first_zero_bit(),1,0,1,0
+linux74_defconfig,unused return: extended_info_available = _test_bit(),1,0,1,0
+linux74_defconfig,unused return: sid = pid_vnr(),1,0,1,0
+linux74_defconfig,unused return: index = devpts_new_index(),1,0,1,0
+linux74_defconfig,unused return: vc = vc_deallocate(),1,0,1,0
+linux74_defconfig,unused return: size = vcs_size(),1,0,1,0
+linux74_defconfig,unused return: data = mouse_reporting(),1,0,1,0
+linux74_defconfig,unused return: bind = con_is_bound(),1,0,1,0
+linux74_defconfig,unused return: ret = (struct uart_port)->rs485_config(),1,0,1,0
+linux74_defconfig,unused return: ret = uart_get_lsr_info(),1,0,1,0
+linux74_defconfig,unused return: ret = uart_get_rs485_config(),1,0,1,0
+linux74_defconfig,unused return: ret = uart_set_rs485_config(),1,0,1,0
+linux74_defconfig,unused return: ret = uart_set_iso7816_config(),1,0,1,0
+linux74_defconfig,unused return: ret = uart_get_iso7816_config(),1,0,1,0
+linux74_defconfig,unused return: ret = (struct uart_ops)->ioctl(),1,0,1,0
+linux74_defconfig,unused return: status = (struct uart_ops)->get_mctrl(),1,0,1,0
+linux74_defconfig,unused return: console = uart_console_registered(),1,0,1,0
+linux74_defconfig,unused return: save_ICP = inb_p(),1,0,1,0
+linux74_defconfig,unused return: save_mcr = serial8250_in_MCR(),1,0,1,0
+linux74_defconfig,unused return: save_ier = serial_in(),1,0,1,0
+linux74_defconfig,unused return: status = serial8250_modem_status(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_x__639 = __roundup_pow_of_two(),1,0,1,0
+linux74_defconfig,unused return: t = nlmsg_data(),1,0,1,0
+linux74_defconfig,unused return: ret_overrun = hrtimer_forward_now(),1,0,1,0
+linux74_defconfig,unused return: error = dev_set_name(),1,0,1,0
+linux74_defconfig,unused return: ret = driver_probe_device(),1,0,1,0
+linux74_defconfig,unused return: pi = __platform_mask_index(),1,0,1,0
+linux74_defconfig,unused return: mem = ERR_PTR(),1,0,1,0
+linux74_defconfig,unused return: ret = firmware_fallback_sysfs(),1,0,1,0
+linux74_defconfig,unused return: ret = assign_fw(),1,0,1,0
+linux74_defconfig,unused return: next_ext = mei_ext_next(),1,0,1,0
+linux74_defconfig,unused return: ret = regcache_read(),1,0,1,0
+linux74_defconfig,unused return: ret = _regmap_multi_reg_write(),1,0,1,0
+linux74_defconfig,unused return: err = mei_fw_status(),1,0,1,0
+linux74_defconfig,unused return: rets = mei_irq_write_handler(),1,0,1,0
+linux74_defconfig,unused return: rt = skb_rtable(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_v__1142 = dst_metric_rtt(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_label_1017 = class___override_init_fs_constructor(),1,0,1,0
+linux74_defconfig,unused return: err = kern_path(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_x__1576 = tcp_rto_min(),1,0,1,0
+linux74_defconfig,unused return: dst = skb_dst(),1,0,1,0
+linux74_defconfig,unused return: err = km_query(),1,0,1,0
+linux74_defconfig,unused return: old = xa_erase(),1,0,1,0
+linux74_defconfig,unused return: in_dev = inetdev_init(),1,0,1,0
+linux74_defconfig,unused return: err = intel_context_pin_ww(),1,0,1,0
+linux74_defconfig,unused return: x = print_sched_attr(),1,0,1,0
+linux74_defconfig,unused return: iter = __sg_next(),1,0,1,0
+linux74_defconfig,unused return: nhg = nla_data(),1,0,1,0
+linux74_defconfig,the 'X' macro might need parens,1,0,1,0
+linux74_defconfig,unused return: guc = gt_to_guc(),1,0,1,0
+linux74_defconfig,unused return: reg_value = intel_uncore_read(),1,0,1,0
+linux74_defconfig,unused return: err = PTR_ERR(),1,0,1,0
+linux74_defconfig,unused return: rscp = rsc_update(),1,0,1,0
+linux74_defconfig,unused return: err = gssx_enc_option(),1,0,1,0
+linux74_defconfig,unused return: ret = rdev_suspend(),1,0,1,0
+linux74_defconfig,unused return: valid = reg_wdev_chan_valid(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_x__2312 = msecs_to_jiffies(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_guard_2274 = class_wiphy_constructor(),1,0,1,0
+linux74_defconfig,unused return: wf = intel_display_power_get(),1,0,1,0
+linux74_defconfig,unused return: rkey = request_key_tag(),1,0,1,0
+linux74_defconfig,unused return: val = intel_de_read(),1,0,1,0
+linux74_defconfig,unused return: drop = codel_should_drop(),1,0,1,0
+linux74_defconfig,unused return: authorized = test_sta_flag(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_x__588 = clock_t_to_jiffies(),1,0,1,0
+linux74_defconfig,unused return: result = netpoll_send_udp(),1,0,1,0
+linux74_defconfig,unused return: phydev = ERR_PTR(),1,0,1,0
+linux74_defconfig,unused return: err = phy_write_paged(),1,0,1,0
+linux74_defconfig,unused return: err = rtl9000a_ack_interrupt(),1,0,1,0
+linux74_defconfig,unused return: tmp = readl(),1,0,1,0
+linux74_defconfig,unused return: frame_val = (struct tg3)->read32(),1,0,1,0
+linux74_defconfig,unused return: is_in = usb_urb_dir_in(),1,0,1,0
+linux74_defconfig,unused return: stat = mdio_read(),1,0,1,0
+linux74_defconfig,unused return: nic = netdev_priv(),1,0,1,0
+linux74_defconfig,unused return: status = set_port_feature(),1,0,1,0
+linux74_defconfig,unused return: filtered = i8042_filter(),1,0,1,0
+linux74_defconfig,unused return: status = pm_runtime_put_sync_autosuspend(),1,0,1,0
+linux74_defconfig,unused return: status = pm_runtime_put_sync(),1,0,1,0
+linux74_defconfig,unused return: t3 = ehci_readl(),1,0,1,0
+linux74_defconfig,unused return: power_okay = ehci_readl(),1,0,1,0
+linux74_defconfig,unused return: temp1 = ehci_readl(),1,0,1,0
+linux74_defconfig,unused return: cbp = hc32_to_cpup(),1,0,1,0
+linux74_defconfig,unused return: be = hc32_to_cpup(),1,0,1,0
+linux74_defconfig,unused return: tmp = hc32_to_cpup(),1,0,1,0
+linux74_defconfig,unused return: tmp = hc32_to_cpu(),1,0,1,0
+linux74_defconfig,unused return: ohci = hcd_to_ohci(),1,0,1,0
+linux74_defconfig,unused return: ret_val = e1000_read_phy_reg(),1,0,1,0
+linux74_defconfig,unused return: ret_val = e1000_write_phy_reg(),1,0,1,0
+linux74_defconfig,unused return: ret_val = e1000_polarity_reversal_workaround(),1,0,1,0
+linux74_defconfig,unused return: ctrl_reg = readl(),1,0,1,0
+linux74_defconfig,unused return: ret_val = e1000_write_emi_reg_locked(),1,0,1,0
+linux74_defconfig,unused return: ret_val = e1000e_phy_has_link_generic(),1,0,1,0
+linux74_defconfig,unused return: flags = _raw_spin_lock_irqsave(),1,0,1,0
+linux74_defconfig,unused return: usbsts = readl(),1,0,1,0
+linux74_defconfig,unused return: ret = prepare_transfer(),1,0,1,0
+linux74_defconfig,unused return: __UNIQUE_ID_guard_467 = class_mutex_constructor(),1,0,1,0
+linux74_defconfig,unused return: retval = e1e_wphy_locked(),1,0,1,0
+linux74_defconfig,unused return: ret = sprintf(),1,0,1,0
+linux74_defconfig,unused return: ts = ns_to_timespec64(),1,0,1,0
+linux74_defconfig,unused return: result = usb_stor_control_msg(),1,0,1,0
+linux74_defconfig,unused return: obj = to_intel_bo(),1,0,1,0
+linux74_defconfig,unused return: drvdata = dev_get_drvdata(),1,0,1,0
+linux74_defconfig,unused return: ref = ERR_PTR(),1,0,1,0
+linux74_defconfig,unused return: bios_min_freq = perf_to_freq(),1,0,1,0
+linux74_defconfig,unused return: bdev_file = bdev_file_open_by_dev(),1,0,1,0
+linux74_defconfig,unused return: old_limits = queue_limits_start_update(),1,0,1,0
+linux74_defconfig,unused return: rc = intel_pstate_register_driver(),1,0,1,0
+linux74_defconfig,unused return: chan = ERR_PTR(),1,0,1,0
+linux74_defconfig,unused return: ret = ntrig_version_string(),1,0,1,0
+linux74_defconfig,unused return: ret = (struct nvmem_layout)->add_cells(),1,0,1,0
+linux74_defconfig,unused return: status = hid_resume_common(),1,0,1,0
+linux74_defconfig,unused return: err = sysfs_create_link(),1,0,1,0
+linux74_defconfig,unused return: ret = remove_and_add_spares(),1,0,1,0
+linux74_defconfig,__builtin_memcpy() 'X' too small (N vs N),1,1,0,0
+linux74_defconfig,unused return: pos = ieee80211_add_wmm_info_ie(),1,0,1,0
+linux74_allmod_matched,ignoring unreachable code.,80,0,80,0
+linux74_allmod_matched,buffer overflow 'X' N <= s32max,6,6,0,0
+linux74_allmod_matched,buffer overflow 'X' N <= N,3,3,0,0
+linux74_allmod_matched,we previously assumed 'X' could be null (see line N),3,3,0,0
+linux74_allmod_matched,bitwise AND condition is false here,3,0,3,0
+linux74_allmod_matched,sizeof(void),2,0,2,0
+linux74_allmod_matched,statement has no effect 'X',2,0,2,0
+linux74_allmod_matched,unused return: __UNIQUE_ID_y__50 = find_first_bit(),1,0,1,0
+linux74_allmod_matched,unused return: retval = irq_nmi_setup(),1,0,1,0
+linux74_allmod_matched,unused return: err = check_irq_resend(),1,0,1,0
+linux74_allmod_matched,unused return: __UNIQUE_ID_y__53 = find_next_bit(),1,0,1,0
+linux74_allmod_matched,signed overflow undefined. 'X',1,0,1,0
+linux74_allmod_matched,unused return: sync = suspend_device_irq(),1,0,1,0
+linux74_allmod_matched,unused return: err = (struct ioctl_handler)->func(),1,0,1,0
+linux74_allmod_matched,unused return: err = snd_seq_kernel_client_ctl(),1,0,1,0
+linux74_allmod_matched,unused return: err = snd_register_device(),1,0,1,0
+linux74_allmod_matched,unused return: len = snd_seq_oss_timer_start(),1,0,1,0
+linux74_allmod_matched,unused return: __UNIQUE_ID_y__51 = find_first_bit(),1,0,1,0
+linux74_allmod_matched,unused return: __UNIQUE_ID_y__54 = find_next_bit(),1,0,1,0
+linux74_allmod_matched,unused return: rc = smb311_posix_get_inode_info(),1,0,1,0
+linux74_allmod_matched,unused return: rc = cifs_get_inode_info_unix(),1,0,1,0
+linux74_allmod_matched,unused return: rc = cifs_get_inode_info(),1,0,1,0
+linux74_allmod_matched,unused return: cifs_inode = CIFS_I(),1,0,1,0
+linux74_allmod_matched,unused return: rc = sock_sendmsg(),1,0,1,0
+linux74_allmod_matched,signedness bug returning 'X',1,0,1,0
+linux74_allmod_matched,unused return: rc = bnx2x_848xx_cmn_config_init(),1,0,1,0
+linux74_allmod_matched,unused return: cfg_idx = bnx2x_get_link_cfg_idx(),1,0,1,0
+linux74_allmod_matched,unused return: spnego_key = request_key(),1,0,1,0
+linux74_allmod_matched,unused return: unused = copy_from_user(),1,0,1,0
+linux74_allmod_matched,unused return: unused = copy_to_user(),1,0,1,0
+linux74_allmod_matched,unused return: unused = __copy_from_user(),1,0,1,0
+linux74_allmod_matched,unused return: unused = __copy_to_user(),1,0,1,0
+linux74_allmod_matched,unused return: unused = __copy_from_user_inatomic(),1,0,1,0
+linux74_allmod_matched,unused return: unused = __copy_to_user_inatomic(),1,0,1,0
+linux74_allmod_matched,unused return: unused = strncpy_from_user(),1,0,1,0
+linux74_allmod_matched,unused return: order = max_order_from_offset(),1,0,1,0
+linux74_allmod_matched,unused return: cdu_ilt_start = bnx2x_iov_init_ilt(),1,0,1,0
+linux74_allmod_matched,unused return: rc = bnx2x_clean_tx_queue(),1,0,1,0

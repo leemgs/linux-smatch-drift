@@ -74,9 +74,68 @@ def test_r2_statistics():
         "3f61cd879c2f112c468e8849949b6fc88c739679", "803ab977618eae2b292cda0a97eed75f42250ddf"}
 
 
+def test_r3_linux74_numbers():
+    """R3: Linux 7.4 (2026) anchor and 14-year fate numbers."""
+    der = ROOT / "data" / "derived"
+
+    def rows(name):
+        return list(csv.DictReader(open(der / name, encoding="utf-8")))
+
+    s = rows("linux74_defconfig_summary.csv")[0]
+    assert s["kernel"] == "7.4.0" and s["arch"] == "x86_64"
+    assert s["checked_c_files_attempted"] == "2994"
+    assert s["checked_c_files_completed"] == "2977"
+    assert s["files_smatch_aborted"] == "17"
+    assert (s["raw_diagnostics"], s["distinct_sites"]) == ("1460", "1169")
+    assert (s["distinct_error"], s["distinct_warn"], s["distinct_info"]) == ("228", "936", "5")
+    assert s["files_with_diagnostics"] == "461"
+    assert s["distinct_per_1000_checked"] == "392.7"
+
+    cls = {r["warning_class"]: int(r["total"]) for r in rows("linux74_class_breakdown.csv")
+           if r["run_id"] == "linux74_defconfig"}
+    assert cls == {"null_deref": 56, "dead_code": 450, "bounds": 179, "uninitialized": 5,
+                   "logic_other": 479, "memory_leak": 0, "lock_imbalance": 0}
+    assert sum(cls.values()) == 1169
+
+    # extended R3 classifier must leave the published 2012 rc4 counts unchanged
+    lc = {r["warning_class"]: int(r["n_2012"]) for r in rows("longitudinal_class_compare.csv")}
+    assert lc == {"null_deref": 482, "dead_code": 200, "bounds": 156, "uninitialized": 49,
+                  "logic_other": 48, "memory_leak": 33, "lock_imbalance": 3}
+
+    m = {r["metric"]: r for r in rows("longitudinal_metrics.csv")}
+    assert m["distinct_sites_per_1000_checked_files"]["value_2012_rc4"] == "173.8"
+    assert m["distinct_sites_per_1000_checked_files"]["value_2026_7_4"] == "392.7"
+
+    mc = rows("matched_core_files.csv")
+    assert len(mc) == 216
+    assert sum(int(r["diagnostics_2012"]) for r in mc) == 28
+    assert sum(int(r["diagnostics_2026"]) for r in mc) == 100
+    assert sum(1 for r in mc if r["status_2026"] == "aborted") == 1
+
+    fs = {r["fate"]: int(r["sites"]) for r in rows("fate_summary.csv")}
+    assert fs == {"persists_same_message": 21, "persists_same_class": 6, "reported_other_class": 0,
+                  "no_longer_reported": 138, "file_exists_out_of_scope": 440,
+                  "function_symbol_absent": 110, "file_removed_or_moved": 256}
+    assert sum(fs.values()) == 971
+
+    fb = {r["warning_class"]: r for r in rows("fate_by_class.csv")}
+    assert fb["dead_code"]["persists"] == "24" and fb["dead_code"]["recheckable"] == "54"
+    assert fb["null_deref"]["persists"] == "3" and fb["null_deref"]["recheckable"] == "62"
+    assert fb["bounds"]["persists"] == "0" and fb["uninitialized"]["persists"] == "0"
+
+    rc = rows("recheck_determinism.csv")[0]
+    assert rc["files_checked"] == "108" and rc["distinct_sites"] == "91"
+    assert rc["distinct_sites_identical_in_first_pass"] == "91" and rc["persist_pct"] == "100.0"
+
+    ab = rows("linux74_aborted_files.csv")
+    assert sum(1 for r in ab if r["run_id"] == "linux74_defconfig") == 17
+    assert sum(1 for r in ab if r["run_id"] == "linux74_allmod_matched") == 3
+
+
 if __name__ == "__main__":
     test_regex_and_normalize()
     test_classify()
     test_snapshot_numbers()
     test_r2_statistics()
+    test_r3_linux74_numbers()
     print("all parser tests passed")

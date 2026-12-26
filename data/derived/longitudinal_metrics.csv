@@ -1,0 +1,15 @@
+metric,unit,value_2012_rc4,value_2026_7_4,ratio_2026_over_2012,diff
+checked_c_files,files,5586,2977,0.53,-2609
+distinct_sites,sites,971,1169,1.2,198
+distinct_sites_per_1000_checked_files,sites/1k files,173.8,392.7,2.26,218.9
+raw_diagnostics,lines,1067,1460,1.37,393
+files_with_diagnostics,files,508,461,0.91,-47
+files_with_diagnostics_pct,%,9.1,15.5,1.7,6.4
+error_share_pct,%,62.1,19.5,0.31,-42.6
+warn_share_pct,%,18.1,80.1,4.43,62.0
+info_share_pct,%,19.8,0.4,0.02,-19.4
+gini_files,,0.374,0.451,1.21,0.1
+gini_subsystems,,0.758,0.583,0.77,-0.2
+top1_file_share_pct,%,2.6,1.7,0.65,-0.9
+top10_file_share_pct,%,13.7,13.3,0.97,-0.4
+top3_subsystem_share_pct,%,83.0,61.4,0.74,-21.6

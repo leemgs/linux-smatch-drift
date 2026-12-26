@@ -1,0 +1,38 @@
+Smatch revision used for the Linux 7.4 run (R3 anchor)
+======================================================
+
+Repository : https://github.com/error27/smatch.git  (Dan Carpenter's official mirror)
+Branch     : origin/devel (active development branch; 921 commits ahead of origin/master)
+Commit     : b8652e7d47daef1ff8e24ad23f2684d3ac284eab
+Commit date: 2026-11-12T06:18:19Z
+Subject    : extract: keep the declared qualifiers of an __auto_type variable
+origin/master HEAD at same time: 5189e3fb018b783a26dcb45c02c114c1d1aad290 (2026-05-05)
+
+`./smatch --version` output:
+v0.5.0-10106-gb8652e7d
+
+Makefile VERSION:
+0.6.4
+
+Submodules (smatch_data) checked out at:
+ 64507562f8cc88e410b4d29aded8463cee372bde smatch_data/kernel
+ f9353d649425244b6d074328440a566ed204d3d6 smatch_data/wine
+
+Build command (host tool, conda-forge gcc 16.2.0, sqlite 3.55.0 via pkg-config):
+  make -j4 AR=x86_64-conda-linux-gnu-ar smatch
+The smatch binary lives next to smatch_data/ so its data directory resolves
+to <repo>/smatch_data/ (smatch.c: bin_dir/smatch_data/).
+
+Checker invocation inside kbuild:
+  make ARCH=x86_64 [-j4] C=1 CHECK=<wrapper> ...
+where <wrapper> (/workspace/.tools/smatch_check.sh) runs
+  /workspace/.tools/src/smatch/smatch "$@"
+verbatim and records a non-zero exit as a `SMATCH_ABORT rc=<n> args=<c_flags> <file>.c`
+line instead of failing the kbuild target.  Every diagnostic line in the logs is
+Smatch's unmodified output.
+CHECKFLAGS passed by kbuild (Linux 7.4 Makefile):
+  -D__linux__ -Dlinux -D__STDC__ -Dunix -D__unix__ -Wbitwise -Wno-return-void
+  -Wno-unknown-attribute -D__x86_64__ --arch=x86_64 -mlittle-endian -m64
+The full compiler flags of each translation unit are recorded in the
+`SMATCH_ABORT rc=... args=...` lines for aborted files and are the standard
+kbuild `c_flags` for the config; no extra KCFLAGS were used.

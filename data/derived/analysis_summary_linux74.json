@@ -1,0 +1,703 @@
+{
+  "runs": {
+    "linux74_defconfig": {
+      "n_lines": 9314,
+      "attempted": 2994,
+      "completed": 2977,
+      "aborted": 17,
+      "raw_diagnostics": 1460,
+      "distinct_sites": 1169,
+      "duplicate_lines": 291,
+      "severity": {
+        "warn": 936,
+        "error": 228,
+        "info": 5
+      },
+      "classes": {
+        "null_deref": 56,
+        "dead_code": 450,
+        "bounds": 179,
+        "uninitialized": 5,
+        "logic_other": 479,
+        "memory_leak": 0,
+        "lock_imbalance": 0
+      },
+      "files_with_diagnostics": 461
+    },
+    "linux74_allmod_matched": {
+      "n_lines": 2430,
+      "attempted": 365,
+      "completed": 362,
+      "aborted": 3,
+      "raw_diagnostics": 186,
+      "distinct_sites": 130,
+      "duplicate_lines": 56,
+      "severity": {
+        "warn": 118,
+        "error": 12
+      },
+      "classes": {
+        "null_deref": 3,
+        "dead_code": 80,
+        "bounds": 9,
+        "uninitialized": 0,
+        "logic_other": 38,
+        "memory_leak": 0,
+        "lock_imbalance": 0
+      },
+      "files_with_diagnostics": 52
+    }
+  },
+  "files": {
+    "README.md": {
+      "bytes": 3496,
+      "sha256": "3407a84fafb7044ddf60b1b8340d64f934f26e9c26e56c38b60a006937173a12"
+    },
+    "SHA256SUMS": {
+      "bytes": 930,
+      "sha256": "392a3ed01bde7a72d93859db786ca8e980ec63754eab0e2d15c800e80ab9bd17"
+    },
+    "config-7.4.0-x86_64-allmod": {
+      "bytes": 445084,
+      "sha256": "7b074b5c6ad5b5f18cff08585e914dc0cafa8799090a139fd8c5a58c979b2caf"
+    },
+    "config-7.4.0-x86_64-defconfig": {
+      "bytes": 150094,
+      "sha256": "4aa80e10131c038c0367a638a655e9829ae5930a26dc1825c44a70e4f6aa3df6"
+    },
+    "linux74-allmod-matched.log.gz": {
+      "bytes": 17802,
+      "sha256": "3a426cc3914bd51cbf76520123f5a39a279dd11fe7bd8915d2d5eabd68b67bf5"
+    },
+    "linux74-allmod-retry.log.gz": {
+      "bytes": 2023,
+      "sha256": "f801b025a5c6213290188b6ccf9093e667e15c1464d96df787f5f9d377664ff5"
+    },
+    "linux74-defconfig-recheck.log.gz": {
+      "bytes": 2989,
+      "sha256": "13d07849a6ead5998a235e7db85040d31bacbd42e1af129530e5c46dcd086afa"
+    },
+    "linux74-defconfig-retry.log.gz": {
+      "bytes": 1785,
+      "sha256": "32dfb16c6ee78779182a26b82111ec74b05eb88be5b5d031f90b856574b14e30"
+    },
+    "linux74-defconfig-smatch.log.gz": {
+      "bytes": 72384,
+      "sha256": "34c6ba177d4c1a485e7db4a36019b2b6f6d5e3bdcec832e41bbf5e36e1bdf60e"
+    },
+    "smatch-version.txt": {
+      "bytes": 1830,
+      "sha256": "3f8b73f717415c9e05372b48bb41d219084441782c00f22d90d56fbd489174d9"
+    },
+    "toolchain-and-environment.txt": {
+      "bytes": 3914,
+      "sha256": "c181a1568533032e9b0f55e3a58fc03e36c28f23422e0d14cc21b8fb64c2cf00"
+    }
+  },
+  "recheck": {
+    "run_id": "linux74_defconfig_recheck",
+    "files_checked": 108,
+    "raw_diagnostics": 130,
+    "distinct_sites": 91,
+    "distinct_sites_identical_in_first_pass": 91,
+    "distinct_sites_missing_in_first_pass": 0,
+    "persist_pct": 100.0
+  },
+  "matched_core": {
+    "core_files_2012": 732,
+    "matched_files_in_74": 216,
+    "files_attempted_2026": 216,
+    "files_completed_2026": 215,
+    "files_aborted_2026": 1,
+    "distinct_2012": 28,
+    "distinct_2026": 100,
+    "sites_per_1000_2012": 129.6,
+    "sites_per_1000_2026": 465.1,
+    "files_with_diag_2012": 18,
+    "files_with_diag_2026": 37,
+    "severity_2012": {
+      "error": 6,
+      "info": 10,
+      "warn": 12
+    },
+    "severity_2026": {
+      "warn": 94,
+      "error": 6
+    }
+  },
+  "fate": {
+    "total_sites": 971,
+    "counts": {
+      "function_symbol_absent": 110,
+      "no_longer_reported": 138,
+      "persists_same_message": 21,
+      "file_exists_out_of_scope": 440,
+      "file_removed_or_moved": 256,
+      "persists_same_class": 6
+    },
+    "recheckable_sites": 165,
+    "persist_any": 27,
+    "files_checked_2026": 3251,
+    "sites_in_partial_files": 4
+  },
+  "fate_by_class": [
+    {
+      "warning_class": "null_deref",
+      "label": "Null-pointer dereference",
+      "n_2012": 482,
+      "recheckable": 62,
+      "persists": 3,
+      "persists_pct_of_recheckable": 4.8,
+      "no_longer_reported": 59,
+      "function_symbol_absent": 64,
+      "file_removed_or_moved": 122,
+      "file_exists_out_of_scope": 234
+    },
+    {
+      "warning_class": "dead_code",
+      "label": "Dead-code information",
+      "n_2012": 200,
+      "recheckable": 54,
+      "persists": 24,
+      "persists_pct_of_recheckable": 44.4,
+      "no_longer_reported": 30,
+      "function_symbol_absent": 36,
+      "file_removed_or_moved": 41,
+      "file_exists_out_of_scope": 69
+    },
+    {
+      "warning_class": "bounds",
+      "label": "Buffer / array bounds",
+      "n_2012": 156,
+      "recheckable": 12,
+      "persists": 0,
+      "persists_pct_of_recheckable": 0.0,
+      "no_longer_reported": 12,
+      "function_symbol_absent": 7,
+      "file_removed_or_moved": 64,
+      "file_exists_out_of_scope": 73
+    },
+    {
+      "warning_class": "uninitialized",
+      "label": "Uninitialized variable",
+      "n_2012": 49,
+      "recheckable": 16,
+      "persists": 0,
+      "persists_pct_of_recheckable": 0.0,
+      "no_longer_reported": 16,
+      "function_symbol_absent": 1,
+      "file_removed_or_moved": 1,
+      "file_exists_out_of_scope": 31
+    },
+    {
+      "warning_class": "logic_other",
+      "label": "Logic / other",
+      "n_2012": 48,
+      "recheckable": 11,
+      "persists": 0,
+      "persists_pct_of_recheckable": 0.0,
+      "no_longer_reported": 11,
+      "function_symbol_absent": 0,
+      "file_removed_or_moved": 20,
+      "file_exists_out_of_scope": 17
+    },
+    {
+      "warning_class": "memory_leak",
+      "label": "Memory leak",
+      "n_2012": 33,
+      "recheckable": 9,
+      "persists": 0,
+      "persists_pct_of_recheckable": 0.0,
+      "no_longer_reported": 9,
+      "function_symbol_absent": 2,
+      "file_removed_or_moved": 6,
+      "file_exists_out_of_scope": 16
+    },
+    {
+      "warning_class": "lock_imbalance",
+      "label": "Lock imbalance",
+      "n_2012": 3,
+      "recheckable": 1,
+      "persists": 0,
+      "persists_pct_of_recheckable": 0.0,
+      "no_longer_reported": 1,
+      "function_symbol_absent": 0,
+      "file_removed_or_moved": 2,
+      "file_exists_out_of_scope": 0
+    }
+  ],
+  "longitudinal_metrics": [
+    {
+      "metric": "checked_c_files",
+      "unit": "files",
+      "value_2012_rc4": 5586,
+      "value_2026_7_4": 2977,
+      "ratio_2026_over_2012": 0.53,
+      "diff": -2609
+    },
+    {
+      "metric": "distinct_sites",
+      "unit": "sites",
+      "value_2012_rc4": 971,
+      "value_2026_7_4": 1169,
+      "ratio_2026_over_2012": 1.2,
+      "diff": 198
+    },
+    {
+      "metric": "distinct_sites_per_1000_checked_files",
+      "unit": "sites/1k files",
+      "value_2012_rc4": 173.8,
+      "value_2026_7_4": 392.7,
+      "ratio_2026_over_2012": 2.26,
+      "diff": 218.9
+    },
+    {
+      "metric": "raw_diagnostics",
+      "unit": "lines",
+      "value_2012_rc4": 1067,
+      "value_2026_7_4": 1460,
+      "ratio_2026_over_2012": 1.37,
+      "diff": 393
+    },
+    {
+      "metric": "files_with_diagnostics",
+      "unit": "files",
+      "value_2012_rc4": 508,
+      "value_2026_7_4": 461,
+      "ratio_2026_over_2012": 0.91,
+      "diff": -47
+    },
+    {
+      "metric": "files_with_diagnostics_pct",
+      "unit": "%",
+      "value_2012_rc4": 9.1,
+      "value_2026_7_4": 15.5,
+      "ratio_2026_over_2012": 1.7,
+      "diff": 6.4
+    },
+    {
+      "metric": "error_share_pct",
+      "unit": "%",
+      "value_2012_rc4": 62.1,
+      "value_2026_7_4": 19.5,
+      "ratio_2026_over_2012": 0.31,
+      "diff": -42.6
+    },
+    {
+      "metric": "warn_share_pct",
+      "unit": "%",
+      "value_2012_rc4": 18.1,
+      "value_2026_7_4": 80.1,
+      "ratio_2026_over_2012": 4.43,
+      "diff": 62.0
+    },
+    {
+      "metric": "info_share_pct",
+      "unit": "%",
+      "value_2012_rc4": 19.8,
+      "value_2026_7_4": 0.4,
+      "ratio_2026_over_2012": 0.02,
+      "diff": -19.4
+    },
+    {
+      "metric": "gini_files",
+      "unit": "",
+      "value_2012_rc4": 0.374,
+      "value_2026_7_4": 0.451,
+      "ratio_2026_over_2012": 1.21,
+      "diff": 0.1
+    },
+    {
+      "metric": "gini_subsystems",
+      "unit": "",
+      "value_2012_rc4": 0.758,
+      "value_2026_7_4": 0.583,
+      "ratio_2026_over_2012": 0.77,
+      "diff": -0.2
+    },
+    {
+      "metric": "top1_file_share_pct",
+      "unit": "%",
+      "value_2012_rc4": 2.6,
+      "value_2026_7_4": 1.7,
+      "ratio_2026_over_2012": 0.65,
+      "diff": -0.9
+    },
+    {
+      "metric": "top10_file_share_pct",
+      "unit": "%",
+      "value_2012_rc4": 13.7,
+      "value_2026_7_4": 13.3,
+      "ratio_2026_over_2012": 0.97,
+      "diff": -0.4
+    },
+    {
+      "metric": "top3_subsystem_share_pct",
+      "unit": "%",
+      "value_2012_rc4": 83.0,
+      "value_2026_7_4": 61.4,
+      "ratio_2026_over_2012": 0.74,
+      "diff": -21.6
+    }
+  ],
+  "longitudinal_class_compare": [
+    {
+      "warning_class": "null_deref",
+      "label": "Null-pointer dereference",
+      "n_2012": 482,
+      "share_2012_pct": 49.6,
+      "ci95_low_2012_pct": 46.5,
+      "ci95_high_2012_pct": 52.8,
+      "n_2026": 56,
+      "share_2026_pct": 4.8,
+      "ci95_low_2026_pct": 3.7,
+      "ci95_high_2026_pct": 6.2,
+      "diff_pp": -44.8
+    },
+    {
+      "warning_class": "dead_code",
+      "label": "Dead-code information",
+      "n_2012": 200,
+      "share_2012_pct": 20.6,
+      "ci95_low_2012_pct": 18.2,
+      "ci95_high_2012_pct": 23.3,
+      "n_2026": 450,
+      "share_2026_pct": 38.5,
+      "ci95_low_2026_pct": 35.7,
+      "ci95_high_2026_pct": 41.3,
+      "diff_pp": 17.9
+    },
+    {
+      "warning_class": "bounds",
+      "label": "Buffer / array bounds",
+      "n_2012": 156,
+      "share_2012_pct": 16.1,
+      "ci95_low_2012_pct": 13.9,
+      "ci95_high_2012_pct": 18.5,
+      "n_2026": 179,
+      "share_2026_pct": 15.3,
+      "ci95_low_2026_pct": 13.4,
+      "ci95_high_2026_pct": 17.5,
+      "diff_pp": -0.8
+    },
+    {
+      "warning_class": "uninitialized",
+      "label": "Uninitialized variable",
+      "n_2012": 49,
+      "share_2012_pct": 5.0,
+      "ci95_low_2012_pct": 3.8,
+      "ci95_high_2012_pct": 6.6,
+      "n_2026": 5,
+      "share_2026_pct": 0.4,
+      "ci95_low_2026_pct": 0.2,
+      "ci95_high_2026_pct": 1.0,
+      "diff_pp": -4.6
+    },
+    {
+      "warning_class": "logic_other",
+      "label": "Logic / other",
+      "n_2012": 48,
+      "share_2012_pct": 4.9,
+      "ci95_low_2012_pct": 3.7,
+      "ci95_high_2012_pct": 6.5,
+      "n_2026": 479,
+      "share_2026_pct": 41.0,
+      "ci95_low_2026_pct": 38.2,
+      "ci95_high_2026_pct": 43.8,
+      "diff_pp": 36.0
+    },
+    {
+      "warning_class": "memory_leak",
+      "label": "Memory leak",
+      "n_2012": 33,
+      "share_2012_pct": 3.4,
+      "ci95_low_2012_pct": 2.4,
+      "ci95_high_2012_pct": 4.7,
+      "n_2026": 0,
+      "share_2026_pct": 0.0,
+      "ci95_low_2026_pct": 0.0,
+      "ci95_high_2026_pct": 0.3,
+      "diff_pp": -3.4
+    },
+    {
+      "warning_class": "lock_imbalance",
+      "label": "Lock imbalance",
+      "n_2012": 3,
+      "share_2012_pct": 0.3,
+      "ci95_low_2012_pct": 0.1,
+      "ci95_high_2012_pct": 0.9,
+      "n_2026": 0,
+      "share_2026_pct": 0.0,
+      "ci95_low_2026_pct": 0.0,
+      "ci95_high_2026_pct": 0.3,
+      "diff_pp": -0.3
+    }
+  ],
+  "triage_fate_74": [
+    {
+      "item_id": "T1",
+      "file_2012": "mm/memblock.c",
+      "func": "__next_mem_pfn_range",
+      "sites_in_2012_snapshot": 1,
+      "file_74": "mm/memblock.c",
+      "file_exists_74": 1,
+      "func_symbol_present_74": 1,
+      "checked_2026": 1,
+      "check_status_2026": "completed",
+      "diagnostics_2026_in_scope": 0,
+      "diagnostics_2026_in_func": 0,
+      "first_2026_message": ""
+    },
+    {
+      "item_id": "T2",
+      "file_2012": "kernel/irq/manage.c",
+      "func": "irq_thread",
+      "sites_in_2012_snapshot": 1,
+      "file_74": "kernel/irq/manage.c",
+      "file_exists_74": 1,
+      "func_symbol_present_74": 1,
+      "checked_2026": 1,
+      "check_status_2026": "completed",
+      "diagnostics_2026_in_scope": 0,
+      "diagnostics_2026_in_func": 0,
+      "first_2026_message": ""
+    },
+    {
+      "item_id": "T3",
+      "file_2012": "fs/ext4/move_extent.c",
+      "func": "mext_replace_branches",
+      "sites_in_2012_snapshot": 1,
+      "file_74": "fs/ext4/move_extent.c",
+      "file_exists_74": 1,
+      "func_symbol_present_74": 0,
+      "checked_2026": 1,
+      "check_status_2026": "completed",
+      "diagnostics_2026_in_scope": 0,
+      "diagnostics_2026_in_func": 0,
+      "first_2026_message": ""
+    },
+    {
+      "item_id": "T4",
+      "file_2012": "lib/radix-tree.c",
+      "func": "radix_tree_tag_get",
+      "sites_in_2012_snapshot": 1,
+      "file_74": "lib/radix-tree.c",
+      "file_exists_74": 1,
+      "func_symbol_present_74": 1,
+      "checked_2026": 1,
+      "check_status_2026": "completed",
+      "diagnostics_2026_in_scope": 0,
+      "diagnostics_2026_in_func": 0,
+      "first_2026_message": ""
+    },
+    {
+      "item_id": "FIX1",
+      "file_2012": "drivers/net/ethernet/broadcom/bnx2x/bnx2x_cmn.c",
+      "func": "bnx2x_tpa_stop",
+      "sites_in_2012_snapshot": 1,
+      "file_74": "drivers/net/ethernet/broadcom/bnx2x/bnx2x_cmn.c",
+      "file_exists_74": 1,
+      "func_symbol_present_74": 1,
+      "checked_2026": 1,
+      "check_status_2026": "completed",
+      "diagnostics_2026_in_scope": 0,
+      "diagnostics_2026_in_func": 0,
+      "first_2026_message": ""
+    },
+    {
+      "item_id": "FIX2",
+      "file_2012": "fs/cifs/connect.c",
+      "func": "cifs_construct_tcon",
+      "sites_in_2012_snapshot": 1,
+      "file_74": "fs/smb/client/connect.c",
+      "file_exists_74": 1,
+      "func_symbol_present_74": 1,
+      "checked_2026": 1,
+      "check_status_2026": "completed",
+      "diagnostics_2026_in_scope": 0,
+      "diagnostics_2026_in_func": 0,
+      "first_2026_message": ""
+    },
+    {
+      "item_id": "SEQ",
+      "file_2012": "sound/core/seq/seq_prioq.c",
+      "func": "",
+      "sites_in_2012_snapshot": 4,
+      "file_74": "sound/core/seq/seq_prioq.c",
+      "file_exists_74": 1,
+      "func_symbol_present_74": "",
+      "checked_2026": 1,
+      "check_status_2026": "completed",
+      "diagnostics_2026_in_scope": 0,
+      "diagnostics_2026_in_func": "",
+      "first_2026_message": ""
+    }
+  ],
+  "aborted_files": [
+    {
+      "run_id": "linux74_defconfig",
+      "file": "arch/x86/boot/compressed/misc.c",
+      "rc": 1,
+      "abort_function": "zlib_inflate",
+      "abort_category": "state_guard_oom",
+      "abort_reason": "OOM: sm_state_counter = 1562504"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "drivers/acpi/acpica/rsmisc.c",
+      "rc": 1,
+      "abort_function": "acpi_rs_convert_aml_to_resource",
+      "abort_category": "state_guard_oom",
+      "abort_reason": "OOM: sm_state_counter = 1562500"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "drivers/gpu/drm/i915/display/i9xx_wm.c",
+      "rc": 1,
+      "abort_function": "",
+      "abort_category": "xalloc_oom",
+      "abort_reason": "out of memory (Smatch xalloc)"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "drivers/gpu/drm/i915/display/intel_dmc_wl.c",
+      "rc": 1,
+      "abort_function": "intel_dmc_wl_enable",
+      "abort_category": "implication_60s",
+      "abort_reason": "turning off implications after 60 seconds"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "drivers/hid/hid-input.c",
+      "rc": 1,
+      "abort_function": "hidinput_configure_usage",
+      "abort_category": "state_guard_oom",
+      "abort_reason": "OOM: sm_state_counter = 1563496"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "drivers/net/virtio_net.c",
+      "rc": 1,
+      "abort_function": "virtnet_probe",
+      "abort_category": "implication_60s",
+      "abort_reason": "turning off implications after 60 seconds"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "drivers/usb/core/devio.c",
+      "rc": 1,
+      "abort_function": "proc_do_submiturb",
+      "abort_category": "state_guard_oom",
+      "abort_reason": "OOM: sm_state_counter = 1562502"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "lib/crypto/mpi/mpi-pow.c",
+      "rc": 1,
+      "abort_function": "mpi_powm",
+      "abort_category": "state_guard_oom",
+      "abort_reason": "OOM: sm_state_counter = 1562501"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "lib/zlib_inflate/inflate.c",
+      "rc": 1,
+      "abort_function": "zlib_inflate",
+      "abort_category": "state_guard_oom",
+      "abort_reason": "OOM: sm_state_counter = 1562504"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "net/core/flow_dissector.c",
+      "rc": 1,
+      "abort_function": "__skb_flow_dissect",
+      "abort_category": "state_guard_oom",
+      "abort_reason": "OOM: sm_state_counter = 1562500"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "net/handshake/trace.c",
+      "rc": 1,
+      "abort_function": "do_perf_trace_handshake_event_class",
+      "abort_category": "implication_60s",
+      "abort_reason": "turning off implications after 60 seconds"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "net/mac80211/cfg.c",
+      "rc": 1,
+      "abort_function": "cfg80211_beacon_dup",
+      "abort_category": "implication_60s",
+      "abort_reason": "turning off implications after 60 seconds"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "net/mac80211/key.c",
+      "rc": 1,
+      "abort_function": "ieee80211_key_replace",
+      "abort_category": "state_guard_oom",
+      "abort_reason": "OOM: sm_state_counter = 1562500"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "net/mac80211/main.c",
+      "rc": 1,
+      "abort_function": "ieee80211_register_hw",
+      "abort_category": "state_guard_oom",
+      "abort_reason": "OOM: sm_state_counter = 1562502"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "net/mac80211/parse.c",
+      "rc": 1,
+      "abort_function": "_ieee802_11_parse_elems_full",
+      "abort_category": "state_guard_oom",
+      "abort_reason": "OOM: sm_state_counter = 1563666"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "net/mac80211/util.c",
+      "rc": 1,
+      "abort_function": "ieee80211_reconfig",
+      "abort_category": "state_guard_oom",
+      "abort_reason": "OOM: sm_state_counter = 1562500"
+    },
+    {
+      "run_id": "linux74_defconfig",
+      "file": "net/wireless/nl80211.c",
+      "rc": 1,
+      "abort_function": "",
+      "abort_category": "xalloc_oom",
+      "abort_reason": "out of memory (Smatch xalloc)"
+    },
+    {
+      "run_id": "linux74_allmod_matched",
+      "file": "drivers/net/ethernet/broadcom/bnx2x/bnx2x_main.c",
+      "rc": 1,
+      "abort_function": "",
+      "abort_category": "xalloc_oom",
+      "abort_reason": "out of memory (Smatch xalloc)"
+    },
+    {
+      "run_id": "linux74_allmod_matched",
+      "file": "fs/smb/client/fs_context.c",
+      "rc": 1,
+      "abort_function": "smb3_fs_context_parse_param",
+      "abort_category": "state_guard_oom",
+      "abort_reason": "OOM: sm_state_counter = 1563326"
+    },
+    {
+      "run_id": "linux74_allmod_matched",
+      "file": "fs/smb/client/smb2inode.c",
+      "rc": 1,
+      "abort_function": "smb2_compound_op",
+      "abort_category": "state_guard_oom",
+      "abort_reason": "OOM: sm_state_counter = 1562500"
+    }
+  ],
+  "abort_categories": {
+    "state_guard_oom": 13,
+    "xalloc_oom": 3,
+    "implication_60s": 4
+  }
+}

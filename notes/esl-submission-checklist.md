@@ -1,10 +1,21 @@
 # IEEE Embedded Systems Letters (ESL) — submission checklist
 
-Manuscript: **“Smatch Warnings in Linux 3.3 Release Candidates: A Static-Analysis Study”**
+Manuscript: **“Fourteen Years of Smatch Warnings on Linux: A Reproducible Longitudinal
+Study from v3.3 to v7.4”** (R3; title changed from *Smatch Warnings in Linux 3.3 Release
+Candidates: A Static-Analysis Study*)
 Author: Geunsik Lim (Samsung Electronics, Suwon, Republic of Korea; leemgs@gmail.com)
-Repository: `leemgs/smatch-linux33-warnings` (private until submission/acceptance)
+Repository: `leemgs/smatch-linux33-warnings` (private until submission/acceptance; recommended new name **`smatch-linux-drift`**, rename pending in GitHub web UI)
+Release tag: **`esl-r3`**
 Status: **prepared, NOT submitted** (the IEEE Author Portal submission is left to the
 author; nothing was submitted from this workspace).
+
+> R3 update (2026-12-26): the 4-page letter now adds a freshly executed **Linux 7.4**
+> (2026-12-20) anchor with Smatch `b8652e7d` (2,977 completed files, 1,169 distinct
+> sites, 392.7 sites/1k), a 108-file determinism re-check (91/91 identical), a
+> matched-subsystem scope (216 files: 28 → 100 sites), and the 14-year fate of the 971
+> v3.3-rc4 sites (256 file removed, 110 function absent, 440 out of scope, 138 no
+> longer reported, 27 persist). See `notes/r3-linux74-update.md`. All numbers below
+> for 2012 are unchanged.
 
 ## 1. Confirmed venue & cost terms (from the task brief)
 
@@ -64,8 +75,8 @@ author; nothing was submitted from this workspace).
 
 > Dear Editor-in-Chief, IEEE Embedded Systems Letters,
 >
-> Please consider the enclosed 4-page letter, **“Smatch Warnings in Linux 3.3 Release
-> Candidates: A Static-Analysis Study,”** by Geunsik Lim (Samsung Electronics), for
+> Please consider the enclosed 4-page letter, **“Fourteen Years of Smatch Warnings on
+> Linux: A Reproducible Longitudinal Study from v3.3 to v7.4,”** by Geunsik Lim (Samsung Electronics), for
 > publication in IEEE Embedded Systems Letters.
 >
 > Smatch is a widely used static-analysis tool for the Linux kernel, yet the raw warning

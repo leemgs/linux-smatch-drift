@@ -1,0 +1,15 @@
+run_id,warning_class,label,total,error,warn,info,share_pct
+linux74_defconfig,null_deref,Null-pointer dereference,56,54,2,0,4.8
+linux74_defconfig,dead_code,Dead-code information,450,0,450,0,38.5
+linux74_defconfig,bounds,Buffer / array bounds,179,172,7,0,15.3
+linux74_defconfig,uninitialized,Uninitialized variable,5,0,0,5,0.4
+linux74_defconfig,logic_other,Logic / other,479,2,477,0,41.0
+linux74_defconfig,memory_leak,Memory leak,0,0,0,0,0.0
+linux74_defconfig,lock_imbalance,Lock imbalance,0,0,0,0,0.0
+linux74_allmod_matched,null_deref,Null-pointer dereference,3,3,0,0,2.3
+linux74_allmod_matched,dead_code,Dead-code information,80,0,80,0,61.5
+linux74_allmod_matched,bounds,Buffer / array bounds,9,9,0,0,6.9
+linux74_allmod_matched,uninitialized,Uninitialized variable,0,0,0,0,0.0
+linux74_allmod_matched,logic_other,Logic / other,38,0,38,0,29.2
+linux74_allmod_matched,memory_leak,Memory leak,0,0,0,0,0.0
+linux74_allmod_matched,lock_imbalance,Lock imbalance,0,0,0,0,0.0

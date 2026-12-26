@@ -1,0 +1,68 @@
+Linux 7.4 x Smatch 2026-12-26 run — environment record
+=======================================================
+
+Date of run : 2026-12-26 (Asia/Seoul)
+Host        : Linux workspace 6.12.123-guest-1.2 x86_64 (4 vCPU, 4.0 GiB RAM, 235 GiB disk)
+OS userland : minimal container; toolchain installed into /workspace/.tools/envs/kbuild
+              (micromamba 2.10.0, conda-forge channel)
+
+Kernel
+------
+Source      : https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.4.tar.xz
+              mainline release 2026-12-20 (https://www.kernel.org/releases.json)
+Tarball size: 164,871,804 bytes
+Tarball SHA-256: 59e4a4492710120c2bbbb4308a230137d40e5c3addfda656ef443153f02c5db6
+              (equals https://cdn.kernel.org/pub/linux/kernel/v7.x/sha256sums.asc)
+Makefile    : VERSION=7 PATCHLEVEL=4 SUBLEVEL=0 EXTRAVERSION= (7.4.0)
+Configs     : config-7.4.0-x86_64-defconfig  (make ARCH=x86_64 x86_64_defconfig)
+              config-7.4.0-x86_64-allmod    (make ARCH=x86_64 allmodconfig, then
+                scripts/config -d WERROR -d DEBUG_INFO_BTF -d GCC_PLUGINS
+                (-d GCC_PLUGIN_{LATENT_ENTROPY,RANDSTRUCT,STACKLEAK,STRUCTLEAK*})
+                && make ARCH=x86_64 olddefconfig; the GCC-plugin options need
+                gmp.h/mpfr.h headers that the host lacks; WERROR/BTF are off to
+                avoid unrelated build-tool dependencies.  These edits are the only
+                deviations from stock allmodconfig.)
+
+Compiler
+--------
+gcc         : x86_64-conda-linux-gnu-gcc (conda-forge gcc 16.2.0-10) 16.2.0
+binutils    : GNU ld (GNU Binutils) 2.46.1
+Kbuild      : `CONFIG_CC_VERSION_TEXT="gcc (conda-forge gcc 16.2.0-10) 16.2.0"`
+Host tools  : bison, flex, bc, perl (system), python3 3.12.16, openssl 3.6.5, elfutils
+              (libelf) 0.197, sqlite 3.55.0, make 4.4.1 (conda-forge) — all from the
+              same conda-forge environment.
+
+Exact run commands
+------------------
+1) Primary 2026 anchor — full x86_64 defconfig, C=1:
+   cd linux-7.4
+   make ARCH=x86_64 x86_64_defconfig
+   make ARCH=x86_64 -j4 C=1 CHECK=/workspace/.tools/smatch_check.sh
+   (executed as a sequence of resumed `make` blocks of <=265 s wall-clock; the
+   raw log keeps the `===CHUNK_START/END===` markers; after the build reported
+   `Kernel: arch/x86/boot/bzImage is ready`, four files whose Smatch process had
+   been killed by the 4 GiB OOM killer during parallel runs were retried one at
+   a time with `make ARCH=x86_64 -j1 C=2 CHECK=... <file>.o` -> linux74-defconfig-retry.log)
+   Result: bzImage built (rc=0); log = linux74-defconfig-smatch.log.gz + retry log.
+
+2) Determinism re-check — same tree, C=2 on three directories:
+   make ARCH=x86_64 -j4 C=2 CHECK=/workspace/.tools/smatch_check.sh mm/ kernel/irq/ sound/core/seq/
+   -> linux74-defconfig-recheck.log.gz (108 files re-checked, 114 s wall-clock)
+
+3) Matched-subsystem scope — x86_64 allmodconfig, 2012 core directories:
+   (source tree copy linux-7.4-allmod with its own allmodconfig)
+   make ARCH=x86_64 -k -j4 C=1 CHECK=/workspace/.tools/smatch_check.sh \
+        mm/ kernel/irq/ sound/core/seq/ \
+        drivers/net/ethernet/broadcom/bnx2x/ fs/smb/client/ \
+        <103 drivers/media/rc/*.o targets that exist at the same path in 7.4>
+   -> linux74-allmod-matched.log.gz (+ linux74-allmod-retry.log.gz for the
+   four OOM-aborted files retried one at a time with -j1 C=2)
+
+Smatch internal limits observed (not failures of kbuild):
+  * parse error: OOM: sm_state_counter = 1562500..  (SMATCH_ABORT rc=1) — Smatch's
+    own 100 MB state guard (smatch_slist.c:347)
+  * parse error: turning off implications after 60 seconds — Smatch 60 s implication guard
+  * "out of memory" + SMATCH_ABORT rc=1 / rc=137 (SIGKILL by OS OOM killer)
+The affected files are listed in data/derived/linux74_aborted_files.csv; their
+diagnostics printed before the abort are kept, and they are excluded from the
+"completed" checked-file count.

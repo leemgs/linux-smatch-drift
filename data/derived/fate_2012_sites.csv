@@ -1,0 +1,972 @@
+file_2012,line_2012,func_2012,severity_2012,message_2012,warning_class,file_74,function_symbol_present_74,check_status_2026,n_diag_2026_same_func,fate
+arch/x86/include/asm/stacktrace.h,112,caller_frame_pointer,error,potentially derefencing uninitialized 'frame'.,uninitialized,arch/x86/include/asm/stacktrace.h,0,not_checked,0,function_symbol_absent
+init/initramfs.c,55,find_link,error,we previously assumed 'q' could be null (see line 53),null_deref,init/initramfs.c,1,completed,0,no_longer_reported
+init/initramfs.c,102,dir_add,error,we previously assumed 'de' could be null (see line 99),null_deref,init/initramfs.c,1,completed,0,no_longer_reported
+kernel/exit.c,1063,do_exit,info,ignoring unreachable code.,dead_code,kernel/exit.c,1,completed,0,no_longer_reported
+kernel/softirq.c,310,irq_enter,warn,returning with unbalanced local_bh_disable,lock_imbalance,kernel/softirq.c,1,completed,0,no_longer_reported
+arch/x86/mm/ioremap.c,423,__early_set_fixmap,info,ignoring unreachable code.,dead_code,arch/x86/mm/ioremap.c,1,completed,1,persists_same_message
+arch/x86/mm/pgtable.c,437,__native_set_fixmap,info,ignoring unreachable code.,dead_code,arch/x86/mm/pgtable.c,1,completed,1,persists_same_message
+arch/x86/mm/pgtable_32.c,38,set_pte_vaddr,info,ignoring unreachable code.,dead_code,arch/x86/mm/pgtable_32.c,1,not_checked,0,file_exists_out_of_scope
+arch/x86/mm/pgtable_32.c,43,set_pte_vaddr,info,ignoring unreachable code.,dead_code,arch/x86/mm/pgtable_32.c,1,not_checked,0,file_exists_out_of_scope
+arch/x86/mm/pgtable_32.c,48,set_pte_vaddr,info,ignoring unreachable code.,dead_code,arch/x86/mm/pgtable_32.c,1,not_checked,0,file_exists_out_of_scope
+arch/x86/mm/pf_in.c,210,get_ins_mem_width,warn,we never enter this loop,dead_code,arch/x86/mm/pf_in.c,1,not_checked,0,file_exists_out_of_scope
+mm/shmem.c,1783,shmem_xattr_set,error,potential null derefence 'new_xattr'.,null_deref,mm/shmem.c,0,completed,0,function_symbol_absent
+arch/x86/kernel/apic/apic.c,1562,enable_IR_x2apic,info,ignoring unreachable code.,dead_code,arch/x86/kernel/apic/apic.c,1,completed,0,no_longer_reported
+mm/page_isolation.c,14,__first_valid_page,info,ignoring unreachable code.,dead_code,mm/page_isolation.c,1,completed,0,no_longer_reported
+arch/x86/kernel/apic/io_apic.c,3305,native_setup_msi_irqs,info,ignoring unreachable code.,dead_code,arch/x86/kernel/apic/io_apic.c,0,completed,0,function_symbol_absent
+kernel/irq/manage.c,776,irq_thread,warn,maybe use && instead of &,logic_other,kernel/irq/manage.c,1,completed,0,no_longer_reported
+mm/memory.c,817,vm_normal_page,info,ignoring unreachable code.,dead_code,mm/memory.c,1,completed,0,no_longer_reported
+mm/memory.c,824,vm_normal_page,info,ignoring unreachable code.,dead_code,mm/memory.c,1,completed,0,no_longer_reported
+mm/memory.c,1014,copy_pmd_range,info,ignoring unreachable code.,dead_code,mm/memory.c,1,completed,0,no_longer_reported
+mm/memory.c,1250,zap_pmd_range,info,ignoring unreachable code.,dead_code,mm/memory.c,1,completed,0,no_longer_reported
+mm/mlock.c,446,do_mlock_pages,error,potential null derefence 'vma'.,null_deref,mm/mlock.c,0,completed,0,function_symbol_absent
+arch/x86/kernel/cpu/bugs.c,62,check_fpu,info,ignoring unreachable code.,dead_code,arch/x86/kernel/cpu/bugs.c,0,completed,0,function_symbol_absent
+mm/mprotect.c,92,change_pmd_range,info,ignoring unreachable code.,dead_code,mm/mprotect.c,1,completed,0,no_longer_reported
+mm/mremap.c,151,move_page_tables,info,ignoring unreachable code.,dead_code,mm/mremap.c,1,completed,0,no_longer_reported
+mm/process_vm_access.c,339,process_vm_rw_core,warn,possible memory leak of 'process_pages',memory_leak,mm/process_vm_access.c,1,completed,0,no_longer_reported
+kernel/sched/core.c,673,walk_tg_tree_from,info,loop could be replaced with if statement.,dead_code,kernel/sched/core.c,1,completed,0,no_longer_reported
+kernel/sched/core.c,668,walk_tg_tree_from,info,ignoring unreachable code.,dead_code,kernel/sched/core.c,1,completed,0,no_longer_reported
+kernel/sched/core.c,4589,yield_to,info,loop could be replaced with if statement.,dead_code,kernel/sched/core.c,0,completed,0,function_symbol_absent
+kernel/sched/core.c,4587,yield_to,info,ignoring unreachable code.,dead_code,kernel/sched/core.c,0,completed,0,function_symbol_absent
+kernel/sched/core.c,6083,build_sched_groups,error,potential null derefence 'last'.,null_deref,kernel/sched/core.c,0,completed,0,function_symbol_absent
+kernel/sched/core.c,6401,build_sched_domains,error,potential null derefence 'sd'.,null_deref,kernel/sched/core.c,0,completed,0,function_symbol_absent
+mm/hugetlb.c,1744,kobj_to_node_hstate,info,ignoring unreachable code.,dead_code,mm/hugetlb.c,0,completed,0,function_symbol_absent
+mm/sparse.c,594,sparse_init,error,we previously assumed 'usemap_map' could be null (see line 510),null_deref,mm/sparse.c,1,completed,0,no_longer_reported
+mm/compaction.c,71,isolate_freepages_block,info,ignoring unreachable code.,dead_code,mm/compaction.c,1,completed,0,no_longer_reported
+fs/buffer.c,989,grow_dev_page,info,ignoring unreachable code.,dead_code,fs/buffer.c,0,completed,0,function_symbol_absent
+kernel/time/timecompare.c,134,timecompare_offset,warn,possible memory leak of 'samples',memory_leak,,,not_checked,0,file_removed_or_moved
+arch/x86/kernel/smpboot.c,730,do_boot_cpu,error,we previously assumed 'c_idle.idle' could be null (see line 699),null_deref,arch/x86/kernel/smpboot.c,1,completed,0,no_longer_reported
+mm/memcontrol.c,2250,__mem_cgroup_try_charge,error,we previously assumed 'mm' could be null (see line 2235),null_deref,mm/memcontrol.c,0,completed,0,function_symbol_absent
+arch/x86/kernel/kprobes.c,757,trampoline_handler,error,potential null derefence 'ri'.,null_deref,,,not_checked,0,file_removed_or_moved
+kernel/trace/trace_output.c,49,trace_print_bprintk_msg_only,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,65,trace_print_printk_msg_only,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,887,trace_fn_trace,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,915,trace_fn_raw,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,930,trace_fn_hex,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,944,trace_fn_bin,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,973,trace_ctxwake_print,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,1010,trace_ctxwake_raw,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,1047,trace_ctxwake_hex,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,1081,trace_ctxwake_bin,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,1131,trace_stack_print,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,1197,trace_bprint_print,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,1222,trace_bprint_raw,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,1253,trace_print_print,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+kernel/trace/trace_output.c,1272,trace_print_raw,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_output.c,1,completed,0,no_longer_reported
+fs/btrfs/ctree.c,492,__btrfs_cow_block,error,we previously assumed 'parent' could be null (see line 440),null_deref,fs/btrfs/ctree.c,0,not_checked,0,function_symbol_absent
+fs/btrfs/ctree.c,3449,btrfs_insert_some_items,info,ignoring unreachable code.,dead_code,fs/btrfs/ctree.c,0,not_checked,0,function_symbol_absent
+fs/btrfs/ctree.c,4115,btrfs_find_next_key,error,buffer overflow 'path->nodes' 8 <= 8,bounds,fs/btrfs/ctree.c,1,not_checked,0,file_exists_out_of_scope
+fs/btrfs/ctree.c,4118,btrfs_find_next_key,error,buffer overflow 'path->locks' 8 <= 8,bounds,fs/btrfs/ctree.c,1,not_checked,0,file_exists_out_of_scope
+fs/btrfs/ctree.c,4271,btrfs_next_leaf,error,buffer overflow 'path->slots' 8 <= 9,bounds,fs/btrfs/ctree.c,1,not_checked,0,file_exists_out_of_scope
+kernel/trace/trace_mmiotrace.c,185,mmio_print_rw,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_mmiotrace.c,1,not_checked,0,file_exists_out_of_scope
+kernel/trace/trace_mmiotrace.c,232,mmio_print_map,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_mmiotrace.c,1,not_checked,0,file_exists_out_of_scope
+kernel/trace/trace_functions_graph.c,1256,print_graph_function_flags,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_functions_graph.c,1,not_checked,0,file_exists_out_of_scope
+kernel/trace/trace_functions_graph.c,1262,print_graph_function_flags,error,potentially derefencing uninitialized 'field'.,uninitialized,kernel/trace/trace_functions_graph.c,1,not_checked,0,file_exists_out_of_scope
+kernel/trace/blktrace.c,1738,sysfs_blk_trace_attr_store,error,we previously assumed 'q->blk_trace' could be null (see line 1733),null_deref,kernel/trace/blktrace.c,1,completed,0,no_longer_reported
+arch/x86/platform/efi/efi.c,495,efi_init,error,we previously assumed 'config_tables' could be null (see line 490),null_deref,arch/x86/platform/efi/efi.c,1,completed,0,no_longer_reported
+kernel/trace/trace_entries.h,58,____ftrace_check_function,error,potential null derefence '__entry'.,null_deref,kernel/trace/trace_entries.h,0,not_checked,0,function_symbol_absent
+kernel/trace/trace_entries.h,71,____ftrace_check_funcgraph_entry,error,potential null derefence '__entry'.,null_deref,kernel/trace/trace_entries.h,0,not_checked,0,function_symbol_absent
+kernel/trace/trace_entries.h,85,____ftrace_check_funcgraph_exit,error,potential null derefence '__entry'.,null_deref,kernel/trace/trace_entries.h,0,not_checked,0,function_symbol_absent
+kernel/trace/trace_entries.h,119,____ftrace_check_context_switch,error,potential null derefence '__entry'.,null_deref,kernel/trace/trace_entries.h,0,not_checked,0,function_symbol_absent
+kernel/trace/trace_entries.h,138,____ftrace_check_wakeup,error,potential null derefence '__entry'.,null_deref,kernel/trace/trace_entries.h,0,not_checked,0,function_symbol_absent
+kernel/trace/trace_entries.h,159,____ftrace_check_kernel_stack,error,potential null derefence '__entry'.,null_deref,kernel/trace/trace_entries.h,0,not_checked,0,function_symbol_absent
+kernel/trace/trace_entries.h,175,____ftrace_check_user_stack,error,potential null derefence '__entry'.,null_deref,kernel/trace/trace_entries.h,0,not_checked,0,function_symbol_absent
+kernel/trace/trace_entries.h,194,____ftrace_check_bprint,error,potential null derefence '__entry'.,null_deref,kernel/trace/trace_entries.h,0,not_checked,0,function_symbol_absent
+kernel/trace/trace_entries.h,208,____ftrace_check_print,error,potential null derefence '__entry'.,null_deref,kernel/trace/trace_entries.h,0,not_checked,0,function_symbol_absent
+kernel/trace/trace_entries.h,221,____ftrace_check_mmiotrace_rw,error,potential null derefence '__entry'.,null_deref,kernel/trace/trace_entries.h,0,not_checked,0,function_symbol_absent
+kernel/trace/trace_entries.h,240,____ftrace_check_mmiotrace_map,error,potential null derefence '__entry'.,null_deref,kernel/trace/trace_entries.h,0,not_checked,0,function_symbol_absent
+kernel/trace/trace_entries.h,262,____ftrace_check_branch,error,potential null derefence '__entry'.,null_deref,kernel/trace/trace_entries.h,0,not_checked,0,function_symbol_absent
+fs/cifs/connect.c,1546,cifs_parse_mount_options,info,ignoring unreachable code.,dead_code,fs/smb/client/connect.c,0,completed,0,function_symbol_absent
+kernel/trace/trace_kprobe.c,517,find_fetch_type,error,buffer overflow 'fetch_type_table' 2 <= 9,bounds,kernel/trace/trace_kprobe.c,0,completed,0,function_symbol_absent
+kernel/trace/trace_kprobe.c,518,find_fetch_type,warn,buffer overflow 'fetch_type_table' 2 <= 9,bounds,kernel/trace/trace_kprobe.c,0,completed,0,function_symbol_absent
+arch/x86/xen/multicalls.c,205,xen_mc_callback,warn,buffer overflow 'b->callbacks' 32 <= 32,bounds,arch/x86/xen/multicalls.c,1,not_checked,0,file_exists_out_of_scope
+fs/btrfs/inode.c,172,insert_inline_extent,error,we previously assumed 'compressed_pages' could be null (see line 136),null_deref,fs/btrfs/inode.c,1,not_checked,0,file_exists_out_of_scope
+fs/btrfs/inode.c,1589,btrfs_writepage_fixup_worker,info,ignoring unreachable code.,dead_code,fs/btrfs/inode.c,1,not_checked,0,file_exists_out_of_scope
+fs/btrfs/inode.c,5127,btrfs_get_extent,info,ignoring unreachable code.,dead_code,fs/btrfs/inode.c,1,not_checked,0,file_exists_out_of_scope
+fs/btrfs/inode.c,6657,btrfs_truncate,error,potential null derefence 'trans'.,null_deref,fs/btrfs/inode.c,1,not_checked,0,file_exists_out_of_scope
+fs/cifs/inode.c,1148,cifs_rename_pending_delete,error,potential null derefence 'info_buf'.,null_deref,fs/smb/client/inode.c,1,completed,0,no_longer_reported
+kernel/futex.c,1415,futex_requeue,error,potential null derefence 'pi_state'.,null_deref,,,not_checked,0,file_removed_or_moved
+fs/btrfs/ordered-data.c,324,btrfs_dec_test_first_ordered_pending,warn,variable dereferenced before check 'entry' (see line 319),null_deref,fs/btrfs/ordered-data.c,0,not_checked,0,function_symbol_absent
+fs/btrfs/ordered-data.c,375,btrfs_dec_test_ordered_pending,warn,variable dereferenced before check 'entry' (see line 370),null_deref,fs/btrfs/ordered-data.c,1,not_checked,0,file_exists_out_of_scope
+fs/cifs/xattr.c,227,cifs_setxattr,warn,possible memory leak of 'pacl',memory_leak,fs/smb/client/xattr.c,0,completed,0,function_symbol_absent
+fs/configfs/dir.c,1278,configfs_mkdir,error,potential null derefence 'item'.,null_deref,fs/configfs/dir.c,1,not_checked,0,file_exists_out_of_scope
+kernel/kexec.c,1007,sys_kexec_load,error,potential null derefence 'image'.,null_deref,kernel/kexec.c,0,completed,0,function_symbol_absent
+fs/btrfs/volumes.c,1424,btrfs_rm_device,error,we previously assumed 'fs_devices' could be null (see line 1419),null_deref,fs/btrfs/volumes.c,1,not_checked,0,file_exists_out_of_scope
+fs/btrfs/volumes.c,1440,btrfs_rm_device,error,potential null derefence 'disk_super'.,null_deref,fs/btrfs/volumes.c,1,not_checked,0,file_exists_out_of_scope
+fs/btrfs/volumes.c,2392,should_balance_chunk,error,potential null derefence 'bargs'.,null_deref,fs/btrfs/volumes.c,1,not_checked,0,file_exists_out_of_scope
+ipc/util.c,543,ipc_rcu_alloc,warn,overwrite may leak 'out',memory_leak,ipc/util.c,0,completed,0,function_symbol_absent
+kernel/cpuset.c,1011,cpuset_change_task_nodemask,info,loop could be replaced with if statement.,dead_code,,,not_checked,0,file_removed_or_moved
+kernel/cpuset.c,1007,cpuset_change_task_nodemask,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+fs/btrfs/tree-log.c,1727,walk_down_log_tree,error,buffer overflow 'path->nodes' 8 <= 8,bounds,fs/btrfs/tree-log.c,1,not_checked,0,file_exists_out_of_scope
+fs/btrfs/tree-log.c,1732,walk_down_log_tree,error,buffer overflow 'path->slots' 8 <= 8,bounds,fs/btrfs/tree-log.c,1,not_checked,0,file_exists_out_of_scope
+fs/btrfs/tree-log.c,1736,walk_down_log_tree,error,buffer overflow 'path->slots' 8 <= 8,bounds,fs/btrfs/tree-log.c,1,not_checked,0,file_exists_out_of_scope
+fs/btrfs/tree-log.c,1737,walk_down_log_tree,error,buffer overflow 'path->slots' 8 <= 8,bounds,fs/btrfs/tree-log.c,1,not_checked,0,file_exists_out_of_scope
+fs/btrfs/tree-log.c,1740,walk_down_log_tree,error,buffer overflow 'path->nodes' 8 <= 8,bounds,fs/btrfs/tree-log.c,1,not_checked,0,file_exists_out_of_scope
+kernel/auditfilter.c,1197,audit_comparator,info,ignoring unreachable code.,dead_code,kernel/auditfilter.c,1,completed,0,no_longer_reported
+fs/btrfs/free-space-cache.c,1709,insert_into_bitmap,warn,variable dereferenced before check 'info' (see line 1642),null_deref,fs/btrfs/free-space-cache.c,1,not_checked,0,file_exists_out_of_scope
+kernel/audit_watch.c,516,audit_watch_handle_event,info,ignoring unreachable code.,dead_code,kernel/audit_watch.c,1,completed,0,no_longer_reported
+fs/btrfs/relocation.c,1247,__update_reloc_root,error,potential null derefence 'node'.,null_deref,fs/btrfs/relocation.c,1,not_checked,0,file_exists_out_of_scope
+fs/btrfs/scrub.c,459,scrub_fixup_readpage,warn,variable dereferenced before check 'inode' (see line 394),null_deref,fs/btrfs/scrub.c,0,not_checked,0,function_symbol_absent
+fs/btrfs/reada.c,649,reada_start_machine_dev,error,we previously assumed 'dev->reada_curr_zone' could be null (see line 635),null_deref,,,not_checked,0,file_removed_or_moved
+crypto/algboss.c,219,cryptomgr_test,info,ignoring unreachable code.,dead_code,crypto/algboss.c,1,completed,0,no_longer_reported
+crypto/algboss.c,222,cryptomgr_test,info,ignoring unreachable code.,dead_code,crypto/algboss.c,1,completed,0,no_longer_reported
+security/selinux/hooks.c,159,cred_init_security,error,we previously assumed 'tsec' could be null (see line 156),null_deref,security/selinux/hooks.c,1,completed,0,no_longer_reported
+security/selinux/hooks.c,990,selinux_write_opts,info,ignoring unreachable code.,dead_code,security/selinux/hooks.c,0,completed,0,function_symbol_absent
+security/selinux/hooks.c,1443,cred_has_capability,info,ignoring unreachable code.,dead_code,security/selinux/hooks.c,1,completed,0,no_longer_reported
+kernel/tracepoint.c,80,allocate_probes,warn,possible memory leak of 'p',memory_leak,kernel/tracepoint.c,1,completed,0,no_longer_reported
+block/blk-core.c,916,get_request,error,we previously assumed 'ioc' could be null (see line 809),null_deref,block/blk-core.c,0,completed,0,function_symbol_absent
+block/blk-core.c,2855,blk_flush_plug_list,error,potential null derefence 'q'.,null_deref,block/blk-core.c,0,completed,0,function_symbol_absent
+security/selinux/netnode.c,128,sel_netnode_find,info,ignoring unreachable code.,dead_code,security/selinux/netnode.c,1,completed,1,persists_same_message
+fs/dlm/dir.c,108,dlm_hash2nodeid,info,ignoring unreachable code.,dead_code,fs/dlm/dir.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/dir.c,185,dlm_dir_clear,info,ignoring unreachable code.,dead_code,fs/dlm/dir.c,0,not_checked,0,function_symbol_absent
+fs/dlm/lock.c,295,queue_cast,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lock.c,255,is_master_copy,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lock.c,501,_search_rsb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,0,not_checked,0,function_symbol_absent
+fs/dlm/lock.c,502,_search_rsb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,0,not_checked,0,function_symbol_absent
+fs/dlm/lock.c,607,toss_rsb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,0,not_checked,0,function_symbol_absent
+fs/dlm/lock.c,642,unhold_rsb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,0,not_checked,0,function_symbol_absent
+fs/dlm/lock.c,652,kill_rsb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,0,not_checked,0,function_symbol_absent
+fs/dlm/lock.c,653,kill_rsb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,0,not_checked,0,function_symbol_absent
+fs/dlm/lock.c,654,kill_rsb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,0,not_checked,0,function_symbol_absent
+fs/dlm/lock.c,655,kill_rsb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,0,not_checked,0,function_symbol_absent
+fs/dlm/lock.c,656,kill_rsb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,0,not_checked,0,function_symbol_absent
+fs/dlm/lock.c,657,kill_rsb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,0,not_checked,0,function_symbol_absent
+fs/dlm/lock.c,740,kill_lkb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lock.c,772,dlm_put_lkb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lock.c,773,dlm_put_lkb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lock.c,817,add_lkb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lock.c,843,add_lkb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lock.c,796,unhold_lkb,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lock.c,986,add_to_waiters,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lock.c,1084,_remove_from_waiters,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lock.c,1207,add_timeout,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,0,not_checked,0,function_symbol_absent
+fs/dlm/lock.c,1951,grant_pending_locks,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lock.c,2064,set_master,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lock.c,243,is_remote,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lock.c,4687,dlm_recover_process_copy,info,ignoring unreachable code.,dead_code,fs/dlm/lock.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/member.c,425,make_member_array,info,ignoring unreachable code.,dead_code,fs/dlm/member.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/lowcomms.c,423,sctp_send_shutdown,error,potential null derefence 'cmsg'.,null_deref,fs/dlm/lowcomms.c,0,not_checked,0,function_symbol_absent
+fs/dlm/lowcomms.c,896,sctp_init_assoc,error,potential null derefence 'cmsg'.,null_deref,fs/dlm/lowcomms.c,0,not_checked,0,function_symbol_absent
+security/selinux/ss/services.c,378,constraint_expr_eval,info,ignoring unreachable code.,dead_code,security/selinux/ss/services.c,1,completed,9,persists_same_message
+security/selinux/ss/services.c,383,constraint_expr_eval,info,ignoring unreachable code.,dead_code,security/selinux/ss/services.c,1,completed,9,persists_same_message
+security/selinux/ss/services.c,395,constraint_expr_eval,info,ignoring unreachable code.,dead_code,security/selinux/ss/services.c,1,completed,9,persists_same_message
+security/selinux/ss/services.c,408,constraint_expr_eval,info,ignoring unreachable code.,dead_code,security/selinux/ss/services.c,1,completed,9,persists_same_message
+security/selinux/ss/services.c,419,constraint_expr_eval,info,ignoring unreachable code.,dead_code,security/selinux/ss/services.c,1,completed,9,persists_same_message
+security/selinux/ss/services.c,431,constraint_expr_eval,info,ignoring unreachable code.,dead_code,security/selinux/ss/services.c,1,completed,9,persists_same_message
+security/selinux/ss/services.c,436,constraint_expr_eval,info,ignoring unreachable code.,dead_code,security/selinux/ss/services.c,1,completed,9,persists_same_message
+security/selinux/ss/services.c,1021,context_struct_to_string,error,we previously assumed 'scontext' could be null (see line 1015),null_deref,security/selinux/ss/services.c,1,completed,0,no_longer_reported
+block/blk-merge.c,41,__blk_recalc_rq_segments,error,potential null derefence 'bvprv'.,null_deref,block/blk-merge.c,0,completed,0,function_symbol_absent
+block/blk-merge.c,137,blk_rq_map_sg,error,potential null derefence 'sg'.,null_deref,block/blk-merge.c,0,completed,0,function_symbol_absent
+security/selinux/ss/conditional.c,441,cond_read_node,error,potential null derefence 'last'.,null_deref,security/selinux/ss/conditional.c,1,completed,0,no_longer_reported
+security/selinux/ss/conditional.c,487,cond_read_list,error,potential null derefence 'last'.,null_deref,security/selinux/ss/conditional.c,1,completed,0,no_longer_reported
+fs/dlm/recover.c,533,recover_locks,info,ignoring unreachable code.,dead_code,fs/dlm/recover.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/recover.c,598,dlm_recovered_lock,info,ignoring unreachable code.,dead_code,fs/dlm/recover.c,1,not_checked,0,file_exists_out_of_scope
+fs/dlm/user.c,198,dlm_user_add_ast,info,ignoring unreachable code.,dead_code,fs/dlm/user.c,1,not_checked,0,file_exists_out_of_scope
+crypto/lrw.c,169,crypt,info,ignoring unreachable code.,dead_code,crypto/lrw.c,0,not_checked,0,function_symbol_absent
+crypto/lrw.c,174,crypt,info,ignoring unreachable code.,dead_code,crypto/lrw.c,0,not_checked,0,function_symbol_absent
+crypto/lrw.c,253,lrw_crypt,info,ignoring unreachable code.,dead_code,crypto/lrw.c,0,not_checked,0,function_symbol_absent
+crypto/lrw.c,255,lrw_crypt,info,ignoring unreachable code.,dead_code,crypto/lrw.c,0,not_checked,0,function_symbol_absent
+crypto/xts.c,123,crypt,info,ignoring unreachable code.,dead_code,crypto/xts.c,1,not_checked,0,file_exists_out_of_scope
+crypto/xts.c,200,xts_crypt,info,ignoring unreachable code.,dead_code,crypto/xts.c,0,not_checked,0,function_symbol_absent
+crypto/xts.c,202,xts_crypt,info,ignoring unreachable code.,dead_code,crypto/xts.c,0,not_checked,0,function_symbol_absent
+fs/ecryptfs/keystore.c,1904,ecryptfs_parse_packet_set,error,potentially derefencing uninitialized 'candidate_auth_tok'.,uninitialized,fs/ecryptfs/keystore.c,1,not_checked,0,file_exists_out_of_scope
+fs/ecryptfs/keystore.c,1905,ecryptfs_parse_packet_set,error,potentially derefencing uninitialized 'matching_auth_tok'.,uninitialized,fs/ecryptfs/keystore.c,1,not_checked,0,file_exists_out_of_scope
+fs/ecryptfs/keystore.c,1908,ecryptfs_parse_packet_set,error,potential null derefence 'auth_tok_key'.,null_deref,fs/ecryptfs/keystore.c,1,not_checked,0,file_exists_out_of_scope
+fs/ext2/dir.c,553,ext2_add_link,info,ignoring unreachable code.,dead_code,fs/ext2/dir.c,1,not_checked,0,file_exists_out_of_scope
+fs/ext2/inode.c,672,ext2_get_blocks,error,we previously assumed 'partial' could be null (see line 624),null_deref,fs/ext2/inode.c,1,not_checked,0,file_exists_out_of_scope
+block/blk-integrity.c,104,blk_rq_map_integrity_sg,error,potential null derefence 'sg'.,null_deref,block/blk-integrity.c,0,not_checked,0,function_symbol_absent
+fs/ext3/inode.c,940,ext3_get_blocks_handle,error,we previously assumed 'partial' could be null (see line 886),null_deref,,,not_checked,0,file_removed_or_moved
+crypto/tcrypt.c,180,test_cipher_speed,warn,16384 is more than 255 (max '(*keysize + *b_size)' can be) so this is always false.,logic_other,crypto/tcrypt.c,1,not_checked,0,file_exists_out_of_scope
+crypto/tcrypt.c,855,test_acipher_speed,warn,16384 is more than 255 (max '(*keysize + *b_size)' can be) so this is always false.,logic_other,crypto/tcrypt.c,1,not_checked,0,file_exists_out_of_scope
+sound/core/seq/seq_midi.c,367,snd_seq_midisynth_register_port,error,snprintf() chops off the last chars of 'info->name': 80 vs 64,bounds,sound/core/seq/seq_midi.c,0,completed,0,function_symbol_absent
+drivers/acpi/processor_perflib.c,628,acpi_processor_preregister_performance,error,we previously assumed 'pr->performance' could be null (see line 588),null_deref,drivers/acpi/processor_perflib.c,1,completed,0,no_longer_reported
+drivers/acpi/acpica/dsmethod.c,225,acpi_ds_begin_method_execution,error,we previously assumed 'obj_desc->method.mutex' could be null (see line 209),null_deref,drivers/acpi/acpica/dsmethod.c,1,completed,1,persists_same_message
+drivers/ata/libata-core.c,2602,ata_bus_probe,info,loop could be replaced with if statement.,dead_code,drivers/ata/libata-core.c,0,completed,0,function_symbol_absent
+drivers/ata/libata-core.c,2601,ata_bus_probe,info,ignoring unreachable code.,dead_code,drivers/ata/libata-core.c,0,completed,0,function_symbol_absent
+drivers/ata/libata-core.c,5693,ata_host_alloc_pinfo,error,potential null derefence 'pi'.,null_deref,drivers/ata/libata-core.c,1,completed,0,no_longer_reported
+drivers/ata/libata-core.c,5876,ata_host_start,error,we previously assumed 'host->ops' could be null (see line 5869),null_deref,drivers/ata/libata-core.c,1,completed,0,no_longer_reported
+fs/ext4/dir.c,97,__ext4_check_dir_entry,error,we previously assumed 'bh' could be null (see line 94),null_deref,fs/ext4/dir.c,1,completed,0,no_longer_reported
+sound/core/pcm_native.c,1648,snd_pcm_unlink,info,ignoring unreachable code.,dead_code,sound/core/pcm_native.c,1,completed,0,no_longer_reported
+sound/core/pcm_lib.c,427,snd_pcm_update_hw_ptr0,info,ignoring unreachable code.,dead_code,sound/core/pcm_lib.c,1,completed,0,no_longer_reported
+drivers/ata/sata_sil24.c,796,sil24_fill_sg,error,potential null derefence 'last_sge'.,null_deref,drivers/ata/sata_sil24.c,1,not_checked,0,file_exists_out_of_scope
+drivers/ata/ata_piix.c,1357,piix_init_sata_map,error,buffer overflow 'map' 4 <= 4,bounds,drivers/ata/ata_piix.c,1,completed,0,no_longer_reported
+drivers/ata/sata_promise.c,1213,pdc_ata_init_one,error,buffer overflow 'ppi' 4 <= 4,bounds,drivers/ata/sata_promise.c,1,not_checked,0,file_exists_out_of_scope
+fs/ext4/mballoc.c,976,ext4_mb_init_cache,warn,possible memory leak of 'bh',memory_leak,fs/ext4/mballoc.c,1,completed,0,no_longer_reported
+sound/core/vmaster.c,129,master_init,info,loop could be replaced with if statement.,dead_code,sound/core/vmaster.c,1,completed,1,persists_same_class
+sound/core/vmaster.c,121,master_init,info,ignoring unreachable code.,dead_code,sound/core/vmaster.c,1,completed,1,persists_same_message
+fs/ext4/move_extent.c,694,mext_replace_branches,warn,variable dereferenced before check 'dext' (see line 684),null_deref,fs/ext4/move_extent.c,0,completed,0,function_symbol_absent
+drivers/ata/pata_atiixp.c,163,atiixp_set_dmamode,error,buffer overflow 'mwdma_timings' 5 <= 31,bounds,drivers/ata/pata_atiixp.c,1,not_checked,0,file_exists_out_of_scope
+drivers/ata/pata_cs5535.c,153,cs5535_set_dmamode,error,buffer overflow 'mwdma_timings' 3 <= 31,bounds,drivers/ata/pata_cs5535.c,1,not_checked,0,file_exists_out_of_scope
+drivers/ata/pata_cs5536.c,211,cs5536_set_dmamode,error,buffer overflow 'mwdma_timings' 3 <= 31,bounds,drivers/ata/pata_cs5536.c,1,not_checked,0,file_exists_out_of_scope
+drivers/ata/pata_serverworks.c,248,serverworks_set_dmamode,error,buffer overflow 'dma_mode' 3 <= 31,bounds,drivers/ata/pata_serverworks.c,1,not_checked,0,file_exists_out_of_scope
+drivers/ata/pata_sil680.c,192,sil680_set_dmamode,error,buffer overflow 'dma_table' 3 <= 31,bounds,drivers/ata/pata_sil680.c,1,not_checked,0,file_exists_out_of_scope
+sound/i2c/other/ak4xxx-adda.c,808,build_adc_controls,error,we previously assumed 'ak->adc_info' could be null (see line 789),null_deref,sound/i2c/other/ak4xxx-adda.c,1,not_checked,0,file_exists_out_of_scope
+fs/fscache/proc.c,57,fscache_proc_init,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+fs/gfs2/lops.c,539,databuf_lo_add,error,we previously assumed 'tr' could be null (see line 523),null_deref,fs/gfs2/lops.c,0,not_checked,0,function_symbol_absent
+drivers/base/dd.c,428,dev_set_drvdata,error,we previously assumed 'dev->p' could be null (see line 423),null_deref,drivers/base/dd.c,1,completed,0,no_longer_reported
+fs/gfs2/ops_fstype.c,554,map_journal_extents,error,potential null derefence 'jext'.,null_deref,fs/gfs2/ops_fstype.c,0,not_checked,0,function_symbol_absent
+sound/pci/via82xx_modem.c,319,build_via_table,error,we previously assumed 'dev->table.area' could be null (see line 285),null_deref,sound/pci/via82xx_modem.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/via82xx.c,466,build_via_table,error,we previously assumed 'dev->table.area' could be null (see line 432),null_deref,sound/pci/via82xx.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/ac97/ac97_patch.c,1553,patch_ad1881_chained,error,testing array offset 'cidx1' after use.,bounds,sound/pci/ac97/ac97_patch.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/ac97/ac97_patch.c,1553,patch_ad1881_chained,error,testing array offset 'cidx2' after use.,bounds,sound/pci/ac97/ac97_patch.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/ac97/ac97_patch.c,1560,patch_ad1881_chained,error,testing array offset 'cidx1' after use.,bounds,sound/pci/ac97/ac97_patch.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/ac97/ac97_patch.c,1561,patch_ad1881_chained,error,testing array offset 'cidx2' after use.,bounds,sound/pci/ac97/ac97_patch.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/ac97/ac97_codec.c,2293,snd_ac97_mixer,error,we previously assumed 'rac97' could be null (see line 2024),null_deref,sound/pci/ac97/ac97_codec.c,1,not_checked,0,file_exists_out_of_scope
+fs/gfs2/rgrp.c,1141,gfs2_get_block_type,error,potential null derefence 'bi'.,null_deref,fs/gfs2/rgrp.c,0,not_checked,0,function_symbol_absent
+fs/gfs2/rgrp.c,1311,rgblk_free,error,potential null derefence 'bi'.,null_deref,fs/gfs2/rgrp.c,1,not_checked,0,file_exists_out_of_scope
+drivers/base/map.c,58,kobj_map,warn,overwrite may leak 'p',memory_leak,drivers/base/map.c,1,completed,0,no_longer_reported
+drivers/base/devtmpfs.c,420,devtmpfsd,info,ignoring unreachable code.,dead_code,drivers/base/devtmpfs.c,1,completed,0,no_longer_reported
+sound/pci/ali5451/ali5451.c,880,snd_ali_update_ptr,warn,variable dereferenced before check 'pvoice->substream' (see line 875),null_deref,sound/pci/ali5451/ali5451.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/au88x0/au88x0_a3d.c,628,vortex_Vort3D_connect,info,ignoring unreachable code.,dead_code,sound/pci/au88x0/au88x0_a3d.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/au88x0/au88x0_a3d.c,629,vortex_Vort3D_connect,info,ignoring unreachable code.,dead_code,sound/pci/au88x0/au88x0_a3d.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/au88x0/au88x0_core.c,2460,vortex_interrupt,warn,if();,logic_other,sound/pci/au88x0/au88x0_core.c,1,not_checked,0,file_exists_out_of_scope
+arch/x86/pci/pcbios.c,327,pci_find_bios,warn,we never enter this loop,dead_code,arch/x86/pci/pcbios.c,1,not_checked,0,file_exists_out_of_scope
+arch/x86/pci/irq.c,103,pirq_find_routing_table,warn,we never enter this loop,dead_code,arch/x86/pci/irq.c,1,completed,0,no_longer_reported
+arch/x86/pci/irq.c,267,pirq_via586_get,error,buffer overflow 'pirqmap' 5 <= 5,bounds,arch/x86/pci/irq.c,1,completed,0,no_longer_reported
+arch/x86/pci/irq.c,275,pirq_via586_set,error,buffer overflow 'pirqmap' 5 <= 5,bounds,arch/x86/pci/irq.c,1,completed,0,no_longer_reported
+arch/x86/pci/irq.c,289,pirq_ite_get,error,buffer overflow 'pirqmap' 4 <= 4,bounds,arch/x86/pci/irq.c,1,completed,0,no_longer_reported
+arch/x86/pci/irq.c,297,pirq_ite_set,error,buffer overflow 'pirqmap' 4 <= 4,bounds,arch/x86/pci/irq.c,1,completed,0,no_longer_reported
+drivers/block/floppy.c,899,unlock_fdc,error,we previously assumed 'current_req' could be null (see line 898),null_deref,drivers/block/floppy.c,1,not_checked,0,file_exists_out_of_scope
+drivers/block/floppy.c,2867,redo_fd_request,error,we previously assumed 'current_req' could be null (see line 2854),null_deref,drivers/block/floppy.c,1,not_checked,0,file_exists_out_of_scope
+drivers/block/floppy.c,4424,floppy_release_regions,warn,buffer overflow 'io_regions' 3 <= 3,bounds,drivers/block/floppy.c,1,not_checked,0,file_exists_out_of_scope
+fs/jffs2/read.c,150,jffs2_read_dnode,warn,possible memory leak of 'decomprbuf',memory_leak,fs/jffs2/read.c,1,not_checked,0,file_exists_out_of_scope
+fs/jffs2/read.c,150,jffs2_read_dnode,warn,possible memory leak of 'readbuf',memory_leak,fs/jffs2/read.c,1,not_checked,0,file_exists_out_of_scope
+fs/jffs2/readinode.c,351,jffs2_add_tn_to_tree,error,potential null derefence 'insert_point'.,null_deref,fs/jffs2/readinode.c,1,not_checked,0,file_exists_out_of_scope
+drivers/block/cciss_scsi.c,467,cciss_scsi_remove_entry,error,buffer overflow 'ccissscsi[h->ctlr]->dev' 16 <= 16,bounds,,,not_checked,0,file_removed_or_moved
+sound/pci/cs46xx/dsp_spos_scb_lib.c,1324,cs46xx_dsp_create_pcm_channel,error,potential null derefence 'mixer_scb'.,null_deref,sound/pci/cs46xx/dsp_spos_scb_lib.c,1,not_checked,0,file_exists_out_of_scope
+fs/jffs2/gc.c,512,jffs2_garbage_collect_live,error,we previously assumed 'frag' could be null (see line 497),null_deref,fs/jffs2/gc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/block/osdblk.c,281,bio_chain_clone,error,potential null derefence 'tail'.,null_deref,,,not_checked,0,file_removed_or_moved
+sound/pci/ctxfi/ctvmem.c,53,get_vm_block,error,potentially derefencing uninitialized 'entry'.,uninitialized,sound/pci/ctxfi/ctvmem.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/ctxfi/ctvmem.c,97,put_vm_block,error,potentially derefencing uninitialized 'entry'.,uninitialized,sound/pci/ctxfi/ctvmem.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/ctxfi/ctdaio.c,186,dao_set_left_input,warn,possible memory leak of 'entry',memory_leak,sound/pci/ctxfi/ctdaio.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/ctxfi/ctdaio.c,215,dao_set_right_input,warn,possible memory leak of 'entry',memory_leak,sound/pci/ctxfi/ctdaio.c,1,not_checked,0,file_exists_out_of_scope
+drivers/block/aoe/aoeblk.c,176,aoeblk_make_request,info,ignoring unreachable code.,dead_code,drivers/block/aoe/aoeblk.c,0,not_checked,0,function_symbol_absent
+drivers/block/aoe/aoeblk.c,182,aoeblk_make_request,info,ignoring unreachable code.,dead_code,drivers/block/aoe/aoeblk.c,0,not_checked,0,function_symbol_absent
+drivers/block/aoe/aoeblk.c,187,aoeblk_make_request,info,ignoring unreachable code.,dead_code,drivers/block/aoe/aoeblk.c,0,not_checked,0,function_symbol_absent
+drivers/block/aoe/aoecmd.c,148,freeframe,error,we previously assumed '*t' could be null (see line 145),null_deref,drivers/block/aoe/aoecmd.c,0,not_checked,0,function_symbol_absent
+drivers/block/aoe/aoecmd.c,197,freeframe,warn,variable dereferenced before check '*t' (see line 192),null_deref,drivers/block/aoe/aoecmd.c,0,not_checked,0,function_symbol_absent
+drivers/char/tpm/tpm.c,365,tpm_calc_ordinal_duration,error,buffer overflow 'tpm_protected_ordinal_duration' 12 <= 243,bounds,,,not_checked,0,file_removed_or_moved
+fs/nfs/callback_xdr.c,114,decode_fh,warn,buffer overflow 'fh->data' 128 <= 128,bounds,fs/nfs/callback_xdr.c,1,completed,0,no_longer_reported
+sound/pci/hda/patch_hdmi.c,910,hdmi_pcm_open,error,potential null derefence 'per_cvt'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/char/tpm/tpm_tis.c,542,tpm_tis_init,warn,unsigned 'itpm' is never less than zero.,logic_other,drivers/char/tpm/tpm_tis.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/hda/patch_realtek.c,2417,alc_build_pcms,error,we previously assumed 'spec->adc_nids' could be null (see line 2332),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/char/ppdev.c,367,pp_do_ioctl,error,we previously assumed 'pp->pdev' could be null (see line 349),null_deref,drivers/char/ppdev.c,1,not_checked,0,file_exists_out_of_scope
+drivers/char/ppdev.c,704,pp_release,error,we previously assumed 'pp->pdev' could be null (see line 678),null_deref,drivers/char/ppdev.c,1,not_checked,0,file_exists_out_of_scope
+drivers/cpuidle/cpuidle.c,297,__cpuidle_register_device,warn,variable dereferenced before check 'dev' (see line 294),null_deref,drivers/cpuidle/cpuidle.c,1,completed,0,no_longer_reported
+sound/pci/mixart/mixart_mixer.c,841,mixart_pcm_vol_get,error,buffer overflow 'chip->digital_playback_volume' 8 <= 8,bounds,sound/pci/mixart/mixart_mixer.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/mixart/mixart_mixer.c,868,mixart_pcm_vol_put,error,buffer overflow 'chip->digital_playback_volume' 8 <= 8,bounds,sound/pci/mixart/mixart_mixer.c,1,not_checked,0,file_exists_out_of_scope
+sound/pci/oxygen/oxygen_mixer.c,91,dac_mute_put,warn,add some parenthesis here?,logic_other,sound/pci/oxygen/oxygen_mixer.c,1,not_checked,0,file_exists_out_of_scope
+drivers/dma/dmaengine.c,800,dma_async_device_register,error,we previously assumed 'chan->dev' could be null (see line 733),null_deref,drivers/dma/dmaengine.c,1,completed,0,no_longer_reported
+net/9p/protocol.c,371,p9pdu_vwritef,warn,value 4294967295 can't fit into 65535 'len',bounds,net/9p/protocol.c,1,completed,0,no_longer_reported
+fs/nfsd/nfs4xdr.c,462,nfsd4_decode_close,info,ignoring unreachable code.,dead_code,fs/nfsd/nfs4xdr.c,1,not_checked,0,file_exists_out_of_scope
+fs/nfsd/nfs4xdr.c,1842,nfsd4_encode_path,error,potential null derefence 'components'.,null_deref,fs/nfsd/nfs4xdr.c,0,not_checked,0,function_symbol_absent
+net/9p/trans_rdma.c,248,p9_cm_event_handler,warn,variable dereferenced before check 'c' (see line 228),null_deref,net/9p/trans_rdma.c,1,not_checked,0,file_exists_out_of_scope
+net/9p/trans_rdma.c,497,rdma_request,warn,possible memory leak of 'rpl_context',memory_leak,net/9p/trans_rdma.c,1,not_checked,0,file_exists_out_of_scope
+fs/nfsd/nfs4state.c,1951,nfsd4_sequence,error,we previously assumed 'session' could be null (see line 1901),null_deref,fs/nfsd/nfs4state.c,1,not_checked,0,file_exists_out_of_scope
+drivers/edac/edac_mc.c,171,edac_mc_alloc,error,potential null derefence 'mci'.,null_deref,drivers/edac/edac_mc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/edac/edac_device.c,100,edac_device_alloc_ctl_info,error,potential null derefence 'dev_ctl'.,null_deref,drivers/edac/edac_device.c,1,not_checked,0,file_exists_out_of_scope
+drivers/edac/edac_pci.c,51,edac_pci_alloc_ctl_info,error,potential null derefence 'pci'.,null_deref,drivers/edac/edac_pci.c,1,not_checked,0,file_exists_out_of_scope
+net/atm/lec.c,1954,lec_addr_delete,info,loop could be replaced with if statement.,dead_code,,,not_checked,0,file_removed_or_moved
+net/atm/lec.c,1945,lec_addr_delete,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/firewire/core-card.c,463,bm_work,warn,16 is more than 15 (max 'root_node->max_hops' can be) so this is always true.,logic_other,drivers/firewire/core-card.c,1,not_checked,0,file_exists_out_of_scope
+fs/notify/fsnotify.c,140,send_to_group,info,ignoring unreachable code.,dead_code,fs/notify/fsnotify.c,1,completed,0,no_longer_reported
+fs/notify/fsnotify.c,266,fsnotify,error,potential null derefence 'mnt'.,null_deref,fs/notify/fsnotify.c,1,completed,0,no_longer_reported
+sound/usb/mixer_quirks.c,567,snd_emuusb_set_samplerate,info,ignoring unreachable code.,dead_code,sound/usb/mixer_quirks.c,1,not_checked,0,file_exists_out_of_scope
+sound/usb/midi.c,2135,snd_usbmidi_create,error,we previously assumed 'quirk' could be null (see line 2124),null_deref,sound/usb/midi.c,0,not_checked,0,function_symbol_absent
+fs/proc/task_mmu.c,404,smaps_pte_range,info,ignoring unreachable code.,dead_code,fs/proc/task_mmu.c,1,completed,0,no_longer_reported
+fs/proc/task_mmu.c,405,smaps_pte_range,info,ignoring unreachable code.,dead_code,fs/proc/task_mmu.c,1,completed,0,no_longer_reported
+fs/proc/root.c,133,proc_mount,error,we previously assumed 'sb->s_root' could be null (see line 118),null_deref,fs/proc/root.c,0,completed,0,function_symbol_absent
+net/bluetooth/l2cap_sock.c,803,l2cap_sock_shutdown,warn,variable dereferenced before check 'sk' (see line 798),null_deref,net/bluetooth/l2cap_sock.c,1,not_checked,0,file_exists_out_of_scope
+net/bridge/br_forward.c,239,br_multicast_flood,error,potential null derefence 'p'.,null_deref,net/bridge/br_forward.c,1,not_checked,0,file_exists_out_of_scope
+net/bridge/br_forward.c,239,br_multicast_flood,error,we previously assumed 'p' could be null (see line 227),null_deref,net/bridge/br_forward.c,1,not_checked,0,file_exists_out_of_scope
+net/can/af_can.c,551,can_rx_unregister,error,we previously assumed 'dev' could be null (see line 501),null_deref,net/can/af_can.c,1,not_checked,0,file_exists_out_of_scope
+drivers/gpu/drm/i915/i915_dma.c,847,i915_set_status_page,warn,variable dereferenced before check 'dev_priv' (see line 842),null_deref,,,not_checked,0,file_removed_or_moved
+lib/list_sort.c,77,merge_and_restore_back_links,warn,variable dereferenced before check 'tail->next' (see line 75),null_deref,lib/list_sort.c,0,completed,0,function_symbol_absent
+net/bridge/netfilter/ebtables.c,269,ebt_do_table,error,potential null derefence 'cs'.,null_deref,net/bridge/netfilter/ebtables.c,1,not_checked,0,file_exists_out_of_scope
+drivers/gpu/drm/i915/intel_display.c,5646,ironlake_crtc_mode_set,error,potential null derefence 'has_edp_encoder'.,null_deref,,,not_checked,0,file_removed_or_moved
+lib/lzo/lzo1x_decompress.c,117,lzo1x_decompress_safe,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+fs/ubifs/tnc.c,1905,correct_parent_keys,warn,variable dereferenced before check 'znode->parent' (see line 1899),null_deref,fs/ubifs/tnc.c,1,not_checked,0,file_exists_out_of_scope
+net/core/skbuff.c,728,skb_copy_ubufs,error,potential null derefence 'head'.,null_deref,net/core/skbuff.c,1,completed,0,no_longer_reported
+net/core/skbuff.c,2741,skb_segment,error,potential null derefence 'tail'.,null_deref,net/core/skbuff.c,1,completed,1,persists_same_class
+lib/xz/xz_dec_lzma2.c,789,lzma_reset,error,buffer overflow 'probs' 16 <= 14133,bounds,lib/xz/xz_dec_lzma2.c,1,completed,0,no_longer_reported
+fs/ubifs/find.c,314,ubifs_find_dirty_leb,warn,variable dereferenced before check 'lp' (see line 306),null_deref,fs/ubifs/find.c,1,not_checked,0,file_exists_out_of_scope
+lib/zlib_inflate/inftrees.c,240,zlib_inflate_table,error,buffer overflow 'count' 16 <= 16,bounds,lib/zlib_inflate/inftrees.c,1,completed,0,no_longer_reported
+fs/udf/namei.c,210,udf_find_entry,error,potential null derefence 'fibh->ebh'.,null_deref,fs/udf/namei.c,0,not_checked,0,function_symbol_absent
+fs/udf/super.c,713,udf_find_fileset,info,ignoring unreachable code.,dead_code,fs/udf/super.c,1,not_checked,0,file_exists_out_of_scope
+fs/udf/super.c,1194,udf_load_partdesc,error,potentially derefencing uninitialized 'map'.,uninitialized,fs/udf/super.c,1,not_checked,0,file_exists_out_of_scope
+lib/decompress_inflate.c,180,gunzip,warn,possible memory leak of 'zbuf',memory_leak,lib/decompress_inflate.c,1,completed,0,no_longer_reported
+lib/radix-tree.c,600,radix_tree_tag_get,warn,variable dereferenced before check 'node' (see line 591),null_deref,lib/radix-tree.c,1,completed,0,no_longer_reported
+lib/rbtree.c,166,__rb_erase_color,error,we previously assumed 'other->rb_left' could be null (see line 155),null_deref,lib/rbtree.c,1,completed,0,no_longer_reported
+lib/rbtree.c,173,__rb_erase_color,error,we previously assumed 'other->rb_right' could be null (see line 164),null_deref,lib/rbtree.c,1,completed,0,no_longer_reported
+lib/ts_fsm.c,182,fsm_find,error,potentially derefencing uninitialized 'data'.,uninitialized,lib/ts_fsm.c,1,not_checked,0,file_exists_out_of_scope
+drivers/gpu/drm/nouveau/nouveau_perf.c,203,nouveau_perf_init,error,potential null derefence 'perf'.,null_deref,,,not_checked,0,file_removed_or_moved
+net/dcb/dcbnl.c,1212,dcbnl_build_peer_app,error,potential null derefence 'table'.,null_deref,net/dcb/dcbnl.c,1,not_checked,0,file_exists_out_of_scope
+net/dcb/dcbnl.c,1897,dcb_doit,warn,variable dereferenced before check 'skb' (see line 1893),null_deref,net/dcb/dcbnl.c,1,not_checked,0,file_exists_out_of_scope
+drivers/gpu/drm/radeon/atombios_crtc.c,620,atombios_adjust_pll,error,potential null derefence 'radeon_encoder'.,null_deref,drivers/gpu/drm/radeon/atombios_crtc.c,1,not_checked,0,file_exists_out_of_scope
+net/dccp/ccids/lib/loss_interval.c,159,tfrc_lh_interval_add,error,we previously assumed 'cur' could be null (see line 143),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/gpu/drm/nouveau/nvc0_graph.c,286,nvc0_graph_context_new,error,we previously assumed 'priv->grctx_vals' could be null (see line 279),null_deref,,,not_checked,0,file_removed_or_moved
+net/ipv4/route.c,1248,rt_intern_hash,error,potential null derefence 'candp'.,null_deref,net/ipv4/route.c,0,completed,0,function_symbol_absent
+net/ipv4/route.c,2777,ip_route_output_slow,error,potential null derefence 'res.fi'.,null_deref,net/ipv4/route.c,0,completed,0,function_symbol_absent
+net/ipv6/netfilter/ip6table_filter.c,83,ip6table_filter_init,warn,5 is more than 1 (max 'forward' can be) so this is always false.,logic_other,net/ipv6/netfilter/ip6table_filter.c,1,not_checked,0,file_exists_out_of_scope
+net/ipv4/inet_timewait_sock.c,232,inet_twdr_do_twkill_work,info,ignoring unreachable code.,dead_code,net/ipv4/inet_timewait_sock.c,0,completed,0,function_symbol_absent
+drivers/gpu/drm/radeon/radeon_legacy_tv.c,652,radeon_legacy_tv_mode_set,error,buffer overflow 'SLOPE_value' 5 <= 5,bounds,drivers/gpu/drm/radeon/radeon_legacy_tv.c,1,not_checked,0,file_exists_out_of_scope
+drivers/gpu/drm/radeon/radeon_legacy_tv.c,653,radeon_legacy_tv_mode_set,error,buffer overflow 'SLOPE_value' 5 <= 5,bounds,drivers/gpu/drm/radeon/radeon_legacy_tv.c,1,not_checked,0,file_exists_out_of_scope
+drivers/gpu/drm/radeon/radeon_legacy_tv.c,656,radeon_legacy_tv_mode_set,error,buffer overflow 'YCOEF_EN_value' 5 <= 5,bounds,drivers/gpu/drm/radeon/radeon_legacy_tv.c,1,not_checked,0,file_exists_out_of_scope
+drivers/gpu/drm/radeon/radeon_legacy_tv.c,656,radeon_legacy_tv_mode_set,error,buffer overflow 'YCOEF_value' 5 <= 5,bounds,drivers/gpu/drm/radeon/radeon_legacy_tv.c,1,not_checked,0,file_exists_out_of_scope
+drivers/gpu/drm/radeon/radeon_legacy_tv.c,657,radeon_legacy_tv_mode_set,error,buffer overflow 'SLOPE_value' 5 <= 5,bounds,drivers/gpu/drm/radeon/radeon_legacy_tv.c,1,not_checked,0,file_exists_out_of_scope
+drivers/gpu/drm/radeon/radeon_legacy_tv.c,660,radeon_legacy_tv_mode_set,error,buffer overflow 'SLOPE_value' 5 <= 5,bounds,drivers/gpu/drm/radeon/radeon_legacy_tv.c,1,not_checked,0,file_exists_out_of_scope
+drivers/gpu/drm/radeon/r600_blit.c,629,r600_blit_copy,warn,variable dereferenced before check 'dev_priv->blit_vb' (see line 625),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/gpu/drm/radeon/r600_blit.c,717,r600_blit_copy,warn,variable dereferenced before check 'dev_priv->blit_vb' (see line 714),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/gpu/drm/radeon/r600_blit.c,795,r600_blit_swap,warn,variable dereferenced before check 'dev_priv->blit_vb' (see line 791),null_deref,,,not_checked,0,file_removed_or_moved
+include/net/dst.h,176,dst_metric,error,potentially derefencing uninitialized '__warned'.,uninitialized,include/net/dst.h,1,not_checked,0,file_exists_out_of_scope
+drivers/gpu/drm/nouveau/nv50_display.c,841,nv50_display_unk20_handler,error,we previously assumed 'dcb' could be null (see line 753),null_deref,,,not_checked,0,file_removed_or_moved
+include/net/netfilter/xt_log.h,39,sb_open,warn,returning with unbalanced local_bh_disable,lock_imbalance,,,not_checked,0,file_removed_or_moved
+include/net/netfilter/xt_log.h,51,sb_close,warn,returning with unbalanced local_bh_disable,lock_imbalance,,,not_checked,0,file_removed_or_moved
+net/ipv4/udp.c,2208,udp_table_init,error,we previously assumed 'table->hash' could be null (see line 2200),null_deref,net/ipv4/udp.c,1,completed,0,no_longer_reported
+drivers/gpu/drm/radeon/r200.c,261,r200_packet0_check,error,buffer overflow 'track->textures[i]->cube_info' 5 <= 34,bounds,drivers/gpu/drm/radeon/r200.c,1,not_checked,0,file_exists_out_of_scope
+drivers/gpu/drm/radeon/r200.c,263,r200_packet0_check,error,buffer overflow 'track->textures[i]->cube_info' 5 <= 34,bounds,drivers/gpu/drm/radeon/r200.c,1,not_checked,0,file_exists_out_of_scope
+net/ipv6/addrconf.c,806,ipv6_del_addr,error,potential null derefence 'rt'.,null_deref,net/ipv6/addrconf.c,1,completed,0,no_longer_reported
+net/ipv4/icmp.c,447,icmp_route_lookup,error,potential null derefence 'rt'.,null_deref,net/ipv4/icmp.c,1,completed,0,no_longer_reported
+net/ipv6/addrlabel.c,273,__ip6addrlbl_add,error,potential null derefence 'p'.,null_deref,net/ipv6/addrlabel.c,1,completed,0,no_longer_reported
+net/ipv4/igmp.c,2176,ip_mc_msfget,error,we previously assumed 'psl' could be null (see line 2162),null_deref,net/ipv4/igmp.c,1,completed,0,no_longer_reported
+net/ipv4/fib_trie.c,962,insert_leaf_info,error,potential null derefence 'li'.,null_deref,net/ipv4/fib_trie.c,0,completed,0,function_symbol_absent
+net/ipv4/fib_trie.c,1128,fib_insert_node,error,potential null derefence 'tp'.,null_deref,net/ipv4/fib_trie.c,1,completed,0,no_longer_reported
+net/ipv6/mcast.c,1218,igmp6_event_query,error,potential null derefence 'mlh2'.,null_deref,net/ipv6/mcast.c,1,completed,0,no_longer_reported
+net/ipv6/ip6_flowlabel.c,655,ip6fl_get_next,info,ignoring unreachable code.,dead_code,net/ipv6/ip6_flowlabel.c,1,completed,0,no_longer_reported
+drivers/gpu/drm/drm_lock.c,84,drm_lock,warn,variable dereferenced before check 'master->lock.hw_lock' (see line 69),null_deref,,,not_checked,0,file_removed_or_moved
+net/ipv6/xfrm6_output.c,154,__xfrm6_output,error,we previously assumed 'x' could be null (see line 149),null_deref,net/ipv6/xfrm6_output.c,1,completed,0,no_longer_reported
+net/ipv6/fib6_rules.c,91,fib6_rule_action,error,potential null derefence 'rt'.,null_deref,net/ipv6/fib6_rules.c,1,not_checked,0,file_exists_out_of_scope
+net/ipv4/netfilter/nf_nat_proto_gre.c,77,gre_unique_tuple,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/gpu/drm/drm_edid.c,161,drm_edid_block_valid,warn,if();,logic_other,drivers/gpu/drm/drm_edid.c,1,completed,0,no_longer_reported
+net/ipv4/netfilter/iptable_filter.c,91,iptable_filter_init,warn,5 is more than 1 (max 'forward' can be) so this is always false.,logic_other,net/ipv4/netfilter/iptable_filter.c,1,not_checked,0,file_exists_out_of_scope
+drivers/gpu/drm/drm_fb_helper.c,1189,drm_target_preferred,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/hwmon/w83627hf.c,1715,w83627hf_update_device,error,buffer overflow 'regpwm_627hf' 2 <= 2,bounds,drivers/hwmon/w83627hf.c,1,not_checked,0,file_exists_out_of_scope
+drivers/hwmon/w83793.c,1276,watchdog_open,error,potential null derefence 'data'.,null_deref,drivers/hwmon/w83793.c,1,not_checked,0,file_exists_out_of_scope
+drivers/hwmon/w83781d.c,396,store_temp_max,error,buffer overflow 'data->temp_max_add' 2 <= 2,bounds,drivers/hwmon/w83781d.c,0,not_checked,0,function_symbol_absent
+drivers/hwmon/w83781d.c,397,store_temp_max_hyst,error,buffer overflow 'data->temp_max_hyst_add' 2 <= 2,bounds,drivers/hwmon/w83781d.c,0,not_checked,0,function_symbol_absent
+drivers/hwmon/w83791d.c,954,store_temp23,warn,value 32768 can't fit into 32767 'data->temp_add[nr][index]',bounds,drivers/hwmon/w83791d.c,1,not_checked,0,file_exists_out_of_scope
+drivers/hwmon/dme1737.c,1022,set_zone,error,testing array offset 'ix' after use.,bounds,drivers/hwmon/dme1737.c,1,not_checked,0,file_exists_out_of_scope
+drivers/hwmon/dme1737.c,1023,set_zone,error,testing array offset 'ix' after use.,bounds,drivers/hwmon/dme1737.c,1,not_checked,0,file_exists_out_of_scope
+drivers/hwmon/fschmd.c,785,watchdog_open,error,potential null derefence 'data'.,null_deref,drivers/hwmon/fschmd.c,1,not_checked,0,file_exists_out_of_scope
+drivers/infiniband/core/verbs.c,119,rdma_node_get_transport,info,ignoring unreachable code.,dead_code,drivers/infiniband/core/verbs.c,1,not_checked,0,file_exists_out_of_scope
+net/mac80211/key.c,295,__ieee80211_key_replace,error,we previously assumed 'new' could be null (see line 286),null_deref,net/mac80211/key.c,0,partial,0,function_symbol_absent
+drivers/hwmon/lm63.c,445,set_temp11,warn,value 65504 can't fit into 32767 'data->temp11[nr]',bounds,drivers/hwmon/lm63.c,1,not_checked,0,file_exists_out_of_scope
+drivers/hwmon/lm63.c,447,set_temp11,warn,value 32768 can't fit into 32767 'data->temp11[nr]',bounds,drivers/hwmon/lm63.c,1,not_checked,0,file_exists_out_of_scope
+drivers/infiniband/core/mad.c,852,alloc_send_rmpp_list,error,potential null derefence 'seg'.,null_deref,drivers/infiniband/core/mad.c,1,not_checked,0,file_exists_out_of_scope
+drivers/infiniband/core/mad.c,1338,add_nonoui_reg_req,error,we previously assumed '*method' could be null (see line 1325),null_deref,drivers/infiniband/core/mad.c,1,not_checked,0,file_exists_out_of_scope
+drivers/infiniband/core/user_mad.c,646,ib_umad_reg_agent,error,buffer overflow 'umm' 4 <= 6,bounds,drivers/infiniband/core/user_mad.c,1,not_checked,0,file_exists_out_of_scope
+drivers/infiniband/core/user_mad.c,646,ib_umad_reg_agent,error,buffer overflow 'umm' 4 <= 7,bounds,drivers/infiniband/core/user_mad.c,1,not_checked,0,file_exists_out_of_scope
+drivers/input/keyboard/adp5588-keys.c,278,adp5588_report_events,error,buffer overflow 'kpad->keycode' 80 <= 114,bounds,drivers/input/keyboard/adp5588-keys.c,1,not_checked,0,file_exists_out_of_scope
+drivers/input/keyboard/adp5588-keys.c,464,adp5588_probe,error,we previously assumed 'pdata->gpimap' could be null (see line 453),null_deref,drivers/input/keyboard/adp5588-keys.c,1,not_checked,0,file_exists_out_of_scope
+drivers/hwmon/smsc47m192.c,302,set_temp_offset,error,buffer overflow 'data->temp_offset' 3 <= 3,bounds,drivers/hwmon/smsc47m192.c,0,not_checked,0,function_symbol_absent
+drivers/input/misc/uinput.c,645,uinput_ioctl_handler,error,we previously assumed 'udev->dev' could be null (see line 629),null_deref,drivers/input/misc/uinput.c,1,not_checked,0,file_exists_out_of_scope
+drivers/infiniband/hw/cxgb3/iwch_cm.c,738,connect_reply_upcall,error,we previously assumed 'ep->com.cm_id' could be null (see line 732),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/input/mouse/psmouse-base.c,1475,psmouse_reconnect,error,we previously assumed 'psmouse' could be null (see line 1474),null_deref,drivers/input/mouse/psmouse-base.c,1,completed,0,no_longer_reported
+net/netfilter/nfnetlink_log.c,467,__build_packet_message,error,we previously assumed 'skb->dev' could be null (see line 456),null_deref,net/netfilter/nfnetlink_log.c,1,completed,1,persists_same_message
+drivers/hwmon/w83627ehf.c,2424,w83627ehf_probe,warn,buffer overflow 'sda_pwm' 4 <= 4,bounds,drivers/hwmon/w83627ehf.c,1,not_checked,0,file_exists_out_of_scope
+drivers/hwmon/w83627ehf.c,2426,w83627ehf_probe,warn,buffer overflow 'sda_pwm_mode' 4 <= 4,bounds,drivers/hwmon/w83627ehf.c,1,not_checked,0,file_exists_out_of_scope
+drivers/hwmon/w83627ehf.c,2428,w83627ehf_probe,warn,buffer overflow 'sda_pwm_enable' 4 <= 4,bounds,drivers/hwmon/w83627ehf.c,1,not_checked,0,file_exists_out_of_scope
+drivers/hwmon/w83627ehf.c,2430,w83627ehf_probe,warn,buffer overflow 'sda_target_temp' 4 <= 4,bounds,drivers/hwmon/w83627ehf.c,1,not_checked,0,file_exists_out_of_scope
+drivers/hwmon/w83627ehf.c,2432,w83627ehf_probe,warn,buffer overflow 'sda_tolerance' 4 <= 4,bounds,drivers/hwmon/w83627ehf.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/nf_conntrack_core.c,672,__nf_conntrack_alloc,warn,buffer overflow 'ct->tuplehash' 2 <= 2,bounds,net/netfilter/nf_conntrack_core.c,1,completed,0,no_longer_reported
+drivers/infiniband/hw/cxgb3/iwch_provider.c,1016,iwch_create_qp,error,potential null derefence 'ucontext'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/infiniband/hw/cxgb3/iwch_provider.c,1017,iwch_create_qp,error,we previously assumed 'ucontext' could be null (see line 940),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/input/mouse/vsxxxaa.c,147,vsxxxaa_queue_byte,error,buffer overflow 'mouse->buf' 15 <= 15,bounds,drivers/input/mouse/vsxxxaa.c,1,not_checked,0,file_exists_out_of_scope
+drivers/infiniband/hw/mlx4/ah.c,161,mlx4_ib_create_ah,warn,possible memory leak of 'ah',memory_leak,drivers/infiniband/hw/mlx4/ah.c,1,not_checked,0,file_exists_out_of_scope
+drivers/infiniband/hw/cxgb4/cm.c,1995,peer_abort,warn,variable dereferenced before check 'ep' (see line 1992),null_deref,drivers/infiniband/hw/cxgb4/cm.c,1,not_checked,0,file_exists_out_of_scope
+drivers/infiniband/hw/mlx4/cq.c,404,mlx4_ib_resize_cq,warn,variable dereferenced before check 'cq->resize_buf' (see line 385),null_deref,drivers/infiniband/hw/mlx4/cq.c,1,not_checked,0,file_exists_out_of_scope
+drivers/infiniband/hw/cxgb4/qp.c,1513,c4iw_create_qp,error,potential null derefence 'ucontext'.,null_deref,drivers/infiniband/hw/cxgb4/qp.c,1,not_checked,0,file_exists_out_of_scope
+drivers/infiniband/hw/cxgb4/qp.c,1515,c4iw_create_qp,error,we previously assumed 'ucontext' could be null (see line 1443),null_deref,drivers/infiniband/hw/cxgb4/qp.c,1,not_checked,0,file_exists_out_of_scope
+drivers/infiniband/hw/mthca/mthca_cmd.c,371,mthca_cmd_poll,error,we previously assumed 'out_param' could be null (see line 353),null_deref,drivers/infiniband/hw/mthca/mthca_cmd.c,1,not_checked,0,file_exists_out_of_scope
+drivers/infiniband/hw/mthca/mthca_cmd.c,454,mthca_cmd_wait,error,we previously assumed 'out_param' could be null (see line 432),null_deref,drivers/infiniband/hw/mthca/mthca_cmd.c,1,not_checked,0,file_exists_out_of_scope
+drivers/isdn/capi/capiutil.c,407,command_2_index,warn,if();,logic_other,,,not_checked,0,file_removed_or_moved
+net/netfilter/nf_conntrack_ftp.c,491,help,error,buffer overflow 'search[dir]' 2 <= 2,bounds,net/netfilter/nf_conntrack_ftp.c,1,completed,0,no_longer_reported
+drivers/isdn/capi/capi.c,882,capi_ioctl,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/infiniband/hw/nes/nes_nic.c,229,nes_netdev_open,error,potential null derefence 'first_nesvnic'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/infiniband/hw/nes/nes_nic.c,305,nes_netdev_stop,error,potential null derefence 'first_nesvnic'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/infiniband/hw/nes/nes_verbs.c,2187,nes_reg_phys_mr,error,potential null derefence 'root_vpbl.pbl_vbase'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/infiniband/hw/nes/nes_verbs.c,2216,nes_reg_phys_mr,error,potential null derefence 'vpbl.pbl_vbase'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/infiniband/hw/nes/nes_verbs.c,2464,nes_reg_user_mr,error,potential null derefence 'root_vpbl.pbl_vbase'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/infiniband/hw/nes/nes_verbs.c,2488,nes_reg_user_mr,error,potential null derefence 'vpbl.pbl_vbase'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/infiniband/hw/nes/nes_verbs.c,2549,nes_reg_user_mr,error,we previously assumed 'root_vpbl.leaf_vpbl' could be null (see line 2434),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/infiniband/hw/nes/nes_cm.c,726,schedule_nes_timer,warn,possible memory leak of 'new_send',memory_leak,,,not_checked,0,file_removed_or_moved
+drivers/infiniband/hw/nes/nes_cm.c,3250,nes_reject,warn,536 is more than 255 (max 'pdata_len + 24' can be) so this is always false.,logic_other,,,not_checked,0,file_removed_or_moved
+drivers/isdn/gigaset/i4l.c,515,gigaset_isdn_icall,error,we previously assumed 'bcs' could be null (see line 499),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/infiniband/ulp/ipoib/ipoib_cm.c,684,ipoib_cm_handle_rx_wc,error,we previously assumed 'p' could be null (see line 611),null_deref,drivers/infiniband/ulp/ipoib/ipoib_cm.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/xt_TPROXY.c,62,tproxy_laddr4,info,ignoring unreachable code.,dead_code,net/netfilter/xt_TPROXY.c,0,not_checked,0,function_symbol_absent
+drivers/isdn/hardware/mISDN/hfcmulti.c,1229,init_chip,error,potential null derefence 'plx_last_hc'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/infiniband/ulp/srp/ib_srp.c,1063,srp_process_rsp,error,we previously assumed 'scmnd' could be null (see line 1059),null_deref,drivers/infiniband/ulp/srp/ib_srp.c,1,not_checked,0,file_exists_out_of_scope
+net/netlabel/netlabel_domainhash.c,535,netlbl_domhsh_remove_af4,info,loop could be replaced with if statement.,dead_code,net/netlabel/netlabel_domainhash.c,1,completed,2,persists_same_class
+net/netlabel/netlabel_domainhash.c,534,netlbl_domhsh_remove_af4,info,ignoring unreachable code.,dead_code,net/netlabel/netlabel_domainhash.c,1,completed,2,persists_same_message
+net/netlabel/netlabel_domainhash.c,538,netlbl_domhsh_remove_af4,info,loop could be replaced with if statement.,dead_code,net/netlabel/netlabel_domainhash.c,1,completed,2,persists_same_class
+net/netlabel/netlabel_domainhash.c,537,netlbl_domhsh_remove_af4,info,ignoring unreachable code.,dead_code,net/netlabel/netlabel_domainhash.c,1,completed,2,persists_same_message
+net/netlabel/netlabel_unlabeled.c,615,netlbl_unlhsh_condremove_iface,info,loop could be replaced with if statement.,dead_code,net/netlabel/netlabel_unlabeled.c,1,completed,2,persists_same_class
+net/netlabel/netlabel_unlabeled.c,614,netlbl_unlhsh_condremove_iface,info,ignoring unreachable code.,dead_code,net/netlabel/netlabel_unlabeled.c,1,completed,2,persists_same_message
+net/netlabel/netlabel_unlabeled.c,618,netlbl_unlhsh_condremove_iface,info,loop could be replaced with if statement.,dead_code,net/netlabel/netlabel_unlabeled.c,1,completed,2,persists_same_class
+net/netlabel/netlabel_unlabeled.c,617,netlbl_unlhsh_condremove_iface,info,ignoring unreachable code.,dead_code,net/netlabel/netlabel_unlabeled.c,1,completed,2,persists_same_message
+net/netlink/genetlink.c,954,genlmsg_mcast,error,potential null derefence 'prev'.,null_deref,net/netlink/genetlink.c,1,completed,0,no_longer_reported
+net/packet/af_packet.c,452,__packet_get_status,info,ignoring unreachable code.,dead_code,net/packet/af_packet.c,1,completed,1,persists_same_message
+net/packet/af_packet.c,1090,packet_current_rx_frame,info,ignoring unreachable code.,dead_code,net/packet/af_packet.c,1,completed,1,persists_same_message
+net/packet/af_packet.c,1147,packet_increment_rx_head,info,ignoring unreachable code.,dead_code,net/packet/af_packet.c,1,completed,1,persists_same_message
+net/netfilter/xt_hashlimit.c,494,hashlimit_init_dst,info,ignoring unreachable code.,dead_code,net/netfilter/xt_hashlimit.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/xt_hashlimit.c,713,dl_seq_real_show,info,ignoring unreachable code.,dead_code,net/netfilter/xt_hashlimit.c,1,not_checked,0,file_exists_out_of_scope
+drivers/isdn/hisax/config.c,1242,HiSax_inithardware,error,strcpy() 'id' too large for 'ids' (64 vs 20),bounds,,,not_checked,0,file_removed_or_moved
+drivers/isdn/hisax/config.c,1247,HiSax_inithardware,error,strcpy() 'id' too large for 'ids' (64 vs 20),bounds,,,not_checked,0,file_removed_or_moved
+net/rds/send.c,598,rds_send_remove_from_sock,error,potential null derefence 'rs'.,null_deref,net/rds/send.c,1,not_checked,0,file_exists_out_of_scope
+drivers/isdn/hisax/l3ni1.c,2067,l3ni1_cmd_global,error,potential null derefence 'pc'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/isdn/hisax/l3ni1.c,2072,l3ni1_cmd_global,warn,variable dereferenced before check 'pc' (see line 2068),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/isdn/hisax/l3ni1.c,2077,l3ni1_cmd_global,warn,variable dereferenced before check 'pc' (see line 2068),null_deref,,,not_checked,0,file_removed_or_moved
+net/netfilter/ipvs/ip_vs_conn.c,973,ip_vs_conn_seq_next,info,loop could be replaced with if statement.,dead_code,net/netfilter/ipvs/ip_vs_conn.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/ipvs/ip_vs_conn.c,971,ip_vs_conn_seq_next,info,ignoring unreachable code.,dead_code,net/netfilter/ipvs/ip_vs_conn.c,1,not_checked,0,file_exists_out_of_scope
+net/rds/ib_send.c,979,rds_ib_xmit_rdma,error,potential null derefence 'prev'.,null_deref,net/rds/ib_send.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/ipvs/ip_vs_ctl.c,1949,ip_vs_info_seq_next,info,loop could be replaced with if statement.,dead_code,net/netfilter/ipvs/ip_vs_ctl.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/ipvs/ip_vs_ctl.c,1947,ip_vs_info_seq_next,info,ignoring unreachable code.,dead_code,net/netfilter/ipvs/ip_vs_ctl.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/ipvs/ip_vs_ctl.c,1966,ip_vs_info_seq_next,info,loop could be replaced with if statement.,dead_code,net/netfilter/ipvs/ip_vs_ctl.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/ipvs/ip_vs_ctl.c,1964,ip_vs_info_seq_next,info,ignoring unreachable code.,dead_code,net/netfilter/ipvs/ip_vs_ctl.c,1,not_checked,0,file_exists_out_of_scope
+net/sched/act_api.c,587,tcf_action_init,error,potential null derefence 'act_prev'.,null_deref,net/sched/act_api.c,1,completed,0,no_longer_reported
+net/sched/act_api.c,868,tca_action_gd,error,potential null derefence 'act_prev'.,null_deref,net/sched/act_api.c,1,completed,0,no_longer_reported
+net/sched/act_api.c,982,tc_ctl_action,warn,variable dereferenced before check 'skb' (see line 980),null_deref,net/sched/act_api.c,1,completed,0,no_longer_reported
+net/netfilter/ipvs/ip_vs_xmit.c,385,ip_vs_null_xmit,info,ignoring unreachable code.,dead_code,net/netfilter/ipvs/ip_vs_xmit.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/ipvs/ip_vs_xmit.c,789,ip_vs_tunnel_xmit,info,ignoring unreachable code.,dead_code,net/netfilter/ipvs/ip_vs_xmit.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/ipvs/ip_vs_xmit.c,904,ip_vs_tunnel_xmit_v6,info,ignoring unreachable code.,dead_code,net/netfilter/ipvs/ip_vs_xmit.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/ipvs/ip_vs_xmit.c,1021,ip_vs_dr_xmit,info,ignoring unreachable code.,dead_code,net/netfilter/ipvs/ip_vs_xmit.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/ipvs/ip_vs_xmit.c,1080,ip_vs_dr_xmit_v6,info,ignoring unreachable code.,dead_code,net/netfilter/ipvs/ip_vs_xmit.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/ipvs/ip_vs_app.c,530,ip_vs_app_seq_next,info,loop could be replaced with if statement.,dead_code,net/netfilter/ipvs/ip_vs_app.c,1,not_checked,0,file_exists_out_of_scope
+net/netfilter/ipvs/ip_vs_app.c,529,ip_vs_app_seq_next,info,ignoring unreachable code.,dead_code,net/netfilter/ipvs/ip_vs_app.c,1,not_checked,0,file_exists_out_of_scope
+net/rds/iw_send.c,733,rds_iw_xmit,error,potential null derefence 'prev'.,null_deref,,,not_checked,0,file_removed_or_moved
+net/sched/act_skbedit.c,134,tcf_skbedit_init,error,potential null derefence 'queue_mapping'.,null_deref,net/sched/act_skbedit.c,1,not_checked,0,file_exists_out_of_scope
+net/sched/act_skbedit.c,136,tcf_skbedit_init,error,potential null derefence 'mark'.,null_deref,net/sched/act_skbedit.c,1,not_checked,0,file_exists_out_of_scope
+drivers/isdn/hisax/hfc_pci.c,131,reset_hfcpci,warn,if();,logic_other,,,not_checked,0,file_removed_or_moved
+drivers/isdn/hisax/hfc_pci.c,161,reset_hfcpci,warn,if();,logic_other,,,not_checked,0,file_removed_or_moved
+drivers/isdn/hisax/hfc_pci.c,1539,hfcpci_bh,warn,if();,logic_other,,,not_checked,0,file_removed_or_moved
+drivers/isdn/hisax/hfc_sx.c,384,reset_hfcsx,warn,if();,logic_other,,,not_checked,0,file_removed_or_moved
+drivers/isdn/hisax/hfc_sx.c,414,reset_hfcsx,warn,if();,logic_other,,,not_checked,0,file_removed_or_moved
+drivers/isdn/hisax/hfc_sx.c,1289,hfcsx_bh,warn,if();,logic_other,,,not_checked,0,file_removed_or_moved
+drivers/md/md.c,5984,update_array_info,warn,add some parenthesis here?,logic_other,drivers/md/md.c,1,completed,0,no_longer_reported
+drivers/md/raid0.c,211,create_strip_zones,error,potential null derefence 'smallest'.,null_deref,drivers/md/raid0.c,1,not_checked,0,file_exists_out_of_scope
+drivers/md/raid1.c,2049,handle_read_error,warn,variable dereferenced before check 'bio' (see line 2038),null_deref,drivers/md/raid1.c,1,not_checked,0,file_exists_out_of_scope
+drivers/md/raid10.c,2326,handle_read_error,warn,variable dereferenced before check 'bio' (see line 2310),null_deref,drivers/md/raid10.c,1,not_checked,0,file_exists_out_of_scope
+net/sched/cls_route.c,489,route4_change,error,we previously assumed 'f->bkt' could be null (see line 456),null_deref,net/sched/cls_route.c,1,not_checked,0,file_exists_out_of_scope
+drivers/md/dm-log-userspace-transfer.c,110,fill_pkg,error,we previously assumed 'tfr' could be null (see line 84),null_deref,drivers/md/dm-log-userspace-transfer.c,1,not_checked,0,file_exists_out_of_scope
+net/sched/cls_tcindex.c,313,tcindex_set_parms,error,potential null derefence 'f'.,null_deref,,,not_checked,0,file_removed_or_moved
+net/sched/cls_tcindex.c,322,tcindex_set_parms,warn,possible memory leak of 'f',memory_leak,,,not_checked,0,file_removed_or_moved
+net/sched/cls_basic.c,224,basic_change,warn,possible memory leak of 'f',memory_leak,net/sched/cls_basic.c,1,not_checked,0,file_exists_out_of_scope
+drivers/isdn/i4l/isdn_net.c,2935,isdn_net_getcfg,error,strcpy() 'lp->slave->name' too large for 'cfg->slave' (16 vs 10),bounds,,,not_checked,0,file_removed_or_moved
+drivers/isdn/i4l/isdn_net.c,2942,isdn_net_getcfg,error,strcpy() 'lp->master->name' too large for 'cfg->master' (16 vs 10),bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/common/tuners/qt1010.c,385,qt1010_init,error,buffer overflow 'i2c_data' 34 <= 34,bounds,,,not_checked,0,file_removed_or_moved
+drivers/isdn/i4l/isdn_common.c,2273,register_isdn,error,buffer overflow 'dev->drv' 32 <= 32,bounds,,,not_checked,0,file_removed_or_moved
+drivers/isdn/i4l/isdn_common.c,2274,register_isdn,error,buffer overflow 'dev->drvid' 32 <= 32,bounds,,,not_checked,0,file_removed_or_moved
+net/sctp/sm_sideeffect.c,1622,sctp_cmd_interpreter,error,potential null derefence 'chunk'.,null_deref,net/sctp/sm_sideeffect.c,1,not_checked,0,file_exists_out_of_scope
+drivers/md/raid5.c,1663,raid5_end_read_request,info,ignoring unreachable code.,dead_code,drivers/md/raid5.c,1,not_checked,0,file_exists_out_of_scope
+drivers/md/raid5.c,1785,raid5_end_write_request,info,ignoring unreachable code.,dead_code,drivers/md/raid5.c,1,not_checked,0,file_exists_out_of_scope
+drivers/media/common/saa7146_fops.c,312,fops_mmap,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/common/saa7146_fops.c,374,fops_read,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/common/saa7146_fops.c,392,fops_write,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+net/sctp/outqueue.c,849,sctp_outq_flush,error,potential null derefence 'packet'.,null_deref,net/sctp/outqueue.c,1,not_checked,0,file_exists_out_of_scope
+net/sctp/outqueue.c,1073,sctp_outq_flush,error,potential null derefence 'transport'.,null_deref,net/sctp/outqueue.c,1,not_checked,0,file_exists_out_of_scope
+net/sctp/socket.c,1209,__sctp_connect,error,potential null derefence 'asoc'.,null_deref,net/sctp/socket.c,1,not_checked,0,file_exists_out_of_scope
+net/sctp/socket.c,1210,__sctp_connect,error,potential null derefence 'sa_addr'.,null_deref,net/sctp/socket.c,1,not_checked,0,file_exists_out_of_scope
+drivers/isdn/mISDN/dsp_cmx.c,1331,dsp_cmx_send_member,error,we previously assumed 'dsp->conf' could be null (see line 1329),null_deref,,,not_checked,0,file_removed_or_moved
+net/sctp/output.c,552,sctp_packet_transmit,error,we previously assumed 'asoc' could be null (see line 540),null_deref,net/sctp/output.c,1,not_checked,0,file_exists_out_of_scope
+net/sunrpc/clnt.c,308,rpc_create,error,snprintf() chops off the last chars of 'sun->sun_path': 108 vs 48,bounds,net/sunrpc/clnt.c,1,completed,0,no_longer_reported
+net/sunrpc/xprt.c,718,xprt_connect,error,we previously assumed 'task->tk_rqstp' could be null (see line 715),null_deref,net/sunrpc/xprt.c,1,completed,0,no_longer_reported
+drivers/media/dvb/dvb-core/dmxdev.c,674,dvb_dmxdev_filter_start,error,potential null derefence '*secfeed'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/dvb-core/dmxdev.c,674,dvb_dmxdev_filter_start,error,we previously assumed '*secfeed' could be null (see line 664),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/dvb-core/dmxdev.c,694,dvb_dmxdev_filter_start,error,potential null derefence '*secfilter'.,null_deref,,,not_checked,0,file_removed_or_moved
+net/sunrpc/auth_unix.c,82,unx_create_cred,error,we previously assumed 'acred->group_info' could be null (see line 75),null_deref,net/sunrpc/auth_unix.c,0,completed,0,function_symbol_absent
+net/sunrpc/auth_unix.c,130,unx_match,error,we previously assumed 'acred->group_info' could be null (see line 125),null_deref,net/sunrpc/auth_unix.c,1,completed,0,no_longer_reported
+drivers/media/video/au0828/au0828-video.c,913,get_ressource,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/dvb-core/dvb_net.c,941,dvb_net_filter_sec_set,error,potential null derefence '*secfilter'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_cfg.h,31,stb6100_get_frequency,error,potential null derefence 'frontend_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_cfg.h,33,stb6100_get_frequency,error,potential null derefence 'tuner_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_cfg.h,53,stb6100_set_frequency,error,potential null derefence 'frontend_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_cfg.h,55,stb6100_set_frequency,error,potential null derefence 'tuner_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_cfg.h,95,stb6100_set_bandwidth,error,potential null derefence 'frontend_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_cfg.h,97,stb6100_set_bandwidth,error,potential null derefence 'tuner_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+net/sunrpc/cache.c,402,cache_clean,warn,variable dereferenced before check 'current_detail' (see line 418),null_deref,net/sunrpc/cache.c,1,completed,0,no_longer_reported
+drivers/media/video/cx18/cx18-i2c.c,119,cx18_i2c_register,error,testing array offset 'idx' after use.,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_proc.h,29,stb6100_get_freq,error,potential null derefence 'frontend_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_proc.h,31,stb6100_get_freq,error,potential null derefence 'tuner_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_proc.h,60,stb6100_set_freq,error,potential null derefence 'frontend_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_proc.h,62,stb6100_set_freq,error,potential null derefence 'tuner_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_proc.h,89,stb6100_get_bandw,error,potential null derefence 'frontend_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_proc.h,91,stb6100_get_bandw,error,potential null derefence 'tuner_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_proc.h,120,stb6100_set_bandw,error,potential null derefence 'frontend_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stb6100_proc.h,122,stb6100_set_bandw,error,potential null derefence 'tuner_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+net/sunrpc/xprtrdma/svc_rdma_marshal.c,225,svc_rdma_xdr_decode_req,warn,buffer overflow 'rmsgp->rm_body.rm_padded.rm_pempty' 3 <= 4,bounds,,,not_checked,0,file_removed_or_moved
+net/sunrpc/xprtrdma/svc_rdma_marshal.c,271,svc_rdma_xdr_decode_deferred_req,warn,buffer overflow 'rmsgp->rm_body.rm_padded.rm_pempty' 3 <= 4,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/dvb-usb/vp702x.c,268,vp702x_rc_query,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+net/sunrpc/xprtrdma/rpc_rdma.c,226,rpcrdma_create_chunks,error,potential null derefence 'cur_wchunk'.,null_deref,net/sunrpc/xprtrdma/rpc_rdma.c,0,not_checked,0,function_symbol_absent
+net/sunrpc/xprtrdma/rpc_rdma.c,226,rpcrdma_create_chunks,error,we previously assumed 'cur_wchunk' could be null (see line 207),null_deref,net/sunrpc/xprtrdma/rpc_rdma.c,0,not_checked,0,function_symbol_absent
+net/sunrpc/xprtrdma/rpc_rdma.c,264,rpcrdma_create_chunks,error,potential null derefence 'warray'.,null_deref,net/sunrpc/xprtrdma/rpc_rdma.c,0,not_checked,0,function_symbol_absent
+drivers/media/video/cx231xx/cx231xx-audio.c,442,snd_cx231xx_capture_open,error,we previously assumed 'dev' could be null (see line 441),null_deref,,,not_checked,0,file_removed_or_moved
+net/unix/af_unix.c,899,unix_bind,error,potential null derefence 'dentry'.,null_deref,net/unix/af_unix.c,1,completed,0,no_longer_reported
+drivers/media/video/cx23885/cx23885-video.c,834,get_queue,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/video/cx23885/cx23885-video.c,847,get_resource,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/video/cx23885/cx23885-video.c,925,video_read,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/drxd_hard.c,2557,CDRXD,warn,assigning -40 to unsigned variable 'state->noise_cal.tdCal2k',logic_other,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/drxd_hard.c,2558,CDRXD,warn,assigning -24 to unsigned variable 'state->noise_cal.tdCal8k',logic_other,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/drxd_hard.c,2563,CDRXD,warn,assigning -21 to unsigned variable 'state->noise_cal.tdCal2k',logic_other,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/drxd_hard.c,2564,CDRXD,warn,assigning -24 to unsigned variable 'state->noise_cal.tdCal8k',logic_other,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/drxd_hard.c,2840,drxd_init,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/video/cx23885/cx23885-core.c,1538,cx23885_restart_queue,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/video/cx23885/cx23885-dvb.c,137,cx23885_dvb_gate_ctrl,error,we previously assumed 'fe' could be null (see line 130),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/video/cx23885/cx23885-dvb.c,1303,cx23885_dvb_register,error,we previously assumed 'fe0' could be null (see line 1288),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/video/cx88/cx88-video.c,767,get_queue,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/video/cx88/cx88-video.c,780,get_ressource,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/video/cx88/cx88-video.c,884,video_read,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+net/wireless/reg.c,2206,__set_regdom,error,we previously assumed 'request_wiphy' could be null (see line 2155),null_deref,net/wireless/reg.c,0,completed,0,function_symbol_absent
+drivers/media/video/cx88/cx88-mpeg.c,244,cx8802_restart_queue,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stv0900_core.c,530,stv0900_set_tuner,error,potential null derefence 'frontend_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stv0900_core.c,533,stv0900_set_tuner,error,potential null derefence 'tuner_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stv0900_core.c,558,stv0900_set_bandwidth,error,potential null derefence 'frontend_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stv0900_core.c,561,stv0900_set_bandwidth,error,potential null derefence 'tuner_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stv0900_sw.c,1175,stv0900_get_tuner_freq,error,potential null derefence 'frontend_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stv0900_sw.c,1178,stv0900_get_tuner_freq,error,potential null derefence 'tuner_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stv0900_sw.c,1743,stv0900_set_search_standard,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+net/wireless/nl80211.c,3776,nl80211_trigger_scan,error,we previously assumed 'request->ssids' could be null (see line 3714),null_deref,net/wireless/nl80211.c,1,partial,0,no_longer_reported
+net/wireless/nl80211.c,3998,nl80211_start_sched_scan,error,we previously assumed 'request->ssids' could be null (see line 3923),null_deref,net/wireless/nl80211.c,1,partial,0,no_longer_reported
+drivers/media/dvb/frontends/cx22700.c,172,cx22700_set_tps,error,buffer overflow 'fec_tab' 6 <= 6,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/cx22700.c,173,cx22700_set_tps,error,buffer overflow 'fec_tab' 6 <= 6,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/cx24110.c,210,cx24110_set_fec,error,buffer overflow 'rate' 7 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/cx24110.c,211,cx24110_set_fec,error,buffer overflow 'rate' 7 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/cx24110.c,213,cx24110_set_fec,error,buffer overflow 'rate' 7 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/cx24110.c,215,cx24110_set_fec,error,buffer overflow 'g1' 7 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/cx24110.c,216,cx24110_set_fec,error,buffer overflow 'g2' 7 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/cx24110.c,301,cx24110_set_symbolrate,error,buffer overflow 'bands' 3 <= 3,bounds,,,not_checked,0,file_removed_or_moved
+net/wireless/wext-compat.c,178,cfg80211_wext_giwrange,warn,assigning -110 to unsigned variable 'range->max_qual.level',logic_other,net/wireless/wext-compat.c,1,not_checked,0,file_exists_out_of_scope
+net/xfrm/xfrm_policy.c,1493,xfrm_bundle_create,error,potential null derefence 'dst_prev'.,null_deref,net/xfrm/xfrm_policy.c,1,completed,0,no_longer_reported
+net/xfrm/xfrm_policy.c,1494,xfrm_bundle_create,error,potential null derefence 'dst0'.,null_deref,net/xfrm/xfrm_policy.c,1,completed,0,no_longer_reported
+net/xfrm/xfrm_policy.c,1707,xfrm_bundle_lookup,error,we previously assumed 'xdst' could be null (see line 1687),null_deref,net/xfrm/xfrm_policy.c,1,completed,0,no_longer_reported
+net/xfrm/xfrm_policy.c,2366,xfrm_bundle_ok,warn,variable dereferenced before check 'dst->xfrm' (see line 2345),null_deref,net/xfrm/xfrm_policy.c,1,completed,0,no_longer_reported
+drivers/media/video/em28xx/em28xx-video.c,284,em28xx_copy_vbi,error,we previously assumed 'dev' could be null (see line 283),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/video/em28xx/em28xx-video.c,908,get_ressource,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/message/fusion/mptbase.c,6451,mpt_config,error,potential null derefence 'pExtHdr'.,null_deref,drivers/message/fusion/mptbase.c,1,not_checked,0,file_exists_out_of_scope
+drivers/message/fusion/mptscsih.c,1283,mptscsih_info,error,we previously assumed 'h' could be null (see line 1273),null_deref,drivers/message/fusion/mptscsih.c,1,not_checked,0,file_exists_out_of_scope
+drivers/message/fusion/mptscsih.c,1471,mptscsih_qcmd,error,we previously assumed 'vdevice' could be null (see line 1456),null_deref,drivers/message/fusion/mptscsih.c,1,not_checked,0,file_exists_out_of_scope
+drivers/message/fusion/mptfc.c,673,mptfc_qcmd_lck,error,potential null derefence 'rport'.,null_deref,drivers/message/fusion/mptfc.c,0,not_checked,0,function_symbol_absent
+drivers/message/fusion/mptsas.c,1255,mptsas_taskmgmt_complete,error,we previously assumed 'pScsiTmReply' could be null (see line 1227),null_deref,drivers/message/fusion/mptsas.c,1,not_checked,0,file_exists_out_of_scope
+drivers/message/fusion/mptsas.c,3888,mptsas_not_responding_devices,error,we previously assumed 'port_info->phy_info' could be null (see line 3875),null_deref,drivers/message/fusion/mptsas.c,1,not_checked,0,file_exists_out_of_scope
+drivers/message/fusion/mptctl.c,1006,mptctl_do_fw_download,info,ignoring unreachable code.,dead_code,drivers/message/fusion/mptctl.c,1,not_checked,0,file_exists_out_of_scope
+drivers/media/dvb/frontends/dib0090.c,1146,dib0090_pwm_gain_reset,error,we previously assumed 'state->rf_ramp' could be null (see line 1110),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/af9013.c,600,af9013_set_frontend,error,buffer overflow 'coeff_lut' 12 <= 12,bounds,,,not_checked,0,file_removed_or_moved
+drivers/misc/eeprom/eeprom.c,113,eeprom_read,error,buffer overflow 'data->data' 256 <= 256,bounds,,,not_checked,0,file_removed_or_moved
+drivers/misc/eeprom/eeprom.c,116,eeprom_read,warn,buffer overflow 'data->data' 256 <= 256,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/video/gspca/xirlink_cit.c,1911,cit_start_model2,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/video/gspca/xirlink_cit.c,1916,cit_start_model2,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/video/gspca/xirlink_cit.c,1993,cit_start_model2,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/video/gspca/xirlink_cit.c,1996,cit_start_model2,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/video/gspca/xirlink_cit.c,2045,cit_start_model2,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/misc/eeprom/max6875.c,129,max6875_read,warn,buffer overflow 'data->data' 512 <= 512,bounds,drivers/misc/eeprom/max6875.c,1,not_checked,0,file_exists_out_of_scope
+drivers/media/video/ivtv/ivtv-i2c.c,270,ivtv_i2c_register,error,testing array offset 'idx' after use.,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stv090x.c,2665,stv090x_get_sig_params,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/media/video/ivtv/ivtv-queue.c,145,ivtv_queue_move,error,we previously assumed 'steal' could be null (see line 138),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/ds3000.c,684,ds3000_read_snr,error,buffer overflow 'dvbs2_snr_tab' 80 <= 80,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stv0367.c,923,stv0367_get_tuner_freq,error,potential null derefence 'frontend_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/stv0367.c,925,stv0367_get_tuner_freq,error,potential null derefence 'tuner_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/ngene/ngene-core.c,1543,init_channel,error,potential null derefence 'chan->fe'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/ngene/ngene-core.c,1543,init_channel,error,we previously assumed 'chan->fe' could be null (see line 1535),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/video/pvrusb2/pvrusb2-hdw.c,3796,pvr2_send_request_ex,error,we previously assumed 'write_data' could be null (see line 3768),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/video/pvrusb2/pvrusb2-hdw.c,3951,pvr2_send_request_ex,error,we previously assumed 'read_data' could be null (see line 3769),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/pluto2/pluto2.c,485,lg_tdtpe001p_tuner_set_params,error,buffer overflow 'buf' 4 <= 4,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/pluto2/pluto2.c,486,lg_tdtpe001p_tuner_set_params,error,buffer overflow 'buf' 4 <= 4,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/pluto2/pluto2.c,487,lg_tdtpe001p_tuner_set_params,error,buffer overflow 'buf' 4 <= 4,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/pluto2/pluto2.c,489,lg_tdtpe001p_tuner_set_params,error,buffer overflow 'buf' 4 <= 5,bounds,,,not_checked,0,file_removed_or_moved
+drivers/mtd/chips/cfi_cmdset_0001.c,746,cfi_intelext_partition_fixup,warn,possible memory leak of 'shared',memory_leak,drivers/mtd/chips/cfi_cmdset_0001.c,1,not_checked,0,file_exists_out_of_scope
+drivers/media/video/pvrusb2/pvrusb2-io.c,476,buffer_complete,warn,variable dereferenced before check 'sp' (see line 472),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/mtd/lpddr/lpddr_cmds.c,109,lpddr_cmdset,warn,possible memory leak of 'shared',memory_leak,drivers/mtd/lpddr/lpddr_cmds.c,1,not_checked,0,file_exists_out_of_scope
+drivers/media/video/pwc/pwc-ctrl.c,250,set_video_mode_Timon,warn,variable dereferenced before check 'pChoose' (see line 244),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/video/pwc/pwc-ctrl.c,300,set_video_mode_Kiara,warn,variable dereferenced before check 'pChoose' (see line 294),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/tda8261_cfg.h,29,tda8261_get_frequency,error,potential null derefence 'frontend_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/tda8261_cfg.h,31,tda8261_get_frequency,error,potential null derefence 'tuner_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/tda8261_cfg.h,52,tda8261_set_frequency,error,potential null derefence 'frontend_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/dvb/frontends/tda8261_cfg.h,54,tda8261_set_frequency,error,potential null derefence 'tuner_ops'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/mtd/nand/nandsim.c,1816,switch_state,error,we previously assumed 'ns->op' could be null (see line 1741),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/bonding/bond_alb.c,993,alb_fasten_mac_swap,error,potential null derefence 'disabled_slave'.,null_deref,drivers/net/bonding/bond_alb.c,1,not_checked,0,file_exists_out_of_scope
+drivers/mtd/ubi/vmt.c,593,ubi_resize_volume,warn,possible memory leak of 'new_mapping',memory_leak,drivers/mtd/ubi/vmt.c,1,not_checked,0,file_exists_out_of_scope
+drivers/media/video/saa7134/saa7134-video.c,1411,video_read,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/mtd/redboot.c,256,parse_redboot_partitions,error,potential null derefence 'fl'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/video/saa7164/saa7164-core.c,652,saa7164_irq,warn,variable dereferenced before check 'dev' (see line 647),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/mtd/inftlcore.c,755,INFTL_trydeletechain,info,ignoring unreachable code.,dead_code,drivers/mtd/inftlcore.c,1,not_checked,0,file_exists_out_of_scope
+drivers/mtd/inftlcore.c,628,INFTL_findwriteunit,info,ignoring unreachable code.,dead_code,drivers/mtd/inftlcore.c,1,not_checked,0,file_exists_out_of_scope
+drivers/mtd/inftlcore.c,630,INFTL_findwriteunit,info,ignoring unreachable code.,dead_code,drivers/mtd/inftlcore.c,1,not_checked,0,file_exists_out_of_scope
+drivers/media/video/saa7164/saa7164-fw.c,527,saa7164_downloadfirmware,error,potential null derefence 'boothdr'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/alteon/acenic.c,1362,ace_init,error,testing array offset 'board_idx' after use.,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/alteon/acenic.c,1393,ace_init,error,testing array offset 'board_idx' after use.,bounds,,,not_checked,0,file_removed_or_moved
+drivers/media/video/uvc/uvc_video.c,1763,uvc_video_init,error,potential null derefence 'format'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/video/uvc/uvc_video.c,1781,uvc_video_init,error,potential null derefence 'frame'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/ppp/ppp_synctty.c,601,ppp_sync_txmunge,warn,variable dereferenced before check 'skb' (see line 596),null_deref,drivers/net/ppp/ppp_synctty.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/atheros/atl1c/atl1c_main.c,2198,atl1c_tx_map,error,potential null derefence 'use_tpd'.,null_deref,drivers/net/ethernet/atheros/atl1c/atl1c_main.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/atheros/atl1c/atl1c_main.c,2201,atl1c_tx_map,error,potential null derefence 'buffer_info'.,null_deref,drivers/net/ethernet/atheros/atl1c/atl1c_main.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/atheros/atl1e/atl1e_main.c,1789,atl1e_tx_map,error,potential null derefence 'use_tpd'.,null_deref,drivers/net/ethernet/atheros/atl1e/atl1e_main.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/atheros/atl1e/atl1e_main.c,1792,atl1e_tx_map,error,potential null derefence 'tx_buffer'.,null_deref,drivers/net/ethernet/atheros/atl1e/atl1e_main.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/broadcom/bnx2.c,4561,bnx2_nvram_write,error,potential null derefence 'flash_buffer'.,null_deref,drivers/net/ethernet/broadcom/bnx2.c,1,not_checked,0,file_exists_out_of_scope
+drivers/pci/setup-res.c,319,pdev_sort_resources,error,we previously assumed 'tmp' could be null (see line 316),null_deref,drivers/pci/setup-res.c,0,completed,0,function_symbol_absent
+drivers/pci/slot.c,339,pci_renumber_slot,info,loop could be replaced with if statement.,dead_code,drivers/pci/slot.c,0,completed,0,function_symbol_absent
+drivers/pci/slot.c,337,pci_renumber_slot,info,ignoring unreachable code.,dead_code,drivers/pci/slot.c,0,completed,0,function_symbol_absent
+drivers/net/usb/usbnet.c,1077,usbnet_start_xmit,error,we previously assumed 'skb' could be null (see line 1060),null_deref,drivers/net/usb/usbnet.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/vmxnet3/vmxnet3_drv.c,777,vmxnet3_map_pkt,error,potential null derefence 'tbi'.,null_deref,drivers/net/vmxnet3/vmxnet3_drv.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/broadcom/bnx2x/bnx2x_init_ops.h,626,bnx2x_ilt_client_mem_op,warn,variable dereferenced before check 'ilt' (see line 624),null_deref,drivers/net/ethernet/broadcom/bnx2x/bnx2x_init_ops.h,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/broadcom/bnx2x/bnx2x_main.c,10263,bnx2x_init_mcast_macs_list,warn,possible memory leak of 'mc_mac',memory_leak,drivers/net/ethernet/broadcom/bnx2x/bnx2x_main.c,1,partial,0,no_longer_reported
+drivers/pci/hotplug/cpqphp_ctrl.c,712,get_max_resource,error,we previously assumed 'temp' could be null (see line 708),null_deref,drivers/pci/hotplug/cpqphp_ctrl.c,1,not_checked,0,file_exists_out_of_scope
+drivers/pci/hotplug/cpqphp_ctrl.c,2967,configure_new_function,error,we previously assumed 'resources->irqs' could be null (see line 2940),null_deref,drivers/pci/hotplug/cpqphp_ctrl.c,1,not_checked,0,file_exists_out_of_scope
+drivers/media/video/cx2341x.c,1091,cx2341x_update,error,we previously assumed 'old' could be null (see line 1022),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/media/video/s2255drv.c,865,vidioc_enum_fmt_vid_cap,error,we previously assumed 'f' could be null (see line 856),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/pci/hotplug/ibmphp_pci.c,961,configure_bridge,error,we previously assumed 'bus->rangeIO' could be null (see line 932),null_deref,drivers/pci/hotplug/ibmphp_pci.c,1,not_checked,0,file_exists_out_of_scope
+drivers/pci/hotplug/ibmphp_pci.c,981,configure_bridge,error,we previously assumed 'bus->rangeMem' could be null (see line 932),null_deref,drivers/pci/hotplug/ibmphp_pci.c,1,not_checked,0,file_exists_out_of_scope
+drivers/pci/hotplug/ibmphp_pci.c,996,configure_bridge,error,we previously assumed 'bus->rangePFMem' could be null (see line 932),null_deref,drivers/pci/hotplug/ibmphp_pci.c,1,not_checked,0,file_exists_out_of_scope
+drivers/pci/hotplug/ibmphp_res.c,448,add_bus_range,error,potential null derefence 'range_cur'.,null_deref,drivers/pci/hotplug/ibmphp_res.c,1,not_checked,0,file_exists_out_of_scope
+drivers/pci/hotplug/ibmphp_res.c,448,add_bus_range,error,we previously assumed 'range_cur' could be null (see line 410),null_deref,drivers/pci/hotplug/ibmphp_res.c,1,not_checked,0,file_exists_out_of_scope
+drivers/pci/hotplug/ibmphp_res.c,1265,ibmphp_check_resource,error,potential null derefence 'res_prev'.,null_deref,drivers/pci/hotplug/ibmphp_res.c,1,not_checked,0,file_exists_out_of_scope
+drivers/pci/hotplug/ibmphp_res.c,1265,ibmphp_check_resource,error,we previously assumed 'res_prev' could be null (see line 1201),null_deref,drivers/pci/hotplug/ibmphp_res.c,1,not_checked,0,file_exists_out_of_scope
+drivers/pci/hotplug/ibmphp_hpc.c,392,pci_ctrl_write,warn,assigning -19 to unsigned variable 'rc',logic_other,drivers/pci/hotplug/ibmphp_hpc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/pci/hotplug/ibmphp_hpc.c,602,ibmphp_hpc_readslot,error,we previously assumed 'pstatus' could be null (see line 548),null_deref,drivers/pci/hotplug/ibmphp_hpc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,539,bna_rxf_mcast_cfg_apply,error,potentially derefencing uninitialized 'qe'.,uninitialized,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,549,bna_rxf_mcast_cfg_apply,error,potential null derefence '((*(&qe)))->next'.,null_deref,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,590,bna_rxf_mcast_cfg_reset,error,potentially derefencing uninitialized 'qe'.,uninitialized,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,600,bna_rxf_mcast_cfg_reset,error,potential null derefence '((*(&qe)))->next'.,null_deref,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,787,bna_rxf_uninit,error,potentially derefencing uninitialized 'mac'.,uninitialized,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,799,bna_rxf_uninit,error,potential null derefence '((*(&mac)))->next'.,null_deref,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,934,bna_rx_mcast_listset,error,potentially derefencing uninitialized 'qe'.,uninitialized,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,941,bna_rx_mcast_listset,error,potential null derefence '((*(&qe)))->next'.,null_deref,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1011,bna_rxf_ucast_cfg_apply,error,potentially derefencing uninitialized 'qe'.,uninitialized,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1051,bna_rxf_ucast_cfg_reset,error,potentially derefencing uninitialized 'qe'.,uninitialized,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1065,bna_rxf_ucast_cfg_reset,error,potential null derefence '((*(&qe)))->next'.,null_deref,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1670,bna_bfi_rx_enet_start,error,potential null derefence 'q1'.,null_deref,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1678,bna_bfi_rx_enet_start,error,potential null derefence 'q0'.,null_deref,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1705,bna_bfi_rx_enet_start,error,potential null derefence 'rxp'.,null_deref,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,2172,bna_bfi_rx_enet_start_rsp,error,potential null derefence 'q0'.,null_deref,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,2552,bna_rx_destroy,error,potentially derefencing uninitialized 'rxp'.,uninitialized,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,2554,bna_rx_destroy,error,potential null derefence 'q0'.,null_deref,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,3187,bna_bfi_tx_enet_start,error,potential null derefence 'txq'.,null_deref,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,3290,bna_tx_free,error,potentially derefencing uninitialized 'txq'.,uninitialized,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bna_tx_rx.c,3499,bna_tx_create,error,potentially derefencing uninitialized 'txq'.,uninitialized,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bfa_msgq.c,71,cmdq_sm_stopped_entry,error,potentially derefencing uninitialized 'cmdq_ent'.,uninitialized,drivers/net/ethernet/brocade/bna/bfa_msgq.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/brocade/bna/bfa_ioc.c,1722,bfa_ioc_mbox_poll,error,potentially derefencing uninitialized 'cmd'.,uninitialized,drivers/net/ethernet/brocade/bna/bfa_ioc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,2135,bnx2x_dcbnl_get_cap,warn,assigning -22 to unsigned variable 'rval',logic_other,drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,1,completed,0,no_longer_reported
+drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,2139,bnx2x_dcbnl_get_cap,warn,assigning -22 to unsigned variable 'rval',logic_other,drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,1,completed,0,no_longer_reported
+drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,2163,bnx2x_dcbnl_get_numtcs,warn,assigning -22 to unsigned variable 'rval',logic_other,drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,1,completed,0,no_longer_reported
+drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,2167,bnx2x_dcbnl_get_numtcs,warn,assigning -22 to unsigned variable 'rval',logic_other,drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,1,completed,0,no_longer_reported
+drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,2375,bnx2x_dcbnl_get_featcfg,warn,assigning -22 to unsigned variable 'rval',logic_other,drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,1,completed,0,no_longer_reported
+drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,2379,bnx2x_dcbnl_get_featcfg,warn,assigning -22 to unsigned variable 'rval',logic_other,drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,1,completed,0,no_longer_reported
+drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,2413,bnx2x_dcbnl_set_featcfg,warn,assigning -22 to unsigned variable 'rval',logic_other,drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,1,completed,0,no_longer_reported
+drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,2417,bnx2x_dcbnl_set_featcfg,warn,assigning -22 to unsigned variable 'rval',logic_other,drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,1,completed,0,no_longer_reported
+drivers/pci/ats.c,77,pci_enable_ats,error,we previously assumed 'pdev->ats' could be null (see line 71),null_deref,drivers/pci/ats.c,1,completed,0,no_longer_reported
+drivers/net/ethernet/chelsio/cxgb/cxgb2.c,1141,init_one,error,potential null derefence 'adapter'.,null_deref,drivers/net/ethernet/chelsio/cxgb/cxgb2.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/wimax/i2400m/op-rfkill.c,60,i2400m_radio_is,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/ath/ath5k/phy.c,966,ath5k_hw_rfregs_init,error,potential null derefence 'go'.,null_deref,drivers/net/wireless/ath/ath5k/phy.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/wireless/b43/tables.c,396,b43_ofdmtab_read16,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/chelsio/cxgb4/l2t.c,277,alloc_l2e,warn,buffer overflow 'd->l2tab' 4096 <= 4096,bounds,drivers/net/ethernet/chelsio/cxgb4/l2t.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/wireless/b43/phy_g.c,77,channel2freq_bg,error,buffer overflow 'b43_radio_channel_codes_bg' 14 <= 14,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/ath/ath9k/ar9003_phy.c,212,ar9003_hw_spur_mitigate_mrc_cck,error,potential null derefence 'spur_fbin_ptr'.,null_deref,drivers/net/wireless/ath/ath9k/ar9003_phy.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/cisco/enic/enic_main.c,1072,enic_set_vf_mac,error,potential null derefence 'pp'.,null_deref,drivers/net/ethernet/cisco/enic/enic_main.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/cisco/enic/enic_main.c,1096,enic_set_vf_port,error,potential null derefence 'pp'.,null_deref,drivers/net/ethernet/cisco/enic/enic_main.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/cisco/enic/enic_main.c,1167,enic_get_vf_port,error,potential null derefence 'pp'.,null_deref,drivers/net/ethernet/cisco/enic/enic_main.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/wireless/b43/xmit.c,730,b43_rx,error,buffer overflow 'dev->key' 58 <= 58,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/b43legacy/phy.c,1206,b43legacy_phy_lo_b_measure,warn,assigning -772 to unsigned variable 'fval',logic_other,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/b43legacy/phy.c,1208,b43legacy_phy_lo_b_measure,warn,assigning -1028 to unsigned variable 'fval',logic_other,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/b43legacy/phy.c,1435,b43legacy_phy_lo_g_state,error,buffer overflow 'transitions' 8 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/b43legacy/phy.c,1436,b43legacy_phy_lo_g_state,error,buffer overflow 'transitions' 8 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/b43/lo.c,625,lo_probe_possible_loctls,error,buffer overflow 'modifiers' 8 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/b43/lo.c,626,lo_probe_possible_loctls,error,buffer overflow 'modifiers' 8 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/cisco/enic/enic_pp.c,85,enic_set_port_profile,error,potential null derefence 'pp'.,null_deref,drivers/net/ethernet/cisco/enic/enic_pp.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/cisco/enic/enic_pp.c,207,enic_pp_disassociate,error,potential null derefence 'pp'.,null_deref,drivers/net/ethernet/cisco/enic/enic_pp.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/cisco/enic/enic_pp.c,228,enic_pp_preassociate_rr,error,potential null derefence 'pp'.,null_deref,drivers/net/ethernet/cisco/enic/enic_pp.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/cisco/enic/enic_pp.c,294,enic_pp_associate,error,potential null derefence 'pp'.,null_deref,drivers/net/ethernet/cisco/enic/enic_pp.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/cisco/enic/enic_pp.c,314,enic_process_set_pp_request,error,potential null derefence 'pp'.,null_deref,drivers/net/ethernet/cisco/enic/enic_pp.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/wireless/b43legacy/xmit.c,670,b43legacy_qos_init,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/b43legacy/pio.c,176,parse_cookie,error,potential null derefence 'queue'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/ath/ath9k/btcoex.c,96,ath9k_hw_init_btcoex_hw,error,buffer overflow 'ah->hw_gen_timers.gen_timer_index' 32 <= 2009813776,bounds,drivers/net/wireless/ath/ath9k/btcoex.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/wireless/hostap/hostap_main.c,394,hostap_set_encryption,error,testing array offset 'idx' after use.,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/hostap/hostap_ioctl.c,189,prism2_ioctl_siwencode,error,we previously assumed '(*crypt)->ops' could be null (see line 151),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/hostap/hostap_ioctl.c,1022,prism2_ioctl_giwrange,warn,assigning -60 to unsigned variable 'range->avg_qual.level',logic_other,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/hostap/hostap_ioctl.c,1023,prism2_ioctl_giwrange,warn,assigning -95 to unsigned variable 'range->avg_qual.noise',logic_other,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/dec/tulip/de4x5.c,5011,mii_get_phy,error,buffer overflow 'lp->phy' 8 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/dec/tulip/de4x5.c,5012,mii_get_phy,error,buffer overflow 'lp->phy' 8 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/dec/tulip/de4x5.c,5013,mii_get_phy,error,buffer overflow 'lp->phy' 8 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/dec/tulip/de4x5.c,5014,mii_get_phy,error,buffer overflow 'lp->phy' 8 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/dec/tulip/de4x5.c,5015,mii_get_phy,error,buffer overflow 'lp->phy' 8 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/dlink/dl2k.c,886,receive_packet,error,we previously assumed 'skb' could be null (see line 872),null_deref,drivers/net/ethernet/dlink/dl2k.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/wireless/ipw2x00/ipw2100.c,6892,ipw2100_wx_get_range,warn,assigning -78 to unsigned variable 'range->avg_qual.level',logic_other,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/ipw2x00/ipw2200.c,5973,ipw_adhoc_create,warn,buffer overflow 'priv->rates.supported_rates' 12 <= 12,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/ipw2x00/ipw2200.c,7693,ipw_associate,error,potential null derefence 'oldest'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/ipw2x00/ipw2200.c,8269,is_duplicate_packet,error,potential null derefence 'entry'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/ipw2x00/ipw2200.c,8529,ipw_rx,warn,variable dereferenced before check 'rxb->skb' (see line 8523),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/iwlegacy/3945-rs.c,676,il3945_rs_get_rate,error,we previously assumed 'rs_sta' could be null (see line 649),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/iwlegacy/4965-rs.c,1990,il4965_rs_rate_scale_perform,error,testing array offset 'high' after use.,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/iwlegacy/4965-rs.c,1992,il4965_rs_rate_scale_perform,error,testing array offset 'low' after use.,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/iwlegacy/4965-rs.c,2027,il4965_rs_rate_scale_perform,error,testing array offset 'low' after use.,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/iwlegacy/4965-rs.c,2034,il4965_rs_rate_scale_perform,error,testing array offset 'low' after use.,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/iwlegacy/4965-rs.c,2042,il4965_rs_rate_scale_perform,error,testing array offset 'high' after use.,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/iwlegacy/4965-rs.c,2500,il4965_rs_fill_link_cmd,error,buffer overflow 'lq_cmd->rs_table' 16 <= 16,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/ipw2x00/libipw_tx.c,401,libipw_xmit,error,we previously assumed 'crypt->ops' could be null (see line 352),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/icplus/ipg.c,1432,ipg_nic_rx,warn,if();,logic_other,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/icplus/ipg.c,1442,ipg_nic_rx,warn,if();,logic_other,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/iwlegacy/4965-calib.c,87,il4965_calib_free_results,warn,we never enter this loop,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/ipw2x00/libipw_rx.c,803,libipw_rx,warn,variable dereferenced before check 'skb' (see line 771),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/ipw2x00/libipw_rx.c,1625,libipw_process_probe_response,error,potential null derefence 'oldest'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/intel/e1000/e1000_main.c,3010,e1000_tx_queue,error,potential null derefence 'tx_desc'.,null_deref,drivers/net/ethernet/intel/e1000/e1000_main.c,1,completed,0,no_longer_reported
+drivers/net/ethernet/intel/e1000/e1000_main.c,4548,e1000_vlan_used,info,loop could be replaced with if statement.,dead_code,drivers/net/ethernet/intel/e1000/e1000_main.c,1,completed,0,no_longer_reported
+drivers/net/ethernet/intel/e1000/e1000_main.c,4547,e1000_vlan_used,info,ignoring unreachable code.,dead_code,drivers/net/ethernet/intel/e1000/e1000_main.c,1,completed,0,no_longer_reported
+drivers/net/wireless/ipw2x00/libipw_wx.c,425,libipw_wx_set_encode,error,we previously assumed '(*crypt)->ops' could be null (see line 378),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/libertas/cfg.c,749,lbs_scan_worker,warn,variable dereferenced before check 'priv->scan_req' (see line 737),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/libertas/cfg.c,1103,lbs_associate,warn,variable dereferenced before check 'cmd' (see line 1098),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/intel/e1000/e1000_ethtool.c,1801,e1000_get_ethtool_stats,error,potential null derefence 'p'.,null_deref,drivers/net/ethernet/intel/e1000/e1000_ethtool.c,1,completed,0,no_longer_reported
+drivers/net/wireless/libertas/if_usb.c,399,if_usb_disconnect,warn,variable dereferenced before check 'priv' (see line 395),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/platform/x86/asus-laptop.c,1653,asus_laptop_get_info,error,potential null derefence 'string'.,null_deref,drivers/platform/x86/asus-laptop.c,1,not_checked,0,file_exists_out_of_scope
+drivers/platform/x86/acer-wmi.c,788,WMI_execute_u32,error,we previously assumed 'obj' could be null (see line 784),null_deref,drivers/platform/x86/acer-wmi.c,1,not_checked,0,file_exists_out_of_scope
+drivers/platform/x86/acer-wmi.c,1089,WMID_set_capabilities,error,we previously assumed 'obj' could be null (see line 1085),null_deref,drivers/platform/x86/acer-wmi.c,1,not_checked,0,file_exists_out_of_scope
+drivers/platform/x86/acer-wmi.c,1718,get_wmid_devices,error,we previously assumed 'obj' could be null (see line 1714),null_deref,drivers/platform/x86/acer-wmi.c,1,not_checked,0,file_exists_out_of_scope
+drivers/platform/x86/hp-wmi.c,764,hp_wmi_rfkill2_setup,error,testing array offset 'rfkill2_count' after use.,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/intel/igbvf/netdev.c,2144,igbvf_tx_queue_adv,error,potential null derefence 'tx_desc'.,null_deref,drivers/net/ethernet/intel/igbvf/netdev.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/intel/ixgb/ixgb_main.c,1480,ixgb_tx_queue,error,potential null derefence 'tx_desc'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/intel/ixgb/ixgb_ethtool.c,615,ixgb_get_ethtool_stats,error,potential null derefence 'p'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/intel/ixgbe/ixgbe_ethtool.c,1083,ixgbe_get_ethtool_stats,error,potential null derefence 'p'.,null_deref,drivers/net/ethernet/intel/ixgbe/ixgbe_ethtool.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/wireless/rt2x00/rt2x00firmware.c,115,rt2x00lib_load_firmware,error,we previously assumed 'rt2x00dev->fw' could be null (see line 105),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/intel/ixgbe/ixgbe_dcb_nl.c,503,ixgbe_dcbnl_getnumtcs,warn,assigning -22 to unsigned variable 'rval',logic_other,drivers/net/ethernet/intel/ixgbe/ixgbe_dcb_nl.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/intel/ixgbe/ixgbe_dcb_nl.c,507,ixgbe_dcbnl_getnumtcs,warn,assigning -22 to unsigned variable 'rval',logic_other,drivers/net/ethernet/intel/ixgbe/ixgbe_dcb_nl.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/intel/ixgbevf/ixgbevf_main.c,3039,ixgbevf_tx_queue,error,potential null derefence 'tx_desc'.,null_deref,drivers/net/ethernet/intel/ixgbevf/ixgbevf_main.c,0,not_checked,0,function_symbol_absent
+drivers/net/ethernet/mellanox/mlx4/cmd.c,440,mlx4_cmd_poll,error,we previously assumed 'out_param' could be null (see line 425),null_deref,drivers/net/ethernet/mellanox/mlx4/cmd.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/mellanox/mlx4/cmd.c,510,mlx4_cmd_wait,error,we previously assumed 'out_param' could be null (see line 493),null_deref,drivers/net/ethernet/mellanox/mlx4/cmd.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/wireless/airo.c,2226,airo_start_xmit11,error,buffer overflow 'fids' 6 <= 6,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/atmel.c,1218,service_interrupt,error,buffer overflow 'irq_order' 8 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/atmel.c,1222,service_interrupt,error,buffer overflow 'irq_order' 8 <= 8,bounds,,,not_checked,0,file_removed_or_moved
+drivers/scsi/aic7xxx/aic79xx_core.c,1887,ahd_handle_seqint,error,we previously assumed 'scb' could be null (see line 1882),null_deref,drivers/scsi/aic7xxx/aic79xx_core.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/aic7xxx/aic79xx_core.c,2976,ahd_handle_pkt_busfree,error,we previously assumed 'scb' could be null (see line 2935),null_deref,drivers/scsi/aic7xxx/aic79xx_core.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/aic7xxx/aic79xx_core.c,8343,ahd_search_qinfifo,error,we previously assumed 'scb' could be null (see line 8326),null_deref,drivers/scsi/aic7xxx/aic79xx_core.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/aic7xxx/aic79xx_core.c,9520,ahd_check_patch,warn,buffer overflow 'patches' 131 <= 131,bounds,drivers/scsi/aic7xxx/aic79xx_core.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/aic7xxx/aic79xx_core.c,9695,ahd_print_register,error,we previously assumed 'cur_column' could be null (see line 9688),null_deref,drivers/scsi/aic7xxx/aic79xx_core.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/aacraid/commsup.c,662,aac_consumer_free,info,ignoring unreachable code.,dead_code,drivers/scsi/aacraid/commsup.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/aacraid/commsup.c,1759,aac_command_thread,error,potential null derefence 'hw_fib_pool'.,null_deref,drivers/scsi/aacraid/commsup.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/aacraid/commsup.c,1822,aac_command_thread,warn,variable dereferenced before check 'dev->queues' (see line 1810),null_deref,drivers/scsi/aacraid/commsup.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/wireless/adm8211.c,1441,adm8211_init_rings,error,potential null derefence 'desc'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/scsi/aic7xxx/aic7xxx_core.c,968,ahc_handle_brkadrint,error,buffer overflow 'ahc_hard_errors' 8 <= 8,bounds,drivers/scsi/aic7xxx/aic7xxx_core.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/aic7xxx/aic7xxx_core.c,1832,ahc_handle_scsiint,error,potential null derefence 'scb'.,null_deref,drivers/scsi/aic7xxx/aic7xxx_core.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/aic7xxx/aic7xxx_core.c,1832,ahc_handle_scsiint,error,we previously assumed 'scb' could be null (see line 1577),null_deref,drivers/scsi/aic7xxx/aic7xxx_core.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/aic7xxx/aic7xxx_core.c,5983,ahc_search_qinfifo,error,we previously assumed 'scb' could be null (see line 5972),null_deref,drivers/scsi/aic7xxx/aic7xxx_core.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/aic7xxx/aic7xxx_core.c,6968,ahc_check_patch,warn,buffer overflow 'patches' 202 <= 202,bounds,drivers/scsi/aic7xxx/aic7xxx_core.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/aic7xxx/aic7xxx_core.c,7135,ahc_print_register,error,we previously assumed 'cur_column' could be null (see line 7128),null_deref,drivers/scsi/aic7xxx/aic7xxx_core.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/neterion/vxge/vxge-config.h,1932,vxge_os_dma_malloc,warn,overwrite may leak 'vaddr',memory_leak,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/neterion/vxge/vxge-traffic.c,861,__vxge_hw_vpath_alarm_process,error,we previously assumed 'vpath' could be null (see line 615),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/wireless/mac80211_hwsim.c,646,mac80211_hwsim_tx_frame_no_nl,warn,variable dereferenced before check 'data->channel' (see line 615),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/scsi/aic7xxx/aic7xxx_pci.c,1399,check_extport,error,potential null derefence 'sc'.,null_deref,drivers/scsi/aic7xxx/aic7xxx_pci.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/neterion/vxge/vxge-main.c,3608,vxge_callback_crit_err,error,potential null derefence 'vpath'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/spi/spi.c,505,spi_register_board_info,warn,possible memory leak of 'bi',memory_leak,drivers/spi/spi.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/xen-netfront.c,1121,xennet_release_rx_bufs,info,ignoring unreachable code.,dead_code,drivers/net/xen-netfront.c,1,not_checked,0,file_exists_out_of_scope
+drivers/staging/zram/zram_drv.c,254,zram_bvec_read,warn,overwrite may leak 'uncmem',memory_leak,,,not_checked,0,file_removed_or_moved
+drivers/staging/zram/zram_drv.c,784,destroy_device,warn,variable dereferenced before check 'zram->disk' (see line 781),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/staging/zram/zram_sysfs.c,110,reset_store,warn,variable dereferenced before check 'bdev' (see line 99),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/qlogic/netxen/netxen_nic_init.c,1253,netxen_request_firmware,error,buffer overflow 'fw_name' 5 <= 255,bounds,drivers/net/ethernet/qlogic/netxen/netxen_nic_init.c,1,not_checked,0,file_exists_out_of_scope
+drivers/tty/tty_io.c,1732,tty_release,error,we previously assumed 'o_tty' could be null (see line 1692),null_deref,drivers/tty/tty_io.c,1,completed,0,no_longer_reported
+drivers/tty/pty.c,725,unix98_pty_init,error,we previously assumed 'ptm_driver' could be null (see line 719),null_deref,drivers/tty/pty.c,1,completed,0,no_longer_reported
+drivers/tty/pty.c,744,unix98_pty_init,error,we previously assumed 'pts_driver' could be null (see line 722),null_deref,drivers/tty/pty.c,1,completed,0,no_longer_reported
+drivers/scsi/be2iscsi/be_main.c,630,be_isr_mcc,error,we previously assumed 'eqe' could be null (see line 625),null_deref,drivers/scsi/be2iscsi/be_main.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/be2iscsi/be_main.c,677,be_isr_msix,error,we previously assumed 'eqe' could be null (see line 671),null_deref,drivers/scsi/be2iscsi/be_main.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/be2iscsi/be_main.c,753,be_isr,error,we previously assumed 'eqe' could be null (see line 747),null_deref,drivers/scsi/be2iscsi/be_main.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/be2iscsi/be_main.c,2302,beiscsi_alloc_mem,error,we previously assumed 'mem_descr->mem_array' could be null (see line 2300),null_deref,drivers/scsi/be2iscsi/be_main.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/be2iscsi/be_main.c,2612,be_sgl_create_contiguous,warn,add some parenthesis here?,logic_other,drivers/scsi/be2iscsi/be_main.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/qlogic/qlcnic/qlcnic_init.c,1307,qlcnic_request_firmware,error,buffer overflow 'fw_name' 2 <= 255,bounds,drivers/net/ethernet/qlogic/qlcnic/qlcnic_init.c,1,not_checked,0,file_exists_out_of_scope
+drivers/tty/sysrq.c,134,sysrq_handle_crash,error,potential null derefence 'killer'.,null_deref,drivers/tty/sysrq.c,1,completed,0,no_longer_reported
+drivers/scsi/be2iscsi/be_cmds.c,737,beiscsi_cmd_q_destroy,info,ignoring unreachable code.,dead_code,drivers/scsi/be2iscsi/be_cmds.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfad_im.c,681,bfad_aen_im_notify_handler,error,potentially derefencing uninitialized 'aen_entry'.,uninitialized,drivers/scsi/bfa/bfad_im.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfad_im.c,940,bfad_im_check_if_make_lun_visible,error,potential null derefence 'lun_list'.,null_deref,drivers/scsi/bfa/bfad_im.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfad_im.c,959,bfad_im_slave_alloc,error,potential null derefence 'rport'.,null_deref,drivers/scsi/bfa/bfad_im.c,0,not_checked,0,function_symbol_absent
+drivers/scsi/bfa/bfad_im.c,962,bfad_im_slave_alloc,warn,variable dereferenced before check 'rport' (see line 959),null_deref,drivers/scsi/bfa/bfad_im.c,0,not_checked,0,function_symbol_absent
+drivers/net/ethernet/qlogic/qlge/qlge_main.c,1785,ql_build_rx_skb,error,potential null derefence 'sbq_desc->p.skb'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/qlogic/qlge/qlge_main.c,1828,ql_build_rx_skb,error,potential null derefence 'skb'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/uio/uio_pdrv_genirq.c,213,uio_pdrv_genirq_probe,warn,possible memory leak of 'uioinfo',memory_leak,drivers/uio/uio_pdrv_genirq.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_ioc.c,1825,bfa_ioc_mbox_poll,error,potentially derefencing uninitialized 'cmd'.,uninitialized,drivers/scsi/bfa/bfa_ioc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_ioc.c,2386,bfa_ioc_mbox_isr,error,buffer overflow 'mod->mbhdlr' 32 <= 32,bounds,drivers/scsi/bfa/bfa_ioc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_ioc.c,2389,bfa_ioc_mbox_isr,error,buffer overflow 'mod->mbhdlr' 32 <= 32,bounds,drivers/scsi/bfa/bfa_ioc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_ioc.c,3013,bfa_timer_beat,error,potentially derefencing uninitialized 'elem'.,uninitialized,drivers/scsi/bfa/bfa_ioc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/tty/serial/8250/8250_pci.c,938,pci_ite887x_init,error,potential null derefence 'iobase'.,null_deref,drivers/tty/serial/8250/8250_pci.c,1,completed,0,no_longer_reported
+drivers/tty/serial/8250/8250_pci.c,938,pci_ite887x_init,error,we previously assumed 'iobase' could be null (see line 913),null_deref,drivers/tty/serial/8250/8250_pci.c,1,completed,0,no_longer_reported
+drivers/scsi/bfa/bfa_fcs_lport.c,4951,bfa_fcs_lport_get_rport_max_speed,warn,variable dereferenced before check 'port' (see line 4948),null_deref,drivers/scsi/bfa/bfa_fcs_lport.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bnx2fc/bnx2fc_io.c,690,bnx2fc_initiate_tmf,error,potential null derefence 'rport'.,null_deref,drivers/scsi/bnx2fc/bnx2fc_io.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bnx2fc/bnx2fc_io.c,711,bnx2fc_initiate_tmf,warn,variable dereferenced before check 'rport' (see line 690),null_deref,drivers/scsi/bnx2fc/bnx2fc_io.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bnx2fc/bnx2fc_io.c,1103,bnx2fc_eh_abort,error,potential null derefence 'rport'.,null_deref,drivers/scsi/bnx2fc/bnx2fc_io.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bnx2fc/bnx2fc_io.c,1814,bnx2fc_queuecommand,error,potential null derefence 'rport'.,null_deref,drivers/scsi/bnx2fc/bnx2fc_io.c,1,not_checked,0,file_exists_out_of_scope
+drivers/tty/vt/vt.c,2994,vty_init,error,we previously assumed 'console_driver' could be null (see line 2992),null_deref,drivers/tty/vt/vt.c,1,completed,0,no_longer_reported
+drivers/usb/atm/ueagle-atm.c,936,uea_load_page_e1,error,potential null derefence 'sc->dsp_firm'.,null_deref,drivers/usb/atm/ueagle-atm.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/atm/ueagle-atm.c,936,uea_load_page_e1,error,we previously assumed 'sc->dsp_firm' could be null (see line 933),null_deref,drivers/usb/atm/ueagle-atm.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/atm/ueagle-atm.c,1058,uea_load_page_e4,error,potential null derefence 'sc->dsp_firm'.,null_deref,drivers/usb/atm/ueagle-atm.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/atm/ueagle-atm.c,1058,uea_load_page_e4,error,we previously assumed 'sc->dsp_firm' could be null (see line 1055),null_deref,drivers/usb/atm/ueagle-atm.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/atm/ueagle-atm.c,2550,uea_bind,error,testing array offset 'modem_index' after use.,bounds,drivers/usb/atm/ueagle-atm.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_fcpim.c,1166,bfa_itnim_send_fwcreate,error,testing array offset 'itnim->reqq' after use.,bounds,drivers/scsi/bfa/bfa_fcpim.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_fcpim.c,1195,bfa_itnim_send_fwdelete,error,testing array offset 'itnim->reqq' after use.,bounds,drivers/scsi/bfa/bfa_fcpim.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_fcpim.c,1246,bfa_itnim_iotov_online,error,potentially derefencing uninitialized 'ioim'.,uninitialized,drivers/scsi/bfa/bfa_fcpim.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_fcpim.c,1269,bfa_itnim_iotov_cleanup,error,potentially derefencing uninitialized 'ioim'.,uninitialized,drivers/scsi/bfa/bfa_fcpim.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_fcpim.c,2107,bfa_ioim_lm_init,error,potential null derefence 'lunm_list'.,null_deref,drivers/scsi/bfa/bfa_fcpim.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_fcpim.c,2182,bfa_fcpim_lunmask_rp_update,error,potential null derefence 'lun_list'.,null_deref,drivers/scsi/bfa/bfa_fcpim.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_fcpim.c,2203,bfa_ioim_lm_set_ua,error,potential null derefence 'lunm_list'.,null_deref,drivers/scsi/bfa/bfa_fcpim.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_fcpim.c,2222,bfa_fcpim_lunmask_update,error,potential null derefence 'lun_mask'.,null_deref,drivers/scsi/bfa/bfa_fcpim.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_fcpim.c,2242,bfa_fcpim_lunmask_clear,error,potential null derefence 'lunm_list'.,null_deref,drivers/scsi/bfa/bfa_fcpim.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_fcpim.c,2293,bfa_fcpim_lunmask_add,error,potential null derefence 'lunm_list'.,null_deref,drivers/scsi/bfa/bfa_fcpim.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_fcpim.c,2362,bfa_fcpim_lunmask_delete,error,potential null derefence 'lunm_list'.,null_deref,drivers/scsi/bfa/bfa_fcpim.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_fcpim.c,2466,bfa_ioim_send_ioreq,error,testing array offset 'ioim->reqq' after use.,bounds,drivers/scsi/bfa/bfa_fcpim.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_fcpim.c,2499,bfa_ioim_send_ioreq,error,potential null derefence 'sgpge'.,null_deref,drivers/scsi/bfa/bfa_fcpim.c,1,not_checked,0,file_exists_out_of_scope
+drivers/tty/synclink_gt.c,667,open,error,we previously assumed 'info' could be null (see line 663),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/scsi/bfa/bfa_svc.c,1178,bfa_lps_sm_init,error,testing array offset 'lps->reqq' after use.,bounds,drivers/scsi/bfa/bfa_svc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_svc.c,1317,bfa_lps_sm_online,error,testing array offset 'lps->reqq' after use.,bounds,drivers/scsi/bfa/bfa_svc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_svc.c,1338,bfa_lps_sm_online,error,testing array offset 'lps->reqq' after use.,bounds,drivers/scsi/bfa/bfa_svc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_svc.c,1685,bfa_lps_send_login,error,potential null derefence 'm'.,null_deref,drivers/scsi/bfa/bfa_svc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_svc.c,1713,bfa_lps_send_logout,error,potential null derefence 'm'.,null_deref,drivers/scsi/bfa/bfa_svc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_svc.c,1732,bfa_lps_send_set_n2n_pid,error,potential null derefence 'm'.,null_deref,drivers/scsi/bfa/bfa_svc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/bfa/bfa_svc.c,4939,bfa_sgpg_malloc,error,potentially derefencing uninitialized 'hsgpg'.,uninitialized,drivers/scsi/bfa/bfa_svc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/tty/synclinkmp.c,735,open,error,we previously assumed 'info' could be null (see line 731),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/tty/synclink.c,1365,mgsl_isr_io_pin,error,we previously assumed 'info->port.tty' could be null (see line 1358),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/tty/synclink.c,1369,mgsl_isr_io_pin,warn,variable dereferenced before check 'info->port.tty' (see line 1365),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/tty/synclink.c,1379,mgsl_isr_io_pin,warn,variable dereferenced before check 'info->port.tty' (see line 1365),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/tty/synclink.c,3398,mgsl_open,error,we previously assumed 'info' could be null (see line 3392),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/scsi/bnx2i/bnx2i_iscsi.c,246,bnx2i_bind_conn_to_iscsi_cid,error,we previously assumed 'hba' could be null (see line 240),null_deref,drivers/scsi/bnx2i/bnx2i_iscsi.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/core/driver.c,1202,usb_suspend_both,error,we previously assumed 'udev->actconfig' could be null (see line 1177),null_deref,drivers/usb/core/driver.c,1,completed,0,no_longer_reported
+drivers/net/ethernet/sis/sis900.c,673,sis900_mii_probe,error,potential null derefence 'sis_priv->mii'.,null_deref,drivers/net/ethernet/sis/sis900.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/cxgbi/cxgb4i/cxgb4i.c,1053,do_set_tcb_rpl,error,we previously assumed 'csk' could be null (see line 1050),null_deref,drivers/scsi/cxgbi/cxgb4i/cxgb4i.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/device_handler/scsi_dh.c,112,scsi_dh_handler_attach,error,we previously assumed 'sdev->scsi_dh_data' could be null (see line 103),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/net/ethernet/sun/cassini.c,1266,cas_init_rx_dma,warn,we never enter this loop,dead_code,drivers/net/ethernet/sun/cassini.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/sun/cassini.c,1274,cas_init_rx_dma,warn,we never enter this loop,dead_code,drivers/net/ethernet/sun/cassini.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/sun/cassini.c,3541,cas_start_dma,warn,we never enter this loop,dead_code,drivers/net/ethernet/sun/cassini.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/host/ehci-sched.c,1031,iso_stream_init,warn,variable dereferenced before check 'dev->tt' (see line 1027),null_deref,drivers/usb/host/ehci-sched.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/host/ehci-pci.c,463,ehci_update_device,error,we previously assumed 'udev->parent' could be null (see line 460),null_deref,drivers/usb/host/ehci-pci.c,0,completed,0,function_symbol_absent
+drivers/usb/host/ehci-hcd.c,1456,ehci_hcd_init,info,ignoring unreachable code.,dead_code,drivers/usb/host/ehci-hcd.c,1,completed,0,no_longer_reported
+drivers/usb/host/ohci-hcd.c,1233,ohci_hcd_mod_init,info,ignoring unreachable code.,dead_code,drivers/usb/host/ohci-hcd.c,1,completed,0,no_longer_reported
+drivers/scsi/fnic/fnic_res.c,96,fnic_get_vnic_config,warn,value 255000 can't fit into 65535 'c->ed_tov',bounds,drivers/scsi/fnic/fnic_res.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/fnic/fnic_res.c,101,fnic_get_vnic_config,warn,value 255000 can't fit into 65535 'c->ra_tov',bounds,drivers/scsi/fnic/fnic_res.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/host/uhci-q.c,1347,uhci_submit_isochronous,error,potential null derefence 'td'.,null_deref,drivers/usb/host/uhci-q.c,1,not_checked,0,file_exists_out_of_scope
+drivers/net/ethernet/ti/tlan.c,689,tlan_eisa_probe,info,ignoring unreachable code.,dead_code,drivers/net/ethernet/ti/tlan.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/fnic/fnic_scsi.c,429,fnic_queuecommand_lck,error,potential null derefence 'rport'.,null_deref,drivers/scsi/fnic/fnic_scsi.c,0,not_checked,0,function_symbol_absent
+drivers/scsi/fnic/fnic_scsi.c,267,fnic_queue_wq_copy_desc,error,potential null derefence 'rport'.,null_deref,drivers/scsi/fnic/fnic_scsi.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/fnic/fnic_scsi.c,1252,fnic_abort_cmd,error,potential null derefence 'rport'.,null_deref,drivers/scsi/fnic/fnic_scsi.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/fnic/fnic_scsi.c,1531,fnic_device_reset,error,potential null derefence 'rport'.,null_deref,drivers/scsi/fnic/fnic_scsi.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/host/xhci.c,1145,xhci_urb_enqueue,warn,possible memory leak of 'buffer',memory_leak,drivers/usb/host/xhci.c,1,completed,0,no_longer_reported
+drivers/usb/host/xhci.c,1202,xhci_urb_enqueue,warn,possible memory leak of 'buffer',memory_leak,drivers/usb/host/xhci.c,1,completed,0,no_longer_reported
+drivers/usb/host/xhci.c,1212,xhci_urb_enqueue,warn,possible memory leak of 'buffer',memory_leak,drivers/usb/host/xhci.c,1,completed,0,no_longer_reported
+drivers/usb/host/xhci-mem.c,708,xhci_free_tt_info,error,potentially derefencing uninitialized 'tt_info'.,uninitialized,drivers/usb/host/xhci-mem.c,1,completed,0,no_longer_reported
+drivers/usb/host/u132-hcd.c,2473,u132_endp_urb_dequeue,error,potential null derefence 'urb_slot'.,null_deref,,,not_checked,0,file_removed_or_moved
+drivers/uwb/drp.c,606,uwb_drp_handle_alien_drp,error,we previously assumed 'cnflt' could be null (see line 602),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/scsi/isci/task.c,370,isci_request_mark_zombie,error,we previously assumed 'tmf' could be null (see line 365),null_deref,drivers/scsi/isci/task.c,0,not_checked,0,function_symbol_absent
+drivers/scsi/libfc/fc_exch.c,1645,fc_exch_recv_bls,error,we previously assumed 'ep' could be null (see line 1630),null_deref,drivers/scsi/libfc/fc_exch.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/libfc/fc_exch.c,2374,fc_exch_recv,error,we previously assumed 'lport' could be null (see line 2373),null_deref,drivers/scsi/libfc/fc_exch.c,1,not_checked,0,file_exists_out_of_scope
+drivers/vhost/net.c,736,vhost_net_set_backend,error,we previously assumed 'sock' could be null (see line 702),null_deref,drivers/vhost/net.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/misc/sisusbvga/sisusb.c,3087,sisusb_probe,error,we previously assumed 'sisusb' could be null (see line 3086),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/usb/misc/sisusbvga/sisusb_init.c,158,SiSUSBRegInit,warn,the 'SIS_CRT2_PORT_04' macro might need parens,logic_other,,,not_checked,0,file_removed_or_moved
+drivers/scsi/libfc/fc_fcp.c,1799,fc_queuecommand,error,potential null derefence 'rport'.,null_deref,drivers/scsi/libfc/fc_fcp.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/libfc/fc_fcp.c,2081,fc_eh_device_reset,error,potential null derefence 'rport'.,null_deref,drivers/scsi/libfc/fc_fcp.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_sli.c,1092,lpfc_sli_cancel_iocbs,error,potential null derefence 'piocb'.,null_deref,drivers/scsi/lpfc/lpfc_sli.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_sli.c,1858,lpfc_sli_hbqbuf_fill_hbqs,error,potential null derefence 'hbq_buffer'.,null_deref,drivers/scsi/lpfc/lpfc_sli.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_sli.c,2264,lpfc_sli_handle_mb_event,error,we previously assumed 'pmb->vport' could be null (see line 2221),null_deref,drivers/scsi/lpfc/lpfc_sli.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_sli.c,3091,lpfc_sli_sp_handle_rspiocb,error,potential null derefence 'saveq'.,null_deref,drivers/scsi/lpfc/lpfc_sli.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_sli.c,3397,lpfc_sli_handle_slow_ring_event_s4,error,potential null derefence 'cq_event'.,null_deref,drivers/scsi/lpfc/lpfc_sli.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_sli.c,5042,lpfc_sli4_chk_avail_extnt_rsrc,error,potential null derefence 'rsrc_blk_list'.,null_deref,drivers/scsi/lpfc/lpfc_sli.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_sli.c,6344,lpfc_mbox_timeout_handler,warn,variable dereferenced before check 'pmbox' (see line 6334),null_deref,drivers/scsi/lpfc/lpfc_sli.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_sli.c,7880,lpfc_sli4_iocb2wqe,error,potential null derefence 'bpl'.,null_deref,drivers/scsi/lpfc/lpfc_sli.c,0,not_checked,0,function_symbol_absent
+drivers/scsi/lpfc/lpfc_sli.c,8391,lpfc_sli4_abts_err_handler,error,we previously assumed 'ndlp' could be null (see line 8387),null_deref,drivers/scsi/lpfc/lpfc_sli.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_sli.c,8684,lpfc_sli_mbox_sys_flush,error,potential null derefence 'pmb'.,null_deref,drivers/scsi/lpfc/lpfc_sli.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_sli.c,8826,lpfc_sli_hba_down,error,potential null derefence 'buf_ptr'.,null_deref,drivers/scsi/lpfc/lpfc_sli.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_sli.c,10603,lpfc_sli4_fcp_xri_abort_event_proc,error,potential null derefence 'cq_event'.,null_deref,drivers/scsi/lpfc/lpfc_sli.c,0,not_checked,0,function_symbol_absent
+drivers/scsi/lpfc/lpfc_sli.c,10632,lpfc_sli4_els_xri_abort_event_proc,error,potential null derefence 'cq_event'.,null_deref,drivers/scsi/lpfc/lpfc_sli.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_sli.c,11723,lpfc_sli4_queue_free,error,potential null derefence 'dmabuf'.,null_deref,drivers/scsi/lpfc/lpfc_sli.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_sli.c,15858,lpfc_cleanup_pending_mbox,error,potential null derefence 'mb'.,null_deref,drivers/scsi/lpfc/lpfc_sli.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/libsas/sas_port.c,108,sas_form_port,error,we previously assumed 'port' could be null (see line 58),null_deref,drivers/scsi/libsas/sas_port.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/megaraid/megaraid_mm.c,840,kioc_to_mimd,info,ignoring unreachable code.,dead_code,drivers/scsi/megaraid/megaraid_mm.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/serial/usb-serial.c,111,get_free_serial,error,buffer overflow 'serial_table' 254 <= 254,bounds,drivers/usb/serial/usb-serial.c,0,not_checked,0,function_symbol_absent
+drivers/scsi/megaraid/megaraid_sas_base.c,2186,megasas_complete_cmd,error,we previously assumed 'cmd->scmd' could be null (see line 2154),null_deref,drivers/scsi/megaraid/megaraid_sas_base.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/megaraid/megaraid_sas_fusion.c,1761,complete_cmd_fusion,error,we previously assumed 'cmd_fusion->scmd' could be null (see line 1752),null_deref,drivers/scsi/megaraid/megaraid_sas_fusion.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_els.c,995,lpfc_cmpl_els_flogi,error,potential null derefence 'prsp'.,null_deref,drivers/scsi/lpfc/lpfc_els.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_els.c,2954,lpfc_els_retry,error,we previously assumed 'ndlp' could be null (see line 2947),null_deref,drivers/scsi/lpfc/lpfc_els.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_els.c,3187,lpfc_els_retry,warn,variable dereferenced before check 'ndlp' (see line 2954),null_deref,drivers/scsi/lpfc/lpfc_els.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_els.c,3283,lpfc_els_free_data,error,potential null derefence 'buf_ptr'.,null_deref,drivers/scsi/lpfc/lpfc_els.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_els.c,3380,lpfc_els_free_iocb,error,potential null derefence 'buf_ptr1'.,null_deref,drivers/scsi/lpfc/lpfc_els.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_els.c,3583,lpfc_cmpl_els_rsp,error,we previously assumed 'vport' could be null (see line 3530),null_deref,drivers/scsi/lpfc/lpfc_els.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_els.c,3657,lpfc_cmpl_els_rsp,error,potential null derefence 'shost'.,null_deref,drivers/scsi/lpfc/lpfc_els.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_els.c,6037,lpfc_els_timeout_handler,error,potential null derefence 'cmd'.,null_deref,drivers/scsi/lpfc/lpfc_els.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_els.c,7190,lpfc_cmpl_els_fdisc,error,potential null derefence 'prsp'.,null_deref,drivers/scsi/lpfc/lpfc_els.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_hbadisc.c,500,lpfc_work_list_done,error,potential null derefence 'evtp'.,null_deref,drivers/scsi/lpfc/lpfc_hbadisc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/video/fbmem.c,1640,do_register_framebuffer,error,buffer overflow 'registered_fb' 32 <= 32,bounds,,,not_checked,0,file_removed_or_moved
+drivers/scsi/lpfc/lpfc_init.c,296,lpfc_dump_wakeup_param_cmpl,warn,4 is more than 3 (max 'prg->dist' can be) so this is always true.,logic_other,drivers/scsi/lpfc/lpfc_init.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_init.c,1089,lpfc_hb_timeout_handler,error,potential null derefence 'buf_ptr'.,null_deref,drivers/scsi/lpfc/lpfc_init.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_init.c,3881,lpfc_sli4_async_event_proc,error,potential null derefence 'cq_event'.,null_deref,drivers/scsi/lpfc/lpfc_init.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/serial/io_ti.c,2124,edge_send,warn,variable dereferenced before check 'tty' (see line 2077),null_deref,drivers/usb/serial/io_ti.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_mbox.c,1829,lpfc_sli4_config,error,potential null derefence 'cfg_shdr'.,null_deref,drivers/scsi/lpfc/lpfc_mbox.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_mbox.c,1883,lpfc_sli4_mbox_rsrc_extent,error,potential null derefence 'n_rsrc_extnt'.,null_deref,drivers/scsi/lpfc/lpfc_mbox.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/storage/sddr55.c,946,sddr55_transport,error,we previously assumed 'info->lba_to_pba' could be null (see line 836),null_deref,drivers/usb/storage/sddr55.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_nportdisc.c,932,lpfc_cmpl_plogi_plogi_issue,error,potential null derefence 'prsp'.,null_deref,drivers/scsi/lpfc/lpfc_nportdisc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_scsi.c,771,lpfc_sli4_repost_scsi_sgl_list,error,potential null derefence 'psb'.,null_deref,drivers/scsi/lpfc/lpfc_scsi.c,0,not_checked,0,function_symbol_absent
+drivers/scsi/lpfc/lpfc_scsi.c,959,lpfc_new_scsi_buf_s4,error,potential null derefence 'psb'.,null_deref,drivers/scsi/lpfc/lpfc_scsi.c,0,not_checked,0,function_symbol_absent
+drivers/video/aty/radeon_base.c,1096,radeon_setcolreg,error,buffer overflow 'rinfo->palette' 256 <= 510,bounds,,,not_checked,0,file_removed_or_moved
+drivers/video/aty/radeon_base.c,1452,radeon_calc_pll_regs,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/usb/serial/iuu_phoenix.c,571,iuu_clk,warn,assigning -2 to unsigned variable '*priv->buf + Count++',logic_other,drivers/usb/serial/iuu_phoenix.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/serial/iuu_phoenix.c,579,iuu_clk,warn,assigning -124 to unsigned variable '*priv->buf + Count++',logic_other,drivers/usb/serial/iuu_phoenix.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_bsg.c,2627,diag_cmd_data_alloc,error,potential null derefence 'mlist'.,null_deref,drivers/scsi/lpfc/lpfc_bsg.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/lpfc/lpfc_bsg.c,4248,lpfc_bsg_write_ebuf_set,warn,possible memory leak of 'dd_data',memory_leak,drivers/scsi/lpfc/lpfc_bsg.c,1,not_checked,0,file_exists_out_of_scope
+drivers/usb/wusbcore/wa-xfer.c,428,__wa_xfer_setup_sizes,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/scsi/mpt2sas/mpt2sas_base.c,3543,mpt2sas_port_enable_done,error,we previously assumed 'mpi_reply' could be null (see line 3536),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/video/aty/aty128fb.c,2258,aty128fb_setcolreg,error,buffer overflow 'par->green' 64 <= 255,bounds,,,not_checked,0,file_removed_or_moved
+drivers/video/aty/aty128fb.c,2265,aty128fb_setcolreg,error,buffer overflow 'par->red' 32 <= 127,bounds,,,not_checked,0,file_removed_or_moved
+drivers/video/aty/aty128fb.c,2266,aty128fb_setcolreg,error,buffer overflow 'par->blue' 32 <= 127,bounds,,,not_checked,0,file_removed_or_moved
+drivers/video/aty/aty128fb.c,2437,aty128_pci_suspend,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/usb/wusbcore/devconnect.c,353,wusbhc_devconnect_ack,error,potentially derefencing uninitialized 'port'.,uninitialized,,,not_checked,0,file_removed_or_moved
+drivers/usb/wusbcore/devconnect.c,464,__wusbhc_keep_alive,error,buffer overflow 'ie->bDeviceAddress' 4 <= 4,bounds,,,not_checked,0,file_removed_or_moved
+drivers/usb/wusbcore/devconnect.c,929,wusb_dev_add_ncb,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/video/console/fbcon.c,2578,fbcon_set_font,warn,overwrite may leak 'new_data',memory_leak,,,not_checked,0,file_removed_or_moved
+drivers/scsi/mvsas/mv_init.c,510,mvs_post_sas_ha_init,error,potential null derefence 'mvi'.,null_deref,drivers/scsi/mvsas/mv_init.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/mvsas/mv_sas.c,958,mvs_collector_task_exec,error,potential null derefence 'mvi'.,null_deref,drivers/scsi/mvsas/mv_sas.c,0,not_checked,0,function_symbol_absent
+drivers/scsi/mvsas/mv_sas.c,1351,mvs_dev_gone_notify,warn,variable dereferenced before check 'mvi_dev' (see line 1347),null_deref,drivers/scsi/mvsas/mv_sas.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/mvsas/mv_sas.c,1361,mvs_dev_gone_notify,error,we previously assumed 'mvi_dev' could be null (see line 1351),null_deref,drivers/scsi/mvsas/mv_sas.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/qla2xxx/qla_os.c,3953,qla2x00_request_firmware,error,potential null derefence 'blob'.,null_deref,drivers/scsi/qla2xxx/qla_os.c,1,not_checked,0,file_exists_out_of_scope
+drivers/xen/events.c,409,xen_irq_init,error,we previously assumed 'info' could be null (see line 406),null_deref,,,not_checked,0,file_removed_or_moved
+drivers/xen/xen-pciback/vpci.c,136,__xen_pcibk_add_pci_dev,warn,possible memory leak of 'dev_entry',memory_leak,drivers/xen/xen-pciback/vpci.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/qla2xxx/qla_gs.c,1331,qla2x00_fdmi_rhba,error,strcpy() 'ha->model_number' too large for 'eiter->a.model' (17 vs 16),bounds,drivers/scsi/qla2xxx/qla_gs.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/qla2xxx/qla_gs.c,1356,qla2x00_fdmi_rhba,error,strcpy() 'ha->adapter_id' too large for 'eiter->a.hw_version' (17 vs 16),bounds,drivers/scsi/qla2xxx/qla_gs.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/qla2xxx/qla_gs.c,1638,qla2x00_fdmi_rpa,error,snprintf() chops off the last chars of '(((vha->host)->shost_data)->system_hostname)': 256 vs 32,bounds,drivers/scsi/qla2xxx/qla_gs.c,1,not_checked,0,file_exists_out_of_scope
+drivers/video/via/viafbdev.c,869,viafb_cursor,error,buffer overflow 'cr_data->bak' 2048 <= 2048,bounds,,,not_checked,0,file_removed_or_moved
+drivers/video/via/viafbdev.c,875,viafb_cursor,error,buffer overflow 'cr_data->bak' 2048 <= 2048,bounds,,,not_checked,0,file_removed_or_moved
+drivers/video/via/viafbdev.c,876,viafb_cursor,error,buffer overflow 'cr_data->bak' 2048 <= 2049,bounds,,,not_checked,0,file_removed_or_moved
+drivers/video/via/viafbdev.c,877,viafb_cursor,error,buffer overflow 'cr_data->bak' 2048 <= 2050,bounds,,,not_checked,0,file_removed_or_moved
+drivers/scsi/qla2xxx/qla_dbg.c,776,qla2100_fw_dump,warn,buffer overflow 'fw->risc_ram' 61440 <= 61440,bounds,drivers/scsi/qla2xxx/qla_dbg.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/qla2xxx/qla_nx.c,2494,qla82xx_load_fw,info,ignoring unreachable code.,dead_code,drivers/scsi/qla2xxx/qla_nx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/qla2xxx/qla_nx.c,2895,qla82xx_device_bootstrap,info,ignoring unreachable code.,dead_code,drivers/scsi/qla2xxx/qla_nx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/sym53c8xx_2/sym_glue.c,807,sym53c8xx_slave_configure,error,potential null derefence 'lp'.,null_deref,drivers/scsi/sym53c8xx_2/sym_glue.c,0,not_checked,0,function_symbol_absent
+drivers/scsi/sym53c8xx_2/sym_hipd.c,3455,sym_sir_task_recovery,error,potential null derefence 'lp'.,null_deref,drivers/scsi/sym53c8xx_2/sym_hipd.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/sym53c8xx_2/sym_hipd.c,4675,sym_get_ccb,error,potential null derefence 'lp'.,null_deref,drivers/scsi/sym53c8xx_2/sym_hipd.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/sym53c8xx_2/sym_hipd.c,5063,sym_alloc_lcb_tags,error,potential null derefence 'lp'.,null_deref,drivers/scsi/sym53c8xx_2/sym_hipd.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/sym53c8xx_2/sym_hipd.c,5123,sym_free_lcb,error,potential null derefence 'lp'.,null_deref,drivers/scsi/sym53c8xx_2/sym_hipd.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/sym53c8xx_2/sym_malloc.c,375,__vtobus,error,potential null derefence 'vp'.,null_deref,drivers/scsi/sym53c8xx_2/sym_malloc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/sym53c8xx_2/sym_malloc.c,375,__vtobus,error,we previously assumed 'vp' could be null (see line 373),null_deref,drivers/scsi/sym53c8xx_2/sym_malloc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/scsi_error.c,1568,scsi_decide_disposition,info,ignoring unreachable code.,dead_code,drivers/scsi/scsi_error.c,1,completed,0,no_longer_reported
+drivers/scsi/sd.c,412,sd_major,info,ignoring unreachable code.,dead_code,drivers/scsi/sd.c,1,completed,1,persists_same_message
+drivers/scsi/scsi_transport_fc.c,2045,fc_timed_out,error,potential null derefence 'rport'.,null_deref,drivers/scsi/scsi_transport_fc.c,0,not_checked,0,function_symbol_absent
+drivers/scsi/scsi_transport_fc.c,2229,fc_attach_transport,error,buffer overflow 'i->private_host_attrs' 22 <= 22,bounds,drivers/scsi/scsi_transport_fc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/scsi_transport_fc.c,2229,fc_attach_transport,warn,buffer overflow 'i->private_host_attrs' 22 <= 22,bounds,drivers/scsi/scsi_transport_fc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/scsi_transport_fc.c,3271,fc_block_scsi_eh,error,potential null derefence 'rport'.,null_deref,drivers/scsi/scsi_transport_fc.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/scsi_transport_iscsi.c,202,iscsi_create_endpoint,warn,we never enter this loop,dead_code,drivers/scsi/scsi_transport_iscsi.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/libiscsi_tcp.c,565,iscsi_tcp_r2t_rsp,error,potentially derefencing uninitialized 'r2t'.,uninitialized,drivers/scsi/libiscsi_tcp.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/libiscsi.c,213,iscsi_prep_ecdb_ahs,warn,buffer overflow 'ecdb_ahdr->ecdb' 244 <= 244,bounds,drivers/scsi/libiscsi.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/libiscsi.c,738,__iscsi_conn_send_pdu,error,potentially derefencing uninitialized 'task'.,uninitialized,drivers/scsi/libiscsi.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/libiscsi.c,1564,iscsi_alloc_task,error,potentially derefencing uninitialized 'task'.,uninitialized,drivers/scsi/libiscsi.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/libiscsi.c,3355,iscsi_conn_get_addr_param,error,potential null derefence 'sin6'.,null_deref,drivers/scsi/libiscsi.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/ips.c,666,ips_release,info,ignoring unreachable code.,dead_code,drivers/scsi/ips.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/ips.c,2800,ips_next,warn,variable dereferenced before check 'scb->scsi_cmd' (see line 2788),null_deref,drivers/scsi/ips.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/ips.c,2812,ips_next,warn,variable dereferenced before check 'scb->scsi_cmd' (see line 2788),null_deref,drivers/scsi/ips.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/ips.c,3280,ips_done,error,we previously assumed 'scb->scsi_cmd' could be null (see line 3239),null_deref,drivers/scsi/ips.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/ips.c,3294,ips_done,warn,variable dereferenced before check 'scb->scsi_cmd' (see line 3280),null_deref,drivers/scsi/ips.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/ips.c,3302,ips_done,warn,variable dereferenced before check 'scb->scsi_cmd' (see line 3280),null_deref,drivers/scsi/ips.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/initio.c,2910,initio_probe_one,error,potential null derefence 'prev'.,null_deref,drivers/scsi/initio.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/hpsa.c,721,hpsa_scsi_remove_entry,error,buffer overflow 'h->dev' 2081 <= 2081,bounds,drivers/scsi/hpsa.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/hpsa.c,2921,fill_cmd,info,ignoring unreachable code.,dead_code,drivers/scsi/hpsa.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/3w-sas.c,354,twl_scsiop_execute_scsi,error,potential null derefence 'srb'.,null_deref,drivers/scsi/3w-sas.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/3w-sas.c,381,twl_scsiop_execute_scsi,error,we previously assumed 'srb' could be null (see line 358),null_deref,drivers/scsi/3w-sas.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/3w-9xxx.c,425,twa_aen_queue_event,error,(tw_dev->error_index + 1) is never equal to 256 (wrong type 0 - 255).,logic_other,drivers/scsi/3w-9xxx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/3w-9xxx.c,1848,twa_scsiop_execute_scsi,error,potential null derefence 'srb'.,null_deref,drivers/scsi/3w-9xxx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/3w-9xxx.c,1870,twa_scsiop_execute_scsi,error,we previously assumed 'srb' could be null (see line 1852),null_deref,drivers/scsi/3w-9xxx.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/libsrp.c,72,srp_iu_pool_alloc,info,ignoring unreachable code.,dead_code,,,not_checked,0,file_removed_or_moved
+drivers/scsi/ses.c,636,ses_intf_add,warn,possible memory leak of 'scomp',memory_leak,drivers/scsi/ses.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/scsi_debug.c,1919,prot_verify_write,info,ignoring unreachable code.,dead_code,drivers/scsi/scsi_debug.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/scsi_debug.c,2700,schedule_resp,error,potential null derefence 'sqcp'.,null_deref,drivers/scsi/scsi_debug.c,1,not_checked,0,file_exists_out_of_scope
+drivers/scsi/scsi_debug.c,3629,scsi_debug_queuecommand_lck,error,we previously assumed 'cmd' could be null (see line 3588),null_deref,drivers/scsi/scsi_debug.c,0,not_checked,0,function_symbol_absent
+arch/x86/boot/cmdline.c,62,__cmdline_find_option,error,potential null derefence 'opptr'.,null_deref,arch/x86/boot/cmdline.c,1,completed,0,no_longer_reported
+arch/x86/boot/cmdline.c,137,__cmdline_find_option_bool,error,potential null derefence 'opptr'.,null_deref,arch/x86/boot/cmdline.c,1,completed,0,no_longer_reported
+arch/x86/boot/compressed/../cmdline.c,62,__cmdline_find_option,error,potential null derefence 'opptr'.,null_deref,arch/x86/boot/compressed/../cmdline.c,1,not_checked,0,file_exists_out_of_scope
+arch/x86/boot/compressed/../cmdline.c,137,__cmdline_find_option_bool,error,potential null derefence 'opptr'.,null_deref,arch/x86/boot/compressed/../cmdline.c,1,not_checked,0,file_exists_out_of_scope
+arch/x86/boot/compressed/../../../../lib/zlib_inflate/inftrees.c,240,zlib_inflate_table,error,buffer overflow 'count' 16 <= 16,bounds,arch/x86/boot/compressed/../../../../lib/zlib_inflate/inftrees.c,1,not_checked,0,file_exists_out_of_scope
+arch/x86/boot/compressed/../../../../lib/decompress_inflate.c,180,gunzip,warn,possible memory leak of 'zbuf',memory_leak,arch/x86/boot/compressed/../../../../lib/decompress_inflate.c,1,not_checked,0,file_exists_out_of_scope

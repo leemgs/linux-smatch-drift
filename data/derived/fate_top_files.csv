@@ -1,0 +1,16 @@
+rank,file_2012,sites_2012,file_74,file_exists_74,checked_2026,check_status_2026,diagnostics_2026,sites_persisting,sites_no_longer_reported,sites_out_of_scope,sites_function_absent,sites_file_removed
+1,fs/dlm/lock.c,25,fs/dlm/lock.c,1,0,not_checked,0,0,0,14,11,0
+2,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,20,drivers/net/ethernet/brocade/bna/bna_tx_rx.c,1,0,not_checked,0,0,0,20,0,0
+3,kernel/trace/trace_output.c,15,kernel/trace/trace_output.c,1,1,completed,0,0,15,0,0,0
+4,drivers/scsi/lpfc/lpfc_sli.c,15,drivers/scsi/lpfc/lpfc_sli.c,1,0,not_checked,0,0,0,13,2,0
+5,drivers/scsi/bfa/bfa_fcpim.c,13,drivers/scsi/bfa/bfa_fcpim.c,1,0,not_checked,0,0,0,13,0,0
+6,kernel/trace/trace_entries.h,12,kernel/trace/trace_entries.h,1,0,not_checked,0,0,0,0,12,0
+7,drivers/scsi/lpfc/lpfc_els.c,9,drivers/scsi/lpfc/lpfc_els.c,1,0,not_checked,0,0,0,9,0,0
+8,security/selinux/ss/services.c,8,security/selinux/ss/services.c,1,1,completed,9,7,1,0,0,0
+9,drivers/media/dvb/frontends/stb6100_proc.h,8,,0,0,,0,0,0,0,0,8
+10,drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,8,drivers/net/ethernet/broadcom/bnx2x/bnx2x_dcb.c,1,1,completed,0,0,8,0,0,0
+11,drivers/scsi/bfa/bfa_svc.c,7,drivers/scsi/bfa/bfa_svc.c,1,0,not_checked,0,0,0,7,0,0
+12,kernel/sched/core.c,6,kernel/sched/core.c,1,1,completed,12,0,2,0,4,0
+13,drivers/gpu/drm/radeon/radeon_legacy_tv.c,6,drivers/gpu/drm/radeon/radeon_legacy_tv.c,1,0,not_checked,0,0,0,6,0,0
+14,drivers/media/dvb/frontends/stb6100_cfg.h,6,,0,0,,0,0,0,0,0,6
+15,drivers/media/dvb/frontends/cx24110.c,6,,0,0,,0,0,0,0,0,6
