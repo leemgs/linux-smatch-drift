@@ -1,0 +1,55 @@
+baseline_id,file,line,msg
+base_rc3_0223,arch/x86/kernel/apic/io_apic.c,385,‘eu’ is used uninitialized in this function
+base_rc3_0223,arch/x86/kernel/apm_32.c,362,#warning deprecated CONFIG_APM_CPU_IDLE will be deleted in 2012
+base_rc3_0223,kernel/trace/trace.c,3697,‘page2’ may be used uninitialized in this function
+base_rc3_0223,kernel/futex.c,719,‘curval’ may be used uninitialized in this function
+base_rc3_0223,fs/btrfs/extent-tree.c,3315,cast from pointer to integer of different size
+base_rc3_0223,fs/btrfs/extent-tree.c,3336,cast from pointer to integer of different size
+base_rc3_0223,fs/btrfs/extent-tree.c,3699,cast from pointer to integer of different size
+base_rc3_0223,fs/btrfs/extent-tree.c,3770,cast from pointer to integer of different size
+base_rc3_0223,fs/btrfs/extent-tree.c,3916,cast from pointer to integer of different size
+base_rc3_0223,fs/btrfs/extent-tree.c,4135,cast from pointer to integer of different size
+base_rc3_0223,fs/btrfs/extent-tree.c,4142,cast from pointer to integer of different size
+base_rc3_0223,fs/btrfs/extent-tree.c,4195,cast from pointer to integer of different size
+base_rc3_0223,fs/btrfs/extent-tree.c,4714,cast from pointer to integer of different size
+base_rc3_0223,fs/btrfs/inode-map.c,441,cast from pointer to integer of different size
+base_rc3_0223,fs/btrfs/inode-map.c,503,cast from pointer to integer of different size
+base_rc3_0223,fs/btrfs/transaction.c,330,cast from pointer to integer of different size
+base_rc3_0223,fs/ecryptfs/miscdev.c,433,"format ‘%lu’ expects type ‘long unsigned int’, but argument 4 has type ‘unsigned int’"
+base_rc3_0223,drivers/gpu/drm/drm_info.c,277,cast to pointer from integer of different size
+base_rc3_0223,fs/nfs/callback_proc.c,115,‘lo’ may be used uninitialized in this function
+base_rc3_0223,fs/nfs/callback_proc.c,116,‘ino’ may be used uninitialized in this function
+base_rc3_0223,drivers/infiniband/hw/cxgb4/device.c,321,cast to pointer from integer of different size
+base_rc3_0223,drivers/infiniband/hw/mlx4/qp.c,1366,‘vlan’ may be used uninitialized in this function
+base_rc3_0223,opt/linux-lkml-compile/arch/x86/include/asm/uaccess_32.h,211,call to ‘copy_from_user_overflow’ declared with attribute warning: copy_from_user() buffer size is not provably correct
+base_rc3_0223,opt/linux-lkml-compile/arch/x86/include/asm/uaccess_32.h,211,call to ‘copy_from_user_overflow’ declared with attribute warning: copy_from_user() buffer size is not provably correct
+base_rc3_0223,drivers/isdn/hardware/mISDN/hfcpci.c,2319,"ignoring return value of ‘driver_for_each_device’, declared with attribute warn_unused_result"
+base_rc3_0223,drivers/isdn/hardware/mISDN/hfcsusb.c,39,‘hfcsusb_rev’ defined but not used
+base_rc3_0223,drivers/mmc/card/block.c,877,‘from’ may be used uninitialized in this function
+base_rc3_0223,drivers/mmc/card/block.c,877,‘nr’ may be used uninitialized in this function
+base_rc3_0223,drivers/mmc/card/block.c,877,‘arg’ may be used uninitialized in this function
+base_rc3_0223,net/sunrpc/xprtrdma/verbs.c,1767,the frame size of 1044 bytes is larger than 1024 bytes
+base_rc3_0223,drivers/net/ethernet/broadcom/bnx2x/bnx2x_main.c,2784,comparison of distinct pointer types lacks a cast
+base_rc3_0223,drivers/net/ethernet/broadcom/bnx2x/bnx2x_cmn.c,1530,comparison of distinct pointer types lacks a cast
+base_rc3_0223,drivers/media/video/cx18/cx18-driver.c,113,return from incompatible pointer type
+base_rc3_0223,drivers/media/video/cx18/cx18-driver.c,113,initialization from incompatible pointer type
+base_rc3_0223,drivers/media/common/tuners/mt2063.h,28,‘enum MTTune_atv_standard’ declared inside parameter list
+base_rc3_0223,drivers/media/common/tuners/mt2063.h,28,"its scope is only this definition or declaration, which is probably not what you want"
+base_rc3_0223,drivers/net/ethernet/dec/ewrk3.c,1912,return from incompatible pointer type
+base_rc3_0223,drivers/rtc/rtc-m41t80.c,216,‘m41t80_rtc_alarm_irq_enable’ defined but not used
+base_rc3_0223,drivers/rtc/rtc-m41t80.c,238,‘m41t80_rtc_set_alarm’ defined but not used
+base_rc3_0223,drivers/rtc/rtc-m41t80.c,308,‘m41t80_rtc_read_alarm’ defined but not used
+base_rc3_0223,drivers/media/video/ivtv/ivtv-driver.c,142,return from incompatible pointer type
+base_rc3_0223,drivers/media/video/ivtv/ivtv-driver.c,142,initialization from incompatible pointer type
+base_rc3_0223,include/linux/mca-legacy.h,12,"#warning ""MCA legacy - please move your driver to the new sysfs api"""
+base_rc3_0223,drivers/net/wireless/ath/ath5k/base.c,84,return from incompatible pointer type
+base_rc3_0223,drivers/scsi/aic94xx/aic94xx_sds.c,985,‘offs’ may be used uninitialized in this function
+base_rc3_0223,drivers/net/wireless/ipw2x00/libipw_wx.c,526,unused variable ‘dev’
+base_rc3_0223,drivers/scsi/lpfc/lpfc_scsi.c,1309,integer constant is too large for ‘long’ type
+base_rc3_0223,drivers/scsi/lpfc/lpfc_scsi.c,1335,integer constant is too large for ‘long’ type
+base_rc3_0223,drivers/scsi/lpfc/lpfc_scsi.c,1346,integer constant is too large for ‘long’ type
+base_rc3_0223,drivers/scsi/lpfc/lpfc_scsi.c,1369,integer constant is too large for ‘long’ type
+base_rc3_0223,drivers/scsi/lpfc/lpfc_scsi.c,1380,integer constant is too large for ‘long’ type
+base_rc3_0223,drivers/scsi/lpfc/lpfc_scsi.c,1414,integer constant is too large for ‘long’ type
+base_rc3_0223,drivers/scsi/lpfc/lpfc_scsi.c,1436,integer constant is too large for ‘long’ type
+base_rc3_0223,drivers/scsi/lpfc/lpfc_debugfs.c,3946,integer constant is too large for ‘long’ type

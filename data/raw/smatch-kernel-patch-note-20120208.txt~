@@ -1,0 +1,191 @@
+
+
+   smatch kernel patch work note
+      ===================================
+
+
+=========================
+  CHECK   fs/ext4/move_extent.c
+fs/ext4/move_extent.c +694 mext_replace_branches(41) 
+warn: variable dereferenced before check 'dext' (see line 684)
+  CC [M]  fs/ext4/move_extent.o
+  CHECK   sound/pci/es1968.c
+
+
+
+ 674         /* Get the donor extent for the head */
+ 675         *err = get_ext_path(donor_inode, donor_off, &donor_path);
+ 676         if (*err)
+ 677                 goto out;
+ 678         depth = ext_depth(orig_inode);
+ 679         oext = orig_path[depth].p_ext;
+ 680         tmp_oext = *oext;
+ 681          
+ 682         depth = ext_depth(donor_inode);
+ 683         dext = donor_path[depth].p_ext;
+ 684         tmp_dext = *dext;
+ 685          
+ 686         *err = mext_calc_swap_extents(&tmp_dext, &tmp_oext, orig_off,
+ 687                                       donor_off, count);
+ 688         if (*err)
+ 689                 goto out;
+ 690          
+
+
+================
+
+lib/radix-tree.c +600 radix_tree_tag_get(27) 
+warn: variable dereferenced before check 'node' (see line 591)
+
+
+  CC      lib/radix-tree.o
+
+576         unsigned int height, shift;
+ 577         struct radix_tree_node *node;
+ 578          
+ 579         /* check the root's tag bit */
+ 580         if (!root_tag_get(root, tag))
+ 581                 return 0;
+ 582          
+ 583         node = rcu_dereference_raw(root->rnode);
+ 584         if (node == NULL)
+ 585                 return 0;
+ 586          
+ 587         if (!radix_tree_is_indirect_ptr(node))
+ 588                 return (index == 0);
+ 589         node = indirect_to_ptr(node);
+ 590          
+ 591         height = node->height;                                                               
+ 592         if (index > radix_tree_maxindex(height))
+ 593                 return 0;
+ 594          
+ 595         shift = (height - 1) * RADIX_TREE_MAP_SHIFT;
+
+
+--------
+
+
+
+
+===========================
+http://ns.invain.pe.kr/close/gitstat_kernel//commit-detail.php?commit=977b7e3
+
+
+
+writeback: fix dereferencing NULL bdi->dev on trace_writeback_queue
+author 	Wu Fengguang <fengguang.wu@intel.com>
+	2012/02/05 02:54  (KST : 2012/02/05 11:54)
+commit 	977b7e3
+	2012/02/06 03:17  (KST : 2012/02/06 12:17)
+parents 	3310225dfc71a35a2cc9340c15c0e08b14b3c754
+Location 	Changelog Feature after v3.3-rc3 BaseLine
+
+writeback: fix dereferencing NULL bdi->dev on trace_writeback_queue
+
+When a SD card is hot removed without umount, del_gendisk() will call
+
+bdi_unregister() without destroying/freeing it. This leaves the bdi in
+
+the bdi->dev = NULL, bdi->wb.task = NULL, bdi->bdi_list removed state.
+
+When sync(2) gets the bdi before bdi_unregister() and calls
+
+bdi_queue_work() after the unregister, trace_writeback_queue will be
+
+dereferencing the NULL bdi->dev. Fix it with a simple test for NULL.
+
+LKML-reference: http://lkml.org/lkml/2012/1/18/346
+
+Cc: stable@kernel.org
+
+Reported-by: Rabin Vincent
+
+Tested-by: Namjae Jeon
+
+Signed-off-by: Wu Fengguang
+list
+include/trace/events/writeback.h
+
+1 files changed
+
+
+ 
+ 
+
+diff --git a/include/trace/events/writeback.h b/include/trace/events/writeback.h
+
+index 06d302e..5973410 100644
+--- a/include/trace/events/writeback.h
++++ b/include/trace/events/writeback.h
+@@ -47,7 +47,10 @@ DECLARE_EVENT_CLASS(writeback_work_class,
+ 		__field(int, reason)
+ 	),
+ 	TP_fast_assign(
+-		strncpy(__entry->name, dev_name(bdi->dev), 32);
++		struct device *dev = bdi->dev;
++		if (!dev)
++			dev = default_backing_dev_info.dev;
++		strncpy(__entry->name, dev_name(dev), 32);
+ 		__entry->nr_pages = work->nr_pages;
+ 		__entry->sb_dev = work->sb ? work->sb->s_dev : 0;
+ 		__entry->sync_mode = work->sync_mode;
+ 
+
+====================================
+
+
+672 {               
+673         struct memblock_type *type = &memblock.memory;
+674         struct memblock_region *r;
+675                 
+676         do {    
+677                 r = &type->regions[*idx];                                                      
+678                 
+679         if (++*idx < type->cnt){
+680                 if (PFN_UP(r->base) >= PFN_DOWN(r->base + r->size))
+681                         continue;
+682                 if (nid == MAX_NUMNODES || nid == r->nid)
+683                         break;
+684                        }
+            else { break; }       
+685         } while (1);
+
+==========================
+
+
+686         if (*idx >= type->cnt) {
+687                 *idx = -1;
+688                 return;
+689         }       
+? : 
+=================================
+diff --git a/mm/memblock.c b/mm/memblock.c
+index 77b5f22..e99440a 100644
+--- a/mm/memblock.c
++++ b/mm/memblock.c
+@@ -673,14 +673,19 @@ void __init_memblock __next_mem_pfn_range(int *idx, int nid,
+        struct memblock_type *type = &memblock.memory;
+        struct memblock_region *r;
+ 
+-       while (++*idx < type->cnt) {
++       do {
+                r = &type->regions[*idx];
+ 
++          if (++*idx < type->cnt) {
+                if (PFN_UP(r->base) >= PFN_DOWN(r->base + r->size))
+                        continue;
+                if (nid == MAX_NUMNODES || nid == r->nid)
+                        break;
+-       }
++          }
++          else
++               break;
++       } while (1);
++
+        if (*idx >= type->cnt) {
+                *idx = -1;
+                return;
+
+
+=================================
+

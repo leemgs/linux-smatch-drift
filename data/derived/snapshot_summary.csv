@@ -1,0 +1,4 @@
+snapshot_id,file,kernel_label,date,log_lines,checked_c_files,check_invocations,raw_diagnostics,distinct_sites,duplicate_lines,raw_error,raw_warn,raw_info,distinct_error,distinct_warn,distinct_info,distinct_file_line,distinct_file_func,files_with_diagnostics,files_with_diag_pct,distinct_per_1000_checked,raw_per_1000_checked,top_duplicate_site,top_duplicate_count
+rc1_0201,smatch-enable-3.3.rc1.20120201.txt,v3.3-rc1,2012-02-01,17476,5567,5567,1078,982,96,660,185,233,608,181,193,966,780,512,9.2,176.4,193.6,arch/x86/include/asm/stacktrace.h:112,36
+rc1_0203,smatch-enable-3.3.rc1.20120203.txt,v3.3-rc1,2012-02-03,17516,5573,5574,1068,975,93,656,179,233,605,177,193,959,776,509,9.1,175.0,191.6,arch/x86/include/asm/stacktrace.h:112,35
+rc4_0221,smatch-enable-3.3.rc4.20120221.txt,v3.3-rc4,2012-02-21,17534,5586,5587,1067,971,96,655,180,232,603,176,192,955,773,508,9.1,173.8,191.0,arch/x86/include/asm/stacktrace.h:112,36

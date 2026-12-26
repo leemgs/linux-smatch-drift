@@ -1,0 +1,220 @@
+
+
+* Verifications around Linux Kernel 
+====================================
+ (by Alexandre Lissy)
+
+Summary: 리눅스 커널을 검증하기 위한 방법으로써 버그 발견 기술, 체킹기술,
+버그 트랙킹툴등 발표하였음. 그동안 LTP, AutoTest만 접해 봤는데, 리눅스 커널 코드를 
+검증하기 위한 많은 오픈소스 기반 소프트웨어를 접할 수 있었음. 
+추가로 커널 코드 작업이 된 상업용 리눅스 커널의 코드의 안정성을 위한 체크 유틸리티로
+이용하면 유용하다.   
+
+
+
+cp /boot/config-3.1.2.el6.i686  ./.config
+make menuconfig -j4 
+time make -j4 C=1 CHECK=/account/invain/bin/smatch > smatch-enable-3.3.rc1.20120203.txt
+
+
+
+
+=======
+
+
+# Mandriva kernel != Vanilla kernel : lots of patches, etc
+Specified features for the Linux distribution.
+
+# Smatch (http://repo.or.cz/w/smatch.git)
+This is a static analysis tool for C.
+Most of the checks are for the linux kernel.
+
+# SLAM, a model-checking tool. (http://research.microsoft.com/en-us/projects/slam/)
+SLAM is a project for checking that software satisfies critical behavioral properties of the interfaces it uses and to aid software engineers in designing interfaces and software that ensure reliable and correct functioning.
+
+
+# Using CBMC model checker (http://www.cprover.org/cbmc/)
+This is a Bounded Model Checker for ANSI-C and C++ programs.
+It also supports SystemC using Scoot.
+
+# DDVerify (http://www.cprover.org/ddverify/)
+This is tool for checking Linux device drivers for specific bugs.
+It automatically detects the operations provided by the module, and generates a test harness to reveal specific misuses of the kernel API.
+
+========================
+
+#### GCC
+
+The gcc compiler is has certain warning options which can be used for detecting bugs. -Wall is usually enabled in the build options, but sometimes you can enable -Wextra to enable the extra warnings. Also its good to use -Werror to force fixing of warnings.
+
+You could selectively enable warnings specified to your needs. For example -Wparam-unused to check for unused function parameters. http://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html has the list of options available or 'man gcc' would list the warning options for your version of gcc.
+
+#### SPARSE
+
+You can get sparse from http://www.kernel.org/pub/software/devel/sparse/dist/ . Sparse is integrated into the kernel build system. Actually any checker can be run during a kernel or a custom kernel module build. To invoke a checker run 'make C=1 CHECK=<checker> ' For example:
+
+make C=1 CHECK=sparse
+
+What happes is that first the checker is run for a source file before invoking gcc for the source file. The compilation options passed to the checker is the same as the ones passed to gcc
+
+More on sparse can be found in your linux sources Documentation/sparse.txt
+
+#### SMATCH
+
+We have use smatch to some degree of success. The homepage for smatch is smatch.sourceforge.net. To get and work with smatch do the following
+
+git clone git://repo.or.cz/smatch.git
+
+cd smatch && make && make install
+
+The steps to run the checker would be similar to how we run sparse but CHECK="<path to smatch> --full-path" . smatch should normally be installed in your home dir/bin. For additional documentation check the home page
+
+Working with static code analysis tools would require time and patience. Initially you would encounter many false positives but over time as you fix issues they would reduce and critical bugs can be found without having to go through a code review or a QA cycle.
+
+
+[invain@ns linux-lkml]$ smatch --help
+Usage:  smatch [smatch arguments][sparse arguments] file.c
+--project=<name> or -p=<name>: project specific tests
+--spammy:  print superfluous crap.
+--info:  print info used to fill smatch_data/.
+--debug:  print lots of debug output.
+--param-mapper:  enable param_mapper output.
+--no-data:  do not use the /smatch_data/ directory.
+--data=<dir>: overwrite path to default smatch data directory.
+--full-path:  print the full pathname.
+--debug-implied:  print debug output about implications.
+--no-implied:  ignore implications.
+--assume-loops:  assume loops always go through at least once.
+--known-conditions:  don't branch for known conditions.
+--two-passes:  use a two pass system for each function.
+--file-output:  instead of printing stdout, print to "file.c.smatch_out".
+--help:  print this helpfull message.
+
+[invain@ns linux-lkml]$ 
+[invain@ns linux-lkml]$ 
+[invain@ns linux-lkml]$ time make -j4 C=1 CHECK=/account/invain/bin/smatch > smatch-20120131.txt
+
+
+========
+[invain@ns linux-lkml]$ 
+[invain@ns linux-lkml]$ git blame -L 770,+20 ./kernel/irq/manage.c 
+
+8d32a307 (Thomas Gleixner           2011-02-23 23:52:23 +0000 776)      if (force_irqthreads & test
+8d32a307 (Thomas Gleixner           2011-02-23 23:52:23 +0000 777)                              
+8d32a307 (Thomas Gleixner           2011-02-23 23:52:23 +0000 778)              handler_fn = irq_fo
+8d32a307 (Thomas Gleixner           2011-02-23 23:52:23 +0000 779)      else
+8d32a307 (Thomas Gleixner           2011-02-23 23:52:23 +0000 780)              handler_fn = irq_th
+8d32a307 (Thomas Gleixner           2011-02-23 23:52:23 +0000 781) 
+
+
+kernel/irq/manage.c +776 irq_thread(11) warn: maybe use && instead of &
+  CC      kernel/irq/manage.o
+
+
+==========
+
+442                 struct memblock_region *rgn = &type->regions[i];
+443                 phys_addr_t rbase = rgn->base;
+444                 phys_addr_t rend = rbase + rgn->size;
+445                         
+
+
+=============
+
+  CC      arch/x86/kernel/apic/hw_nmi.o
+  CHECK   mm/memblock.c
+mm/memblock.c +690 __next_mem_pfn_range(21) error: potentially derefencing uninitialized 'r'.
+  CC      mm/memblock.o
+
+
+==================
+556          
+557         for ( ; mi < mem->cnt; mi++) {
+558                 struct memblock_region *m = &mem->regions[mi];
+559                 phys_addr_t m_start = m->base;
+560                 phys_addr_t m_end = m->base + m->size;
+561          
+
+========
+[invain@ns linux-lkml]$ git diff
+diff --git a/mm/memblock.c b/mm/memblock.c
+index 77b5f22..bfdeed8 100644
+--- a/mm/memblock.c
++++ b/mm/memblock.c
+@@ -671,9 +671,9 @@ void __init_memblock __next_mem_pfn_range(int *idx, int nid,
+                                unsigned long *out_end_pfn, int *out_nid)
+ {
+        struct memblock_type *type = &memblock.memory;
+-       struct memblock_region *r;
+ 
+        while (++*idx < type->cnt) {
++               struct memblock_region *r;
+                r = &type->regions[*idx];
+ 
+                if (PFN_UP(r->base) >= PFN_DOWN(r->base + r->size))
+
+==============
+Fix potentially derefencing uninitialized 'r'.
+
+
+struct memblock_region 'r' will not be initialized potentially 
+because of while statement in __next_mem_pfn_range() function.
+Initialize struct memblock_region data structure by default.  
+
+
+
+[invain@ns linux-lkml]$ git diff ./mm/memblock.c
+diff --git a/mm/memblock.c b/mm/memblock.c
+index 77b5f22..39c143c 100644
+--- a/mm/memblock.c
++++ b/mm/memblock.c
+@@ -671,10 +671,9 @@ void __init_memblock __next_mem_pfn_range(int *idx, int nid,
+                                unsigned long *out_end_pfn, int *out_nid)
+ {
+        struct memblock_type *type = &memblock.memory;
+-       struct memblock_region *r;
+ 
+        while (++*idx < type->cnt) {
+-               r = &type->regions[*idx];
++               struct memblock_region *r = &type->regions[*idx];
+ 
+                if (PFN_UP(r->base) >= PFN_DOWN(r->base + r->size))
+                        continue;
+
+
+
+====================
+before) 
+
+  CC      arch/x86/kernel/apic/hw_nmi.o
+  CHECK   mm/memblock.c
+mm/memblock.c +690 __next_mem_pfn_range(21) error: potentially derefencing uninitialized 'r'.
+  CC      mm/memblock.o
+  CHECK   kernel/debug/gdbstub.c
+
+after)
+
+
+  CHECK   mm/nobootmem.c
+  CHECK   kernel/debug/debug_core.c
+  CC      mm/nobootmem.o
+  CC      kernel/debug/debug_core.o
+  CHECK   mm/memblock.c
+  CC      mm/memblock.o
+  CHECK   fs/inode.c
+  CHECK   kernel/debug/gdbstub.c
+
+
+============
+
+
+’ is used uninitialized in this function
+kernel/events/core.c:193:26: warning: function 'perf_pmu_name' with external linkage has definition
+mm/memcontrol.c: In function ‘memcg_check_events’:
+mm/memcontrol.c:779: warning: unused variable ‘do_numainfo’
+arch/x86/kernel/apm_32.c:362:2: warning: deprecated CONFIG_APM_CPU_IDLE will be deleted in 2012
+arch/x86/kernel/apm_32.c:362:2: warning: #warning depreca
+
+
+
+END. 

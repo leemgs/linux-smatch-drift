@@ -1,0 +1,84 @@
+snapshot_id,template,distinct,error,warn,info
+rc1_0201,potential null derefence 'X'.,265,265,0,0
+rc1_0201,ignoring unreachable code.,177,0,0,177
+rc1_0201,we previously assumed 'X' could be null (see line N),164,164,0,0
+rc1_0201,buffer overflow 'X' N <= N,117,96,21,0
+rc1_0201,variable dereferenced before check 'X' (see line N),62,0,62,0
+rc1_0201,potentially derefencing uninitialized 'X'.,49,49,0,0
+rc1_0201,possible memory leak of 'X',29,0,29,0
+rc1_0201,testing array offset 'X' after use.,24,24,0,0
+rc1_0201,assigning -N to unsigned variable 'X',23,0,23,0
+rc1_0201,loop could be replaced with if statement.,16,0,0,16
+rc1_0201,if();,11,0,11,0
+rc1_0201,we never enter this loop,8,0,8,0
+rc1_0201,strcpy() 'X' too large for 'X' (N vs N),6,6,0,0
+rc1_0201,overwrite may leak 'X',5,0,5,0
+rc1_0201,N is more than N (max 'X' can be) so this is always false.,5,0,5,0
+rc1_0201,returning with unbalanced local_bh_disable,3,0,3,0
+rc1_0201,snprintf() chops off the last chars of 'X': N vs N,3,3,0,0
+rc1_0201,add some parenthesis here?,3,0,3,0
+rc1_0201,N is more than N (max 'X' can be) so this is always true.,2,0,2,0
+rc1_0201,value N can'X'data->temp11[nr]',2,0,2,0
+rc1_0201,maybe use && instead of &,1,0,1,0
+rc1_0201,unsigned 'X' is never less than zero.,1,0,1,0
+rc1_0201,value N can'X'len',1,0,1,0
+rc1_0201,value N can'X'data->temp_add[nr][index]',1,0,1,0
+rc1_0201,value N can'X'c->ed_tov',1,0,1,0
+rc1_0201,value N can'X'c->ra_tov',1,0,1,0
+rc1_0201,the 'X' macro might need parens,1,0,1,0
+rc1_0201,(tw_dev->error_index + N) is never equal to N (wrong type N - N).,1,1,0,0
+rc1_0203,potential null derefence 'X'.,264,264,0,0
+rc1_0203,ignoring unreachable code.,177,0,0,177
+rc1_0203,we previously assumed 'X' could be null (see line N),163,163,0,0
+rc1_0203,buffer overflow 'X' N <= N,115,95,20,0
+rc1_0203,variable dereferenced before check 'X' (see line N),62,0,62,0
+rc1_0203,potentially derefencing uninitialized 'X'.,49,49,0,0
+rc1_0203,possible memory leak of 'X',30,0,30,0
+rc1_0203,testing array offset 'X' after use.,24,24,0,0
+rc1_0203,assigning -N to unsigned variable 'X',23,0,23,0
+rc1_0203,loop could be replaced with if statement.,16,0,0,16
+rc1_0203,we never enter this loop,8,0,8,0
+rc1_0203,if();,8,0,8,0
+rc1_0203,strcpy() 'X' too large for 'X' (N vs N),6,6,0,0
+rc1_0203,overwrite may leak 'X',5,0,5,0
+rc1_0203,N is more than N (max 'X' can be) so this is always false.,5,0,5,0
+rc1_0203,returning with unbalanced local_bh_disable,3,0,3,0
+rc1_0203,snprintf() chops off the last chars of 'X': N vs N,3,3,0,0
+rc1_0203,add some parenthesis here?,3,0,3,0
+rc1_0203,N is more than N (max 'X' can be) so this is always true.,2,0,2,0
+rc1_0203,value N can'X'data->temp11[nr]',2,0,2,0
+rc1_0203,value N can'X'len',1,0,1,0
+rc1_0203,unsigned 'X' is never less than zero.,1,0,1,0
+rc1_0203,value N can'X'data->temp_add[nr][index]',1,0,1,0
+rc1_0203,value N can'X'c->ed_tov',1,0,1,0
+rc1_0203,value N can'X'c->ra_tov',1,0,1,0
+rc1_0203,the 'X' macro might need parens,1,0,1,0
+rc1_0203,(tw_dev->error_index + N) is never equal to N (wrong type N - N).,1,1,0,0
+rc4_0221,potential null derefence 'X'.,261,261,0,0
+rc4_0221,ignoring unreachable code.,176,0,0,176
+rc4_0221,we previously assumed 'X' could be null (see line N),163,163,0,0
+rc4_0221,buffer overflow 'X' N <= N,117,96,21,0
+rc4_0221,variable dereferenced before check 'X' (see line N),58,0,58,0
+rc4_0221,potentially derefencing uninitialized 'X'.,49,49,0,0
+rc4_0221,possible memory leak of 'X',28,0,28,0
+rc4_0221,testing array offset 'X' after use.,24,24,0,0
+rc4_0221,assigning -N to unsigned variable 'X',23,0,23,0
+rc4_0221,loop could be replaced with if statement.,16,0,0,16
+rc4_0221,if();,11,0,11,0
+rc4_0221,we never enter this loop,8,0,8,0
+rc4_0221,strcpy() 'X' too large for 'X' (N vs N),6,6,0,0
+rc4_0221,overwrite may leak 'X',5,0,5,0
+rc4_0221,N is more than N (max 'X' can be) so this is always false.,5,0,5,0
+rc4_0221,returning with unbalanced local_bh_disable,3,0,3,0
+rc4_0221,snprintf() chops off the last chars of 'X': N vs N,3,3,0,0
+rc4_0221,add some parenthesis here?,3,0,3,0
+rc4_0221,N is more than N (max 'X' can be) so this is always true.,2,0,2,0
+rc4_0221,value N can'X'data->temp11[nr]',2,0,2,0
+rc4_0221,maybe use && instead of &,1,0,1,0
+rc4_0221,unsigned 'X' is never less than zero.,1,0,1,0
+rc4_0221,value N can'X'len',1,0,1,0
+rc4_0221,value N can'X'data->temp_add[nr][index]',1,0,1,0
+rc4_0221,value N can'X'c->ed_tov',1,0,1,0
+rc4_0221,value N can'X'c->ra_tov',1,0,1,0
+rc4_0221,the 'X' macro might need parens,1,0,1,0
+rc4_0221,(tw_dev->error_index + N) is never equal to N (wrong type N - N).,1,1,0,0

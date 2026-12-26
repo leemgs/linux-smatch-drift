@@ -1,0 +1,10 @@
+item_id,kind,site,func,severity,message,note,note_lines,action,evidence,present_rc1_0201,present_rc1_0203,present_rc4_0221
+T1,smatch,mm/memblock.c:690,__next_mem_pfn_range,error,potentially derefencing uninitialized 'r'.,smatch-kernel-patch-note-20120221.txt,"134,199,418-455 (v1: 20120208 note)","patch (v1, v2)",diff recorded for mm/memblock.c (v2: do-while restructure),1,0,0
+T2,smatch,kernel/irq/manage.c:776,irq_thread,warn,maybe use && instead of &,smatch-kernel-patch-note-20120221.txt,118,inspected (git blame); no patch recorded,no diff,1,0,1
+T3,smatch,fs/ext4/move_extent.c:694,mext_replace_branches,warn,variable dereferenced before check 'dext' (see line 684),smatch-kernel-patch-note-20120221.txt,265-266,inspected (source excerpt); no patch recorded,no diff,1,1,1
+T4,smatch,lib/radix-tree.c:600,radix_tree_tag_get,warn,variable dereferenced before check 'node' (see line 591),smatch-kernel-patch-note-20120221.txt,293-294,inspected (source excerpt); no patch recorded,no diff,1,1,1
+T5,gcc,mm/memcontrol.c:779,memcg_check_events,warn,unused variable 'do_numainfo',smatch-kernel-patch-note-20120208.txt,218-254,patch recorded (#if MAX_NUMNODES > 1),diff for mm/memcontrol.c,,,
+T6,gcc,kernel/events/core.c:193,perf_pmu_name,warn,function with external linkage has definition,smatch-kernel-patch-note-20120208.txt,218,listed; no patch recorded,none,,,
+T7,gcc,arch/x86/kernel/apm_32.c:362,,warn,#warning deprecated CONFIG_APM_CPU_IDLE,smatch-kernel-patch-note-20120208.txt,220,listed; no patch recorded,none,,,
+T8,gcc,drivers/isdn/hardware/mISDN/hfcsusb.c:39,,warn,'hfcsusb_rev' defined but not used,smatch-kernel-patch-note-20120221.txt,458-504,patch recorded (remove unused variable),source grep + edit shown,,,
+T9,upstream,include/trace/events/writeback.h,trace_writeback_queue,,dereferencing NULL bdi->dev (commit 977b7e3),smatch-kernel-patch-note-20120221.txt,300-400,upstream fix referenced (not authored in note),commit message + diff quoted,,,
