@@ -124,9 +124,8 @@ A stronger follow-up before any journal resubmission would re-run a pinned Smatc
 on a modern kernel under several configurations, label a random sample of warnings, and
 link transitions to commit-history fixes.
 
-## Note on the repository name
+## Repository name
 
-The steering update asked for a short, clear name derived from the final paper title:
-*“Smatch Warnings in Linux 3.3 Release Candidates: A Static-Analysis Study”* →
-**`smatch-linux33-warnings`** (3 tokens: Smatch · Linux 3.3 · warnings; the placeholder
-name `esl-smatch-kernel-verify` was never used).
+The repository name is derived directly from the manuscript title, *“Smatch Warnings in
+Linux 3.3 Release Candidates: A Static-Analysis Study”*: `smatch` (the analysis tool),
+`linux33` (Linux 3.3), and `warnings` (the study object) — `smatch-linux33-warnings`.
