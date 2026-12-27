@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/repo-logo.svg" alt="linux-smatch-drift logo" width="100%">
+</p>
+
 # smatch-linux-drift (formerly smatch-linux33-warnings)
 
 Reproducible, log-based study of **Smatch** static-analysis warnings on Linux:
