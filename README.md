@@ -258,7 +258,7 @@ make clean                               # remove LaTeX build files in paper/
 step 2b, plus step 2 only when `LINUX74_TREE` is set, and does not run the ARM64
 step. Without a source tree, `scripts/analyze_linux74.py --allow-missing-tree`
 skips the function-symbol presence check (that column then becomes null).
-`scripts/verify_upstream_links.py` needs network access to GitHub.
+`scripts/verify_upstream_links.py` is optional and needs network access to GitHub and an authenticated `gh` CLI for commit checks. Its exit codes distinguish verified (0), mismatched (1), and incomplete/skipped (2) checks. Offline regression tests: `python3 scripts/test_verify_upstream_links.py`.
 
 Requirements: Python 3.9+ with `matplotlib` (`requirements.txt`; the analysis scripts
 use the standard library alone); any TeX Live with `IEEEtran.bst` (the class file `paper/IEEEtran.cls`
