@@ -1,4 +1,10 @@
 \documentclass[journal]{IEEEtran}
+\usepackage{iftex}
+\ifXeTeX
+  % Tectonic/XeTeX does not map the IEEEtran Times (ptm) family; use the
+  % Times-clone newtx text fonts so the 4-page layout matches pdfLaTeX.
+  \usepackage{newtxtext}
+\fi
 \usepackage{cite}
 \usepackage{amsmath}
 \usepackage{graphicx}
