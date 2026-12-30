@@ -62,7 +62,7 @@
 1. Upload the rebuilt `paper/main.pdf` (4 pages, 108,315 bytes, SHA-256 `39f25eca…`); confirm the portal's PDF checker still reports 4 pages. Do not exceed 4 pages — the letter is at the limit (only ~20 pt of slack in the left column of p. 4).
 2. The portal left the manuscript *unsubmitted*; the author needs to log in to the IEEE Author Portal / ScholarOne and complete the submission again (a new submission ID may be issued). Confirm the Traditional (non-Open Access, $0) route and the AI Usage Disclosure in the Acknowledgment.
 3. For references with DOIs ([1] and [15]) the DOI is printed in the reference text. The other 9 flagged items genuinely have no DOI; their official URL + accessed date is printed instead, which is the IEEE reference style for online/non-DOI sources.
-4. References [2] (Chou *et al.* 2001), [6] (Koyuncu *et al.* 2017) and [11] (Yoshimura & Kono 2016) were not flagged by the Editorial Office and were left unchanged. If the editorial system flags them on resubmission, their Crossref-verified DOIs are: Chou 2001 `10.1145/502039.502042`; Koyuncu 2017 `10.1145/3092703.3092713`; Yoshimura & Kono 2016 `10.2197/ipsjjip.24.573` (not added in this revision to stay within scope and the 4-page limit).
+4. References [2] (Chou *et al.* 2001), [6] (Koyuncu *et al.* 2017) and [11] (Yoshimura & Kono 2016) were not flagged by the Editorial Office, but their Crossref-verified DOIs were added in the addendum round (Section 7): Chou 2001 `10.1145/502034.502042` (the canonical DOI; `10.1145/502039.502042` is a 301 redirect alias), Koyuncu 2017 `10.1145/3092703.3092713`, Yoshimura & Kono 2016 `10.2197/ipsjjip.24.573`.
 5. Reference [8] (Linux 7.4 release, kernel.org tarball) was not flagged (it already carries an official URL) and is unchanged.
 
 ## 6. Draft note to the Editorial Office (for the resubmission cover letter / reply)
@@ -79,3 +79,34 @@
 >
 > Sincerely,
 > Geunsik Lim
+
+## 7. Addendum: all 17 bib entries verified and pdfLaTeX build restored to 4 pages (2026-12-31, R7+)
+
+The R7 commit updated only the 11 flagged entries and rebuilt `paper/main.pdf` with Tectonic/XeTeX. Two issues remained and were fixed in this addendum:
+
+### 7.1 DOIs added for the remaining referenced papers (Crossref, live)
+
+Every remaining entry of `paper/references.bib` was re-verified live (Crossref `api.crossref.org/works/<DOI>`, doi.org resolution, arXiv/GitHub/kernel.org/USENIX/ACM checks). No title, author, venue, year or page error was found. Verified DOIs were added as `note = {doi: ...}` to the three remaining cited papers (they now print in the reference list) and to the two uncited bib entries (kept in the bib for completeness; not printed because they are not cited):
+
+| Bib key | Printed as | DOI (verified live) | Crossref check |
+|---|---|---|---|
+| `chou2001` | [2] | **10.1145/502034.502042** | SOSP '01, pp. 73–88, 2001, authors Chou, Yang, Chelf, Hallem, Engler. Note: the former alias 10.1145/502039.502042 returns HTTP 301 → this canonical DOI; the canonical record carries the page range 73–88. |
+| `koyuncu2017` | [6] | **10.1145/3092703.3092713** | ISSTA 2017, pp. 237–248, 6 authors match. |
+| `yoshimura2016` | [11] | **10.2197/ipsjjip.24.573** | J. Inf. Process. 24(3):573–582, 2016, Yoshimura & Kono match. |
+| `palix2011` | (not cited) | **10.1145/1950365.1950401** | ASPLOS 2011, pp. 305–318, 6 authors match (added to bib only). |
+| `johnson2013` | (not cited) | **10.1109/ICSE.2013.6606613** | ICSE 2013, pp. 672–681, 4 authors match (added to bib only). |
+
+Other entries re-checked live in this round: the two R7 DOIs (Engler SOSP'01 `10.1145/502034.502041`, Bessey CACM `10.1145/1646353.1646374`), the 4 official URLs added by R7 (Lissy Linux Symposium PDF 200, Suzuki USENIX ATC '24 200, Lawall USENIX ATC '18 200, Konovalov LinuxCon slide PDF 200), the 5 web/doc sources (Torvalds LKML 200, Smatch doc blob 200, docs.kernel.org sparse 200, Smatch repo 200, linux-7.4 tarball 200), the Smatch commit `b8652e7d` (GitHub API: committer date 2026-11-12T06:22:17Z, head of branch `devel`) and the Oracle blog post (`carpenter2015`; Oracle returns 403 to scripted `curl` but the page was read live: title "Smatch Static Analysis Tool Overview", 10 December 2015, Dan Carpenter, Oracle Linux Blog).
+
+### 7.2 pdfLaTeX build restored to 4 pages
+
+The R7 edits (Accessed dates, 4 new URLs, 2 DOI notes) pushed the repository's default `make pdf` (pdfLaTeX + BibTeX, `paper/Makefile`) build to **5 pages**: the last two references ([14]–[15]) spilled onto page 5 (before R7 the same build was 4 pages, ending at y = 713.6 pt of 748.3 pt). The R7 4-page PDF had been produced with Tectonic/XeTeX + `newtxtext`.
+
+To keep the manuscript within the 4-page IEEE ESL limit under the repository's default build (and under Tectonic), redundant wording was tightened in `paper/main.tex` (no number, table value, claim or citation removed; only wording such as "an eleven-file archive" → "an 11-file archive", "was used to support" → "supported", duplicated qualifiers, and caption/table notes shortened). The `iftex/newtxtext` preamble guard added by R7 is kept.
+
+Build verification (pdfLaTeX, TeX Live via `/workspace/.TinyTeX/bin/x86_64-linux`):
+
+* `pdflatex → bibtex → pdflatex → pdflatex`: **4 pages**, 0 Overfull, 0 undefined citations/references, 0 `??`; page 4 text ends at y = 728.6 pt (limit 748.3 pt; 20 pt slack), both columns balanced.
+* Tectonic/XeTeX build of the same sources: **4 pages** (page 4 ends at y = 703.8 pt).
+* All 15 printed references [1]–[15] present; DOIs print for [1], [2], [6], [11], [15]; URLs + accessed dates print for [3], [4], [5], [7], [9], [10], [12], [13], [14]; [8] keeps its kernel.org URL.
+* `paper/main.pdf`: 178,261 bytes, SHA-256 `aab4de41b74a6057bf1c38b20d5b778435acb162d80381264adab5bd78c18a79`; `paper/SHA256` updated.
