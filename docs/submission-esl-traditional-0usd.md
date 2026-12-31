@@ -27,7 +27,7 @@
 
 * **Manuscript**: “Bounding Static-Analysis Drift Across Linux Kernel Releases: An Empirical
   Study of Smatch on x86_64 and ARM64”
-* **Author**: Geunsik Lim (Samsung Electronics, Suwon, Republic of Korea; leemgs@gmail.com)
+* **Author**: Geunsik Lim (Sungkyunkwan University, Suwon, Republic of Korea; leemgs@g.skku.edu)
 * **Repository**: `leemgs/smatch-linux33-warnings` (→ `smatch-linux-drift`),
   release tag **`esl-r6`**, MIT License
 * **Status**: **prepared, NOT submitted.** Nothing was submitted to the IEEE Author
@@ -66,8 +66,8 @@
 |---|---|
 | Title | Bounding Static-Analysis Drift Across Linux Kernel Releases: An Empirical Study of Smatch on x86_64 and ARM64 |
 | Author | Geunsik Lim |
-| Affiliation | Samsung Electronics, Suwon, Republic of Korea |
-| E-mail | leemgs@gmail.com |
+| Affiliation | Sungkyunkwan University, Suwon, Republic of Korea |
+| E-mail | leemgs@g.skku.edu |
 | Manuscript type | Research Letter (4 pages) |
 | Subject area | Verification, Testing, Static Analysis / OS, Middleware, Kernel |
 | Submission route | **Traditional (non-Open Access)** — APC $0 |
@@ -124,7 +124,7 @@ available to reviewers during review and public no later than acceptance.
 >
 > Please consider the enclosed 4-page letter, **“Bounding Static-Analysis Drift
 > Across Linux Kernel Releases: An Empirical Study of Smatch on x86_64 and ARM64,”** by Geunsik Lim
-> (Samsung Electronics), for publication in IEEE Embedded Systems Letters.
+> (Sungkyunkwan University), for publication in IEEE Embedded Systems Letters.
 >
 > Smatch is a widely used static-analysis tool for the Linux kernel, yet the raw
 > warning stream it produces is rarely published in a re-derivable form; to our
@@ -174,8 +174,8 @@ available to reviewers during review and public no later than acceptance.
 >
 > Sincerely,
 > Geunsik Lim
-> Samsung Electronics, Suwon, Republic of Korea
-> leemgs@gmail.com
+> Sungkyunkwan University, Suwon, Republic of Korea
+> leemgs@g.skku.edu
 
 ## 7. Files to upload / keep
 
