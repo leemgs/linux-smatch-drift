@@ -110,3 +110,9 @@ Build verification (pdfLaTeX, TeX Live via `/workspace/.TinyTeX/bin/x86_64-linux
 * Tectonic/XeTeX build of the same sources: **4 pages** (page 4 ends at y = 703.8 pt).
 * All 15 printed references [1]–[15] present; DOIs print for [1], [2], [6], [11], [15]; URLs + accessed dates print for [3], [4], [5], [7], [9], [10], [12], [13], [14]; [8] keeps its kernel.org URL.
 * `paper/main.pdf`: 178,261 bytes, SHA-256 `aab4de41b74a6057bf1c38b20d5b778435acb162d80381264adab5bd78c18a79`; `paper/SHA256` updated.
+
+## 8. KASAN reference date clarification (2026-12-31)
+
+Reference [13] retains its original slide URL and year (2015), but omits the month. The [original slide deck](https://events.static.linuxfound.org/sites/events/files/slides/LinuxCon%20North%20America%202015%20KernelAddressSanitizer.pdf) labels the date July 18, whereas the [Linux Foundation official event calendar](https://www.linuxfoundation.org/press/press-release/the-linux-foundation-announces-2015-events-schedule) lists LinuxCon North America in Seattle on August 17–19, 2015. Omitting the month avoids conflating the slide date with the conference dates. No other citation content or experimental result changed.
+
+Rebuilt with pdfLaTeX/BibTeX: 4 pages, 15 printed references, all fonts embedded, no unresolved citations or overfull boxes. Updated PDF SHA-256: `11e1ec0962d558d030e902d6747e1ece9b9d40e287a05ede2e9fd1e50ab02a4d`.
