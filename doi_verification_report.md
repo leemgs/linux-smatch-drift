@@ -1,7 +1,7 @@
 # DOI / Reference Verification Report — IEEE Embedded Systems Letters
 
 **Manuscript:** IEEE-ESL-Dec-26-1206  
-**Title:** Bounding Static-Analysis Drift Across Linux Kernel Releases: An Empirical Study of Smatch on x86_64 and ARM64  
+**Title:** Bounding Static-Analysis Drift in Linux: Smatch Across 14 Years  
 **Author:** Geunsik Lim  
 **Repository:** `leemgs/linux-smatch-drift` (baseline commit `e2b9284`)  
 **Verification date:** December 31, 2026 (all "Accessed" dates in the manuscript use this date)  
@@ -63,13 +63,13 @@
 2. The portal left the manuscript *unsubmitted*; the author needs to log in to the IEEE Author Portal / ScholarOne and complete the submission again (a new submission ID may be issued). Confirm the Traditional (non-Open Access, $0) route and the AI Usage Disclosure in the Acknowledgment.
 3. For references with DOIs ([1] and [15]) the DOI is printed in the reference text. The other 9 flagged items genuinely have no DOI; their official URL + accessed date is printed instead, which is the IEEE reference style for online/non-DOI sources.
 4. References [2] (Chou *et al.* 2001), [6] (Koyuncu *et al.* 2017) and [11] (Yoshimura & Kono 2016) were not flagged by the Editorial Office, but their Crossref-verified DOIs were added in the addendum round (Section 7): Chou 2001 `10.1145/502034.502042` (the canonical DOI; `10.1145/502039.502042` is a 301 redirect alias), Koyuncu 2017 `10.1145/3092703.3092713`, Yoshimura & Kono 2016 `10.2197/ipsjjip.24.573`.
-5. Reference [8] (Linux 7.4 release, kernel.org tarball) was not flagged (it already carries an official URL) and is unchanged.
+5. Reference [8] (Linux 7.4 release, kernel.org tarball) was not flagged (it already carries an official URL); in the R8 round its duplicate date wording (`Dec. 2026, mainline, 20 December 2026`) was tidied to print a single date (`20 Dec. 2026, mainline`) — see Section 10.
 
 ## 6. Draft note to the Editorial Office (for the resubmission cover letter / reply)
 
 > Dear Editorial Office,
 >
-> Thank you for your notice regarding manuscript IEEE-ESL-Dec-26-1206 ("Bounding Static-Analysis Drift Across Linux Kernel Releases: An Empirical Study of Smatch on x86_64 and ARM64"). We have verified all 11 references listed in your message against Crossref and the publishers' official pages and updated the manuscript before resubmission.
+> Thank you for your notice regarding manuscript IEEE-ESL-Dec-26-1206 ("Bounding Static-Analysis Drift in Linux: Smatch Across 14 Years"). We have verified all 11 references listed in your message against Crossref and the publishers' official pages and updated the manuscript before resubmission.
 >
 > * Two entries are ACM publications with registered DOIs, which are now included in the reference list: Engler et al., SOSP 2001, doi: 10.1145/502034.502041; Bessey et al., Commun. ACM 2010, doi: 10.1145/1646353.1646374.
 > * Four entries are conference papers or presentation slides for which no DOI is assigned: Lissy et al., Linux Symposium 2011 (official proceedings PDF, kernel.org); Suzuki et al., USENIX ATC 2024 (official USENIX paper page); Konovalov and Vyukov, LinuxCon North America 2015 (official Linux Foundation slide PDF); and Lawall and Muller, USENIX ATC 2018 (official USENIX paper page). Each now gives the official URL with an accessed date (Dec. 31, 2026).
@@ -120,3 +120,10 @@ Rebuilt with pdfLaTeX/BibTeX: 4 pages, 15 printed references, all fonts embedded
 ## 9. AI tool disclosure clarification (2026-12-31)
 
 The author confirmed Google Gemini for the previously disclosed research/manuscript preparation roles. OpenAI ChatGPT assisted with the editorial reference verification and correction; both tools are now named with distinct roles in Acknowledgment. No research claims or bibliography entries changed. The rebuilt PDF remains four pages with all 15 references and embedded fonts. Current PDF SHA-256: `296a8ca83a5798266123135c21785ce6d772ca7f3c47f4866747b9003a0782e1`.
+
+## 10. Reference [8] date tidy and title update (2026-12-31, R8)
+
+* Reference [8] (`linux74`) printed the release date twice ("Dec. 2026, mainline, 20 December 2026"). `month = dec` was changed to `month = {20 Dec.}` and the note now reads `mainline. [Online]. Available: ...`, so the entry prints once as "kernel.org, 20 Dec. 2026, mainline. [Online]. Available: https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.4.tar.xz." (matching the style of [7]).
+* All three remaining verified DOIs are printed in the manuscript: [2] `10.1145/502034.502042`, [6] `10.1145/3092703.3092713`, [11] `10.2197/ipsjjip.24.573` (Section 7).
+* The author approved title option 2: the manuscript title is now "Bounding Static-Analysis Drift in Linux: Smatch Across 14 Years" (`\title` and hyperref `pdftitle` in `paper/main.tex`; README manuscript line updated).
+* No research claim, number, table, or other reference changed. Rebuilt with pdfLaTeX/BibTeX: 4 pages, title renders on 2 lines, 15 printed references, 0 overfull boxes, 0 undefined citations/references, 0 `??`. Final `paper/main.pdf`: 177,876 bytes, SHA-256 `38a179c6c037fa1b3ba3671415fba268f651c6657a6d40c6c77027bcf0b79b11`; `paper/SHA256` updated.

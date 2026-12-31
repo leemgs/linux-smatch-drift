@@ -11,8 +11,7 @@ the archived 2012 Linux 3.3 release-candidate stream (v3.3-rc1 on 2012-02-01 and
 `b8652e7d`** (2026-11-12, branch `devel`, `v0.5.0-10106-gb8652e7d`) under
 `x86_64_defconfig`, plus the **14-year fate** of all 971 v3.3-rc4 distinct sites.
 
-Manuscript: **“Bounding Static-Analysis Drift Across Linux Kernel Releases: An Empirical
-Study of Smatch on x86_64 and ARM64”** (Geunsik Lim, Samsung Electronics) — prepared for
+Manuscript: **“Bounding Static-Analysis Drift in Linux: Smatch Across 14 Years”** (Geunsik Lim, Samsung Electronics) — prepared for
 **IEEE Embedded Systems Letters (ESL)**, 4 pages including figures, tables, and
 references (release tag **`esl-r6`**; R3--R5 = tags `esl-r3`--`esl-r5`).
 
