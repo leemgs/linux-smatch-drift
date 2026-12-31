@@ -127,3 +127,10 @@ The author confirmed Google Gemini for the previously disclosed research/manuscr
 * All three remaining verified DOIs are printed in the manuscript: [2] `10.1145/502034.502042`, [6] `10.1145/3092703.3092713`, [11] `10.2197/ipsjjip.24.573` (Section 7).
 * The author approved title option 2: the manuscript title is now "Bounding Static-Analysis Drift in Linux: Smatch Across 14 Years" (`\title` and hyperref `pdftitle` in `paper/main.tex`; README manuscript line updated).
 * No research claim, number, table, or other reference changed. Rebuilt with pdfLaTeX/BibTeX: 4 pages, title renders on 2 lines, 15 printed references, 0 overfull boxes, 0 undefined citations/references, 0 `??`. Final `paper/main.pdf`: 177,876 bytes, SHA-256 `38a179c6c037fa1b3ba3671415fba268f651c6657a6d40c6c77027bcf0b79b11`; `paper/SHA256` updated.
+
+## 11. AI Usage Disclosure wording trimmed (2026-12-31, R9)
+
+* The author asked to remove the phrase "table and figure formatting," from the AI Usage Disclosure sentence in the Acknowledgment (`paper/main.tex`).
+  * Before: `Google Gemini supported analysis-script verification, table and figure formatting, and language editing across Sections I--VI.`
+  * After: `Google Gemini supported analysis-script verification and language editing across Sections I--VI.`
+* No other sentence, number, title, table, or reference changed. Rebuilt with pdfLaTeX/BibTeX: 4 pages, 15 printed references, 0 overfull boxes, 0 undefined citations/references, 0 `??`. Final `paper/main.pdf`: 177,881 bytes, SHA-256 `97d119c0535adc03622c0dacde11cfe70eb5c6f06b18d4054240adea07a97e65`; `paper/SHA256` updated.
