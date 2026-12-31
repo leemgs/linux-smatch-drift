@@ -116,3 +116,7 @@ Build verification (pdfLaTeX, TeX Live via `/workspace/.TinyTeX/bin/x86_64-linux
 Reference [13] retains its original slide URL and year (2015), but omits the month. The [original slide deck](https://events.static.linuxfound.org/sites/events/files/slides/LinuxCon%20North%20America%202015%20KernelAddressSanitizer.pdf) labels the date July 18, whereas the [Linux Foundation official event calendar](https://www.linuxfoundation.org/press/press-release/the-linux-foundation-announces-2015-events-schedule) lists LinuxCon North America in Seattle on August 17–19, 2015. Omitting the month avoids conflating the slide date with the conference dates. No other citation content or experimental result changed.
 
 Rebuilt with pdfLaTeX/BibTeX: 4 pages, 15 printed references, all fonts embedded, no unresolved citations or overfull boxes. Updated PDF SHA-256: `11e1ec0962d558d030e902d6747e1ece9b9d40e287a05ede2e9fd1e50ab02a4d`.
+
+## 9. AI tool disclosure clarification (2026-12-31)
+
+The author confirmed Google Gemini for the previously disclosed research/manuscript preparation roles. OpenAI ChatGPT assisted with the editorial reference verification and correction; both tools are now named with distinct roles in Acknowledgment. No research claims or bibliography entries changed. The rebuilt PDF remains four pages with all 15 references and embedded fonts. Current PDF SHA-256: `296a8ca83a5798266123135c21785ce6d772ca7f3c47f4866747b9003a0782e1`.
