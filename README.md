@@ -21,6 +21,8 @@ references (release tag **`esl-r6`**; R3--R5 = tags `esl-r3`--`esl-r5`).
 > is typed by hand. The repository is now named **`linux-smatch-drift`**
 > (formerly `smatch-linux33-warnings`).
 
+> 📊 **Docs & visual dashboard:** [docs/README.md](docs/README.md) — architecture, results and reproducibility charts generated from this repository's own data.
+
 ## Repository layout
 
 | Path | Contents |
