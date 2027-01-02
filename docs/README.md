@@ -1,6 +1,8 @@
 # linux-smatch-drift docs
 
-> Submission paperwork for the Smatch drift letter to IEEE Embedded Systems Letters (ESL). It tells the author exactly what to check, paste and upload on the ₩0 Traditional route; the research data, scripts and change logs live elsewhere in the repository.
+> Submission paperwork for the Smatch drift letter to IEEE Embedded Systems Letters (ESL). It records what to check, paste and upload on the Traditional route in the R6 snapshot; the research data, scripts and change logs live elsewhere in the repository.
+
+> **Version boundary:** this index describes the archived R6 checklist, not the current author-portal status or latest approved manuscript. Later revisions and submission records must be verified independently.
 
 ## At a glance
 
@@ -9,8 +11,8 @@
 | Documents | **1** (ESL submission checklist, R6) | this folder |
 | Target venue | IEEE Embedded Systems Letters — Traditional route, $0 | checklist §1 |
 | Release tag | `esl-r6` | checklist header; root README |
-| Status | ⏳ prepared, **not submitted** | checklist header |
-| Mandatory rules | ✅ 7 / 7 verified (산출) | checklist §2 |
+| Status at R6 snapshot | Prepared · not submitted **in that checklist** | historical checklist header; not live portal evidence |
+| Mandatory-rule checks at R6 | 7 / 7 recorded as verified | checklist §2; recheck for later revisions |
 | Related change logs | 5 R-notes + 1 superseded R3-era checklist in `notes/` | root README layout table |
 
 ## Structure map
@@ -29,7 +31,7 @@ flowchart LR
 
 ```mermaid
 timeline
-    title ESL manuscript revisions (from the root README section headings)
+    title ESL manuscript revisions covered by this R6 checklist
     R3 esl-r3 : Linux 7.4 anchor + 14-year fate
     R4 esl-r4 : Best-Paper upgrade
     R5 esl-r5 : ARM64 embedded run + cross-architecture comparison
