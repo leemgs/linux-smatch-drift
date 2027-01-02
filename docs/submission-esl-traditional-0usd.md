@@ -1,5 +1,74 @@
 # IEEE Embedded Systems Letters (ESL) — submission checklist (R6, Traditional $0)
 
+> **What this page gives you:** everything needed to submit the Smatch drift letter to IEEE Embedded Systems Letters on the ₩0 Traditional route — the one web-UI step to do first, the rule checks, the portal metadata, the cover letter and the later video abstract.
+
+## At a glance
+
+| Item | Value | Source |
+|---|---|---|
+| 🚦 Status | ⏳ **prepared, NOT submitted** | header bullets |
+| 🏷️ Release tag | **`esl-r6`** (R6 revision, no new measurement) | R6 note |
+| 💰 Route / cost | **Traditional (non-Open Access) — $0 (₩0)**; do not select Open Access | §1 |
+| 📄 Pages | **4 / 4** maximum (incl. figures, tables, references) | §1, §2 rule 1 |
+| 🔑 Index terms | **5 / 5** | §2 rule 2, §4 |
+| ✅ Mandatory rules verified | **7 / 7** (산출) | counted from §2 rows |
+| 🧩 Manuscript contents | 1 figure (3 panels) · 4 tables · 15 references | §6 cover letter |
+
+> [!IMPORTANT]
+> **Do the web-UI step first** (see the callout below): make the repository public and handle the rename *before* pressing Submit. The app token could not rename it.
+
+> [!NOTE]
+> The repository root `README.md` now uses the repository name **`linux-smatch-drift`** (formerly `smatch-linux33-warnings`) and gives the manuscript title as *“Bounding Static-Analysis Drift in Linux: Smatch Across 14 Years”*. This checklist still shows the R6 title and the older repository names; compare both with `paper/main.tex` before pasting anything into the portal.
+
+### Submission path
+
+```mermaid
+flowchart TD
+    A["1 GitHub web UI<br/>private to public + rename"] --> B["2 Optional: update repo URL in paper/main.tex<br/>rebuild + re-tag esl-r6"]
+    B --> C["3 Re-check PDF<br/>pdfinfo Pages = 4, no ??"]
+    C --> D{"§2 mandatory rules<br/>all 7 satisfied?"}
+    D -- "yes" --> E["4 IEEE Author Portal<br/>Traditional route, no Open Access"]
+    D -- "no" --> B
+    E --> F["5 Paste §3 metadata, abstract<br/>§4 index terms, §5 disclosure"]
+    F --> G["6 Paste §6 cover letter<br/>upload paper/main.pdf"]
+    G --> H["Later, at Minor Revision:<br/>§8 video graphical abstract"]
+```
+
+### Headline numbers the letter reports (from the §3 abstract)
+
+**14-year fate of the 971 v3.3-rc4 distinct sites** — the five groups add up to 971 (산출).
+
+```mermaid
+pie showData title 971 v3.3-rc4 sites in Linux 7.4 (from §3 abstract)
+    "Files removed or moved" : 256
+    "Functions absent" : 110
+    "Outside both x86_64 2026 scopes" : 440
+    "Re-testable in fully checked files" : 162
+    "In two partially checked files" : 3
+```
+
+| Measure | 2012 (v3.3-rc4) | 2026 (Linux 7.4) | Source |
+|---|---:|---:|---|
+| Sites per 1,000 files | 173.8 | 392.7 (×2.26) | §3 abstract |
+| Sites per 1,000 files, matched scope | 129.6 | 465.1 | §3 abstract |
+| Null-pointer share of sites | 49.6% | 4.8% | §3 abstract |
+| Sites reported as error | 62.1% | 19.5% | §3 abstract |
+| Re-testable sites that persist | — | 27 / 162 (16.7%) | §3 abstract |
+
+```mermaid
+xychart-beta
+    title "Smatch site density per 1,000 checked files (from §3 abstract)"
+    x-axis [ "2012 all", "2026 all", "2012 matched", "2026 matched" ]
+    y-axis "Sites per 1,000 files" 0 --> 500
+    bar [173.8, 392.7, 129.6, 465.1]
+```
+
+> [!TIP]
+> The cover letter (§6) is folded below — expand it to copy the full text.
+
+---
+
+
 > **R6 (R5-review fixes + research-tone revision)**: no new measurement. Applies the
 > independent R5 review (W1 ISA-only breakdown, W5 wording, W4 generalisation bound,
 > D1 AI disclosure, W6 Fig. 1(b) label) and the author's research-tone revision with
@@ -120,6 +189,10 @@ available to reviewers during review and public no later than acceptance.
 
 ## 6. Cover letter (draft — ready to paste)
 
+<details>
+<summary>Cover letter draft — full text, ready to paste</summary>
+
+
 > Dear Editor-in-Chief, IEEE Embedded Systems Letters,
 >
 > Please consider the enclosed 4-page letter, **“Bounding Static-Analysis Drift
@@ -176,6 +249,9 @@ available to reviewers during review and public no later than acceptance.
 > Geunsik Lim
 > Sungkyunkwan University, Suwon, Republic of Korea
 > leemgs@g.skku.edu
+
+</details>
+
 
 ## 7. Files to upload / keep
 
